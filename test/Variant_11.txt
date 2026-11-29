@@ -1,0 +1,124 @@
+HIT | AI-Enhanced Cybersecurity
+MIDTERM QUIZ | Variant 11
+30 minutes | 20 questions | 5 points each | Choose ONE best answer.
+Name: elior papo  Student ID: 322765389
+
+01. For a stable queue, average arrival rate is 20 events/s and average time in the queue is 3 seconds. By Little's Law, what is average queue size?
+    A. 6.7 events
+ [X] B. 60 events
+    C. 17 events
+    D. 23 events
+
+02. What is the role of an orchestrator in an agentic SOC?
+ [X] A. Coordinate components and route information or decisions
+    B. Train every anomaly detector at each event
+    C. Guarantee that every recommendation is correct
+    D. Replace all raw security telemetry
+
+03. A risk score and confidence score are derived from the same underlying anomaly score. How should they be interpreted?
+    A. As sufficient authorization for irreversible action
+    B. As proof that the model is calibrated
+ [X] C. As potentially dependent indicators, not independent corroboration
+    D. As two independent sensors confirming compromise
+
+04. A threat report associates an IP with malicious activity. What is the best conclusion for a new event involving that IP?
+    A. Ignore the event if no malware is detected
+    B. Treat the event as confirmed compromise
+ [X] C. Investigate the event and corroborate the association
+    D. Attribute the event to the same actor immediately
+
+05. An alert contains a risk score and an explanation. Which action preserves separation of responsibilities?
+    A. Discard raw telemetry after scoring
+ [X] B. Review the evidence and apply authorization policy before acting
+    C. Treat the explanation as a second independent sensor
+    D. Execute the highest-scoring recommendation automatically
+
+06. A burst run ends with a large backlog that later drains. Which interpretation is most defensible?
+    A. A temporary queue proves sustained overload at all rates
+    B. Average throughput must have been zero
+    C. The detector permanently lost every queued event
+ [X] D. Peak arrival rate temporarily exceeded processing capacity
+
+07. An AI provides a plausible explanation that contradicts the original event log. What is the best response?
+ [X] A. Investigate the discrepancy using the original evidence
+    B. Ignore the log because the model has already analyzed it
+    C. Prefer the explanation because it is more detailed
+    D. Average the explanation and log into a new confidence score
+
+08. During a stable observation interval, arrivals average 120 events/s and processing averages 90 events/s, with no drops. How quickly does backlog grow?
+    A. 90 events/s
+    B. 210 events/s
+ [X] C. 30 events/s
+    D. 120 events/s
+
+09. What is a false positive in SOC detection?
+    A. An attack correctly flagged as suspicious
+    B. A legitimate event correctly classified as normal
+ [X] C. A legitimate event incorrectly flagged as suspicious
+    D. An attack missed by the detector
+
+10. What is the primary purpose of explainable AI in a SOC?
+    A. Authorize all recommended interventions
+ [X] B. Make the basis of a model output more interpretable
+    C. Guarantee that every model output is correct
+    D. Remove the need for raw evidence
+
+11. Lowering an anomaly-score threshold while keeping the scores fixed generally has what effect?
+    A. Fewer alerts and necessarily higher recall
+ [X] B. More or equal alerts, with potentially higher recall and more false positives
+    C. Fewer or equal alerts and necessarily higher precision
+    D. No change in any classification
+
+12. A detector identifies an unusual login and forwards an alert. Which task best belongs to an orchestration component?
+    A. Retrain the detector for every alert
+ [X] B. Coordinate evidence interpretation and the next decision stage
+    C. Declare all unusual logins confirmed attacks
+    D. Replace the original log with the recommendation
+
+13. A log records repeated password guesses. Which ATT&CK technique best matches the observed behavior?
+    A. T1078 Valid Accounts
+    B. T1046 Network Service Discovery
+    C. T1059 Command and Scripting Interpreter
+ [X] D. T1110 Brute Force
+
+14. What does a MITRE ATT&CK technique describe?
+    A. The confidence of a detection model
+    B. The severity assigned to an incident
+ [X] C. A method used to achieve an adversary objective
+    D. The identity of the attacker
+
+15. A detector alerts once per IP with at least three failed logins. IP A has four failures and IP B has three. How many alerts are generated?
+ [X] A. 2
+    B. 7
+    C. 3
+    D. 1
+
+16. A detector raises 20 alerts, of which 15 are actual attacks. What is its precision?
+    A. 15%
+    B. 80%
+    C. 25%
+ [X] D. 75%
+
+17. How does Isolation Forest generally identify anomalous observations?
+    A. It identifies anomalies by matching ATT&CK identifiers
+    B. It learns only by predicting attack labels
+    C. Anomalies always have the highest reconstruction accuracy
+ [X] D. Unusual observations tend to be isolated by fewer random splits
+
+18. A failed-login rule counts events per IP without a time window. What is a key limitation?
+ [X] A. Unrelated failures over a long period may be combined
+    B. Repeated failures can never trigger the rule
+    C. The rule cannot count events from one IP
+    D. The detector necessarily misses all brute-force attempts
+
+19. A model trained on synthetic normal logins performs well on a synthetic test set. What is a justified limitation?
+    A. The model no longer needs monitoring
+    B. The model cannot produce false positives
+    C. The model has proven real-world effectiveness
+ [X] D. Performance may not generalize to real operational traffic
+
+20. What is an indicator of compromise?
+ [X] A. An observable artifact potentially associated with compromise
+    B. A measure of detection throughput
+    C. A guaranteed attribution to a named actor
+    D. A complete incident response plan

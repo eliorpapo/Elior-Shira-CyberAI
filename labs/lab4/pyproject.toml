@@ -1,0 +1,18 @@
+[project]
+name = "homeguard-ai"
+version = "1.0.0"
+description = "HIT Lab 4 | A simulated home with a two-agent policy gate"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "pydantic-ai-slim[groq]>=1.44,<2",
+    "httpx[socks]>=0.27,<1",
+    "python-dotenv>=1,<2",
+    "streamlit>=1.50,<2",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

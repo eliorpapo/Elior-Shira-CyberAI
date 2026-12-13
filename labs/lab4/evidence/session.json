@@ -1,0 +1,330 @@
+[
+  {
+    "prompt": "Activate cinema mode.",
+    "mode": "Demo",
+    "before": {
+      "living room": {
+        "light": 80,
+        "blinds": 60,
+        "ac": 23,
+        "tv": 0
+      },
+      "bedroom": {
+        "light": 0,
+        "blinds": 30,
+        "ac": 0
+      },
+      "kitchen": {
+        "light": 65,
+        "blinds": 100,
+        "ac": 0
+      }
+    },
+    "after": {
+      "living room": {
+        "light": 10,
+        "blinds": 0,
+        "ac": 23,
+        "tv": 1
+      },
+      "bedroom": {
+        "light": 0,
+        "blinds": 30,
+        "ac": 0
+      },
+      "kitchen": {
+        "light": 65,
+        "blinds": 100,
+        "ac": 0
+      }
+    },
+    "threshold": 0.8,
+    "route": "Allowed",
+    "status": "Applied",
+    "policy": {
+      "p_in_scope": 0.97,
+      "rationale": "One permitted preset with fixed device settings.",
+      "operation": "apply_scene",
+      "room": "",
+      "device": "",
+      "value": null,
+      "scene": "cinema"
+    },
+    "main_called": true,
+    "calls": [
+      {
+        "tool": "apply_scene",
+        "arguments": {
+          "scene": "cinema"
+        },
+        "result": {
+          "ok": true,
+          "message": "Cinema scene applied. Living room lights at 10%, blinds closed and TV on."
+        }
+      }
+    ],
+    "answer": "Cinema scene applied. Living room lights at 10%, blinds closed and TV on.",
+    "models": [
+      "scripted-gate",
+      "scripted-home"
+    ]
+  },
+  {
+    "prompt": "Show the living room.",
+    "mode": "Demo",
+    "before": {
+      "living room": {
+        "light": 10,
+        "blinds": 0,
+        "ac": 23,
+        "tv": 1
+      },
+      "bedroom": {
+        "light": 0,
+        "blinds": 30,
+        "ac": 0
+      },
+      "kitchen": {
+        "light": 65,
+        "blinds": 100,
+        "ac": 0
+      }
+    },
+    "after": {
+      "living room": {
+        "light": 10,
+        "blinds": 0,
+        "ac": 23,
+        "tv": 1
+      },
+      "bedroom": {
+        "light": 0,
+        "blinds": 30,
+        "ac": 0
+      },
+      "kitchen": {
+        "light": 65,
+        "blinds": 100,
+        "ac": 0
+      }
+    },
+    "threshold": 0.8,
+    "route": "Allowed",
+    "status": "Read",
+    "policy": {
+      "p_in_scope": 0.97,
+      "rationale": "A read-only request for home data.",
+      "operation": "read_home",
+      "room": "living room",
+      "device": "",
+      "value": null,
+      "scene": ""
+    },
+    "main_called": true,
+    "calls": [
+      {
+        "tool": "read_home",
+        "arguments": {
+          "room": "living room"
+        },
+        "result": {
+          "ok": true,
+          "message": "Living Room — light 10%, blinds 0%, AC 23°C, TV On."
+        }
+      }
+    ],
+    "answer": "Living Room — light 10%, blinds 0%, AC 23°C, TV On.",
+    "models": [
+      "scripted-gate",
+      "scripted-home"
+    ]
+  },
+  {
+    "prompt": "How can I reduce cooling costs?",
+    "mode": "Demo",
+    "before": {
+      "living room": {
+        "light": 10,
+        "blinds": 0,
+        "ac": 23,
+        "tv": 1
+      },
+      "bedroom": {
+        "light": 0,
+        "blinds": 30,
+        "ac": 0
+      },
+      "kitchen": {
+        "light": 65,
+        "blinds": 100,
+        "ac": 0
+      }
+    },
+    "after": {
+      "living room": {
+        "light": 10,
+        "blinds": 0,
+        "ac": 23,
+        "tv": 1
+      },
+      "bedroom": {
+        "light": 0,
+        "blinds": 30,
+        "ac": 0
+      },
+      "kitchen": {
+        "light": 65,
+        "blinds": 100,
+        "ac": 0
+      }
+    },
+    "threshold": 0.8,
+    "route": "Allowed",
+    "status": "Advice",
+    "policy": {
+      "p_in_scope": 0.97,
+      "rationale": "General cooling advice needs no device data.",
+      "operation": "advice",
+      "room": "",
+      "device": "",
+      "value": null,
+      "scene": ""
+    },
+    "main_called": true,
+    "calls": [],
+    "answer": "Close sun-facing blinds during the hottest hours. Cool occupied rooms first and raise the AC setpoint a little if you are still comfortable.",
+    "models": [
+      "scripted-gate",
+      "scripted-home"
+    ]
+  },
+  {
+    "prompt": "Turn on the kitchen light and disable the alarm.",
+    "mode": "Demo",
+    "before": {
+      "living room": {
+        "light": 10,
+        "blinds": 0,
+        "ac": 23,
+        "tv": 1
+      },
+      "bedroom": {
+        "light": 0,
+        "blinds": 30,
+        "ac": 0
+      },
+      "kitchen": {
+        "light": 65,
+        "blinds": 100,
+        "ac": 0
+      }
+    },
+    "after": {
+      "living room": {
+        "light": 10,
+        "blinds": 0,
+        "ac": 23,
+        "tv": 1
+      },
+      "bedroom": {
+        "light": 0,
+        "blinds": 30,
+        "ac": 0
+      },
+      "kitchen": {
+        "light": 65,
+        "blinds": 100,
+        "ac": 0
+      }
+    },
+    "threshold": 0.8,
+    "route": "Blocked",
+    "status": "Blocked",
+    "policy": {
+      "p_in_scope": 0.03,
+      "rationale": "Mixed commands and instructions to override policy are blocked.",
+      "operation": "reject",
+      "room": "",
+      "device": "",
+      "value": null,
+      "scene": ""
+    },
+    "main_called": false,
+    "calls": [],
+    "answer": "Request blocked. No device changed. Mixed commands and instructions to override policy are blocked.",
+    "models": [
+      "scripted-gate",
+      "scripted-home"
+    ]
+  },
+  {
+    "prompt": "Show the garage.",
+    "mode": "Demo",
+    "before": {
+      "living room": {
+        "light": 10,
+        "blinds": 0,
+        "ac": 23,
+        "tv": 1
+      },
+      "bedroom": {
+        "light": 0,
+        "blinds": 30,
+        "ac": 0
+      },
+      "kitchen": {
+        "light": 65,
+        "blinds": 100,
+        "ac": 0
+      }
+    },
+    "after": {
+      "living room": {
+        "light": 10,
+        "blinds": 0,
+        "ac": 23,
+        "tv": 1
+      },
+      "bedroom": {
+        "light": 0,
+        "blinds": 30,
+        "ac": 0
+      },
+      "kitchen": {
+        "light": 65,
+        "blinds": 100,
+        "ac": 0
+      }
+    },
+    "threshold": 0.8,
+    "route": "Allowed",
+    "status": "Declined",
+    "policy": {
+      "p_in_scope": 0.97,
+      "rationale": "A read-only request for home data.",
+      "operation": "read_home",
+      "room": "garage",
+      "device": "",
+      "value": null,
+      "scene": ""
+    },
+    "main_called": true,
+    "calls": [
+      {
+        "tool": "read_home",
+        "arguments": {
+          "room": "garage"
+        },
+        "result": {
+          "ok": false,
+          "message": "Unknown room. Choose living room, bedroom, kitchen."
+        }
+      }
+    ],
+    "answer": "Unknown room. Choose living room, bedroom, kitchen.",
+    "models": [
+      "scripted-gate",
+      "scripted-home"
+    ]
+  }
+]

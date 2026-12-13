@@ -1,0 +1,12 @@
+............................................................             [100%]
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/pydantic_ai/_instrumentation.py:12
+  .venv/lib/python3.12/site-packages/pydantic_ai/_instrumentation.py:12: DeprecationWarning: The opentelemetry._logs module is deprecated since version 1.46.0 and will be removed in a future release. Use opentelemetry.logs instead.
+    from opentelemetry._logs import LogRecord
+
+tests/test_workflow.py::test_fixtures[Activate cinema mode.-expected0]
+  .venv/lib/python3.12/site-packages/pydantic_ai/_utils.py:1129: DeprecationWarning: There is no current event loop
+    event_loop = asyncio.get_event_loop()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+60 passed, 2 warnings in 3.08s

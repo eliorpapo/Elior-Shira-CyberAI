@@ -1,0 +1,194 @@
+{
+  "schema_version": 1,
+  "partition": "test",
+  "window_minutes": 5,
+  "threshold": 4,
+  "threshold_source": "calibration",
+  "calibration": {
+    "selected_threshold": 4,
+    "target_false_positive_rate": 0.05,
+    "benign_windows": 2,
+    "suspicious_windows": 2,
+    "selected_recall": 1.0,
+    "selected_false_positive_rate": 0.0,
+    "zero_alerts": false,
+    "operating_points": [
+      {
+        "threshold": 6,
+        "true_positives": 0,
+        "false_positives": 0
+      },
+      {
+        "threshold": 5,
+        "true_positives": 1,
+        "false_positives": 0
+      },
+      {
+        "threshold": 4,
+        "true_positives": 2,
+        "false_positives": 0
+      },
+      {
+        "threshold": 2,
+        "true_positives": 2,
+        "false_positives": 1
+      },
+      {
+        "threshold": 1,
+        "true_positives": 2,
+        "false_positives": 2
+      }
+    ]
+  },
+  "windows_evaluated": 8,
+  "alert_count": 5,
+  "alerts": [
+    {
+      "alert_id": "failed_login_count:demo-evidence@2026-12-09T10:00:00Z",
+      "window_id": "demo-evidence@2026-12-09T10:00:00Z",
+      "scenario_run_id": "test-01",
+      "source_id": "demo-evidence",
+      "window_start_utc": "2026-12-09T10:00:00Z",
+      "window_end_utc_exclusive": "2026-12-09T10:05:00Z",
+      "detection_method": "failed_login_count",
+      "score": 5,
+      "threshold": 4,
+      "event_ids": [
+        "demo-evidence-1000-01",
+        "demo-evidence-1000-02",
+        "demo-evidence-1000-03",
+        "demo-evidence-1000-04",
+        "demo-evidence-1000-05"
+      ],
+      "mapping": {
+        "status": "proposed",
+        "technique_id": "T1110",
+        "technique_name": "Brute Force",
+        "reason_code": "repeated_invalid_credentials",
+        "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+        "evidence_event_ids": [
+          "demo-evidence-1000-01",
+          "demo-evidence-1000-02",
+          "demo-evidence-1000-03",
+          "demo-evidence-1000-04",
+          "demo-evidence-1000-05"
+        ]
+      }
+    },
+    {
+      "alert_id": "failed_login_count:demo-incomplete@2026-12-09T10:00:00Z",
+      "window_id": "demo-incomplete@2026-12-09T10:00:00Z",
+      "scenario_run_id": "test-01",
+      "source_id": "demo-incomplete",
+      "window_start_utc": "2026-12-09T10:00:00Z",
+      "window_end_utc_exclusive": "2026-12-09T10:05:00Z",
+      "detection_method": "failed_login_count",
+      "score": 4,
+      "threshold": 4,
+      "event_ids": [
+        "demo-incomplete-1000-01",
+        "demo-incomplete-1000-02",
+        "demo-incomplete-1000-03",
+        "demo-incomplete-1000-04"
+      ],
+      "mapping": {
+        "status": "insufficient_evidence",
+        "technique_id": null,
+        "technique_name": null,
+        "reason_code": "failure_reason_unavailable",
+        "rationale": "One or more failures have a missing or unrecognized reason.",
+        "evidence_event_ids": [
+          "demo-incomplete-1000-03"
+        ]
+      }
+    },
+    {
+      "alert_id": "failed_login_count:demo-service-error@2026-12-09T10:00:00Z",
+      "window_id": "demo-service-error@2026-12-09T10:00:00Z",
+      "scenario_run_id": "test-01",
+      "source_id": "demo-service-error",
+      "window_start_utc": "2026-12-09T10:00:00Z",
+      "window_end_utc_exclusive": "2026-12-09T10:05:00Z",
+      "detection_method": "failed_login_count",
+      "score": 4,
+      "threshold": 4,
+      "event_ids": [
+        "demo-service-error-1000-01",
+        "demo-service-error-1000-02",
+        "demo-service-error-1000-03",
+        "demo-service-error-1000-04"
+      ],
+      "mapping": {
+        "status": "insufficient_evidence",
+        "technique_id": null,
+        "technique_name": null,
+        "reason_code": "alternative_failure_reason",
+        "rationale": "The logs include a service error or account lock with an alternative explanation.",
+        "evidence_event_ids": [
+          "demo-service-error-1000-02",
+          "demo-service-error-1000-03",
+          "demo-service-error-1000-04"
+        ]
+      }
+    },
+    {
+      "alert_id": "failed_login_count:demo-lock@2026-12-10T11:00:00Z",
+      "window_id": "demo-lock@2026-12-10T11:00:00Z",
+      "scenario_run_id": "test-02",
+      "source_id": "demo-lock",
+      "window_start_utc": "2026-12-10T11:00:00Z",
+      "window_end_utc_exclusive": "2026-12-10T11:05:00Z",
+      "detection_method": "failed_login_count",
+      "score": 4,
+      "threshold": 4,
+      "event_ids": [
+        "demo-lock-1100-01",
+        "demo-lock-1100-02",
+        "demo-lock-1100-03",
+        "demo-lock-1100-04"
+      ],
+      "mapping": {
+        "status": "insufficient_evidence",
+        "technique_id": null,
+        "technique_name": null,
+        "reason_code": "alternative_failure_reason",
+        "rationale": "The logs include a service error or account lock with an alternative explanation.",
+        "evidence_event_ids": [
+          "demo-lock-1100-04"
+        ]
+      }
+    },
+    {
+      "alert_id": "failed_login_count:demo-retry@2026-12-10T11:00:00Z",
+      "window_id": "demo-retry@2026-12-10T11:00:00Z",
+      "scenario_run_id": "test-02",
+      "source_id": "demo-retry",
+      "window_start_utc": "2026-12-10T11:00:00Z",
+      "window_end_utc_exclusive": "2026-12-10T11:05:00Z",
+      "detection_method": "failed_login_count",
+      "score": 4,
+      "threshold": 4,
+      "event_ids": [
+        "demo-retry-1100-01",
+        "demo-retry-1100-02",
+        "demo-retry-1100-03",
+        "demo-retry-1100-04",
+        "demo-retry-1100-05"
+      ],
+      "mapping": {
+        "status": "insufficient_evidence",
+        "technique_id": null,
+        "technique_name": null,
+        "reason_code": "possible_user_retry",
+        "rationale": "A later success on the same account leaves ordinary user retry plausible.",
+        "evidence_event_ids": [
+          "demo-retry-1100-01",
+          "demo-retry-1100-02",
+          "demo-retry-1100-03",
+          "demo-retry-1100-04",
+          "demo-retry-1100-05"
+        ]
+      }
+    }
+  ]
+}

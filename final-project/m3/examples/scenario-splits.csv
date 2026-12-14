@@ -1,0 +1,11 @@
+scenario_run_id,partition
+train-01,train
+train-02,train
+train-03,train
+train-04,train
+train-05,train
+train-06,train
+cal-01,calibration
+cal-02,calibration
+test-01,test
+test-02,test

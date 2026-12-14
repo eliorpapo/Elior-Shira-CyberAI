@@ -1,0 +1,5 @@
+scenario_run_id,source_id,window_start_utc,detection_label,reference_technique,evidence_sufficiency
+cal-01,demo-cal-retry,2026-12-07T09:00:00Z,benign,,not_applicable
+cal-01,demo-cal-evidence,2026-12-07T09:00:00Z,suspicious,T1110,sufficient
+cal-02,demo-cal-routine,2026-12-08T09:00:00Z,benign,,not_applicable
+cal-02,demo-cal-gap,2026-12-08T09:00:00Z,suspicious,T1110,insufficient

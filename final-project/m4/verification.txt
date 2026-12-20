@@ -1,0 +1,53 @@
+Python 3.12.16 | scikit-learn 1.8.0
+test_all_scores_tied_at_one_can_still_emit_zero_alerts (test_m4.CalibrationTests.test_all_scores_tied_at_one_can_still_emit_zero_alerts) ... ok
+test_confusion_matrix_and_undefined_precision (test_m4.CalibrationTests.test_confusion_matrix_and_undefined_precision) ... ok
+test_exact_five_percent_and_tighter_budget (test_m4.CalibrationTests.test_exact_five_percent_and_tighter_budget) ... ok
+test_reject_missing_classes_nonfinite_and_wrong_length (test_m4.CalibrationTests.test_reject_missing_classes_nonfinite_and_wrong_length) ... ok
+test_score_equal_to_cutoff_is_positive (test_m4.CalibrationTests.test_score_equal_to_cutoff_is_positive) ... ok
+test_sweep_matches_independent_exhaustive_search (test_m4.CalibrationTests.test_sweep_matches_independent_exhaustive_search) ... ok
+test_duplicate_event_claiming_another_run (test_m4.DataTests.test_duplicate_event_claiming_another_run) ... ok
+test_invalid_cli_input_reports_error_without_results (test_m4.DataTests.test_invalid_cli_input_reports_error_without_results) ... ok
+test_reference_model_matches_sklearn_without_label_files (test_m4.DataTests.test_reference_model_matches_sklearn_without_label_files) ... ok
+test_reject_duplicate_partition_assignment (test_m4.DataTests.test_reject_duplicate_partition_assignment) ... ok
+test_reject_foreign_and_missing_references (test_m4.DataTests.test_reject_foreign_and_missing_references) ... ok
+test_scaler_fits_training_only (test_m4.DataTests.test_scaler_fits_training_only) ... ok
+test_split_counts_and_scenario_balance (test_m4.DataTests.test_split_counts_and_scenario_balance) ... ok
+test_test_labels_cannot_change_model_alerts_or_mappings (test_m4.DataTests.test_test_labels_cannot_change_model_alerts_or_mappings) ... ok
+test_test_outcomes_cannot_change_fit_or_cutoffs (test_m4.DataTests.test_test_outcomes_cannot_change_fit_or_cutoffs) ... ok
+test_known_alternatives_and_unknown_reason_abstain (test_m4.EvidenceTests.test_known_alternatives_and_unknown_reason_abstain) ... ok
+test_last_success_on_same_account (test_m4.EvidenceTests.test_last_success_on_same_account) ... ok
+test_orphan_mapping_is_rejected (test_m4.EvidenceTests.test_orphan_mapping_is_rejected) ... ok
+test_shared_alerts_use_identical_evidence_despite_different_scores (test_m4.EvidenceTests.test_shared_alerts_use_identical_evidence_despite_different_scores) ... ok
+test_two_records_do_not_support_mapping (test_m4.EvidenceTests.test_two_records_do_not_support_mapping) ... ok
+test_weak_evidence_preserves_high_score_alert (test_m4.EvidenceTests.test_weak_evidence_preserves_high_score_alert) ... ok
+test_failure_reason_can_change_without_importing_mapping_result (test_m4.FeatureTests.test_failure_reason_can_change_without_importing_mapping_result) ... ok
+test_known_numerical_features (test_m4.FeatureTests.test_known_numerical_features) ... ok
+test_raw_ids_do_not_enter_model_even_with_time_ties (test_m4.FeatureTests.test_raw_ids_do_not_enter_model_even_with_time_ties) ... ok
+test_success_only_singleton_and_zero_denominators (test_m4.FeatureTests.test_success_only_singleton_and_zero_denominators) ... ok
+test_inference_only_input_cannot_train (test_m4.StandaloneTests.test_inference_only_input_cannot_train) ... ok
+test_missing_partition_cannot_be_silently_scored (test_m4.StandaloneTests.test_missing_partition_cannot_be_silently_scored) ... ok
+test_model_rejects_incompatible_feature_order (test_m4.StandaloneTests.test_model_rejects_incompatible_feature_order) ... ok
+test_saved_model_without_site_packages_or_labels (test_m4.StandaloneTests.test_saved_model_without_site_packages_or_labels) ... ok
+test_stricter_cutoffs_only_remove_alerts (test_m4.StandaloneTests.test_stricter_cutoffs_only_remove_alerts) ... ok
+test_delimiter_and_percent_escape_do_not_collide (test_m4.WindowTests.test_delimiter_and_percent_escape_do_not_collide) ... ok
+test_distinct_sources_remain_separate (test_m4.WindowTests.test_distinct_sources_remain_separate) ... ok
+test_duplicate_alert_keys_rejected (test_m4.WindowTests.test_duplicate_alert_keys_rejected) ... ok
+test_exact_utc_midnight_boundary_and_offsets (test_m4.WindowTests.test_exact_utc_midnight_boundary_and_offsets) ... ok
+test_id_includes_scenario_and_detector_for_independent_runs (test_m4.WindowTests.test_id_includes_scenario_and_detector_for_independent_runs) ... ok
+test_input_order_does_not_change_window_or_score_inputs (test_m4.WindowTests.test_input_order_does_not_change_window_or_score_inputs) ... ok
+test_invalid_offsets_and_local_times (test_m4.WindowTests.test_invalid_offsets_and_local_times) ... ok
+test_mixed_runs_in_same_physical_window_rejected (test_m4.WindowTests.test_mixed_runs_in_same_physical_window_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 1.064s
+
+OK
+PASS  Generated input, manifest and labels match the packaged data
+PASS  Clean fit and replay match the recorded primary results
+PASS  Independent sigmoid reconstruction for calibration and test scores
+PASS  Both methods, both calibration budgets and all four confusion matrices
+PASS  782 unique alerts, each with one mapping and traceable source records
+PASS  Saved model reproduced every alert and mapping with all label files removed
+PASS  Development pilot reproduced
+PASS  Six seeds, two calibration budgets and two methods reproduced (24 rows)
+VERIFIED

@@ -1,0 +1,180 @@
+{
+  "partition": "test",
+  "windows": 8,
+  "thresholds": {
+    "failed_login_count": 8,
+    "logistic_regression": 0.18123528
+  },
+  "alerts": [
+    {
+      "alert_id": "failed_login_count|r20270103-00009|s20270103-00009|2026-09-01T02:15:00Z",
+      "window_id": "r20270103-00009|s20270103-00009|2026-09-01T02:15:00Z",
+      "scenario_run_id": "r20270103-00009",
+      "source_id": "s20270103-00009",
+      "window_start_utc": "2026-09-01T02:15:00Z",
+      "window_end_utc_exclusive": "2026-09-01T02:20:00Z",
+      "detection_method": "failed_login_count",
+      "score": 13,
+      "threshold": 8,
+      "event_ids": [
+        "e20270103-0000114",
+        "e20270103-0000115",
+        "e20270103-0000116",
+        "e20270103-0000117",
+        "e20270103-0000118",
+        "e20270103-0000119",
+        "e20270103-0000120",
+        "e20270103-0000121",
+        "e20270103-0000122",
+        "e20270103-0000123",
+        "e20270103-0000124",
+        "e20270103-0000125",
+        "e20270103-0000126"
+      ]
+    },
+    {
+      "alert_id": "logistic_regression|r20270103-00009|s20270103-00009|2026-09-01T02:15:00Z",
+      "window_id": "r20270103-00009|s20270103-00009|2026-09-01T02:15:00Z",
+      "scenario_run_id": "r20270103-00009",
+      "source_id": "s20270103-00009",
+      "window_start_utc": "2026-09-01T02:15:00Z",
+      "window_end_utc_exclusive": "2026-09-01T02:20:00Z",
+      "detection_method": "logistic_regression",
+      "score": 0.99592595,
+      "threshold": 0.18123528,
+      "event_ids": [
+        "e20270103-0000114",
+        "e20270103-0000115",
+        "e20270103-0000116",
+        "e20270103-0000117",
+        "e20270103-0000118",
+        "e20270103-0000119",
+        "e20270103-0000120",
+        "e20270103-0000121",
+        "e20270103-0000122",
+        "e20270103-0000123",
+        "e20270103-0000124",
+        "e20270103-0000125",
+        "e20270103-0000126"
+      ]
+    },
+    {
+      "alert_id": "logistic_regression|r20270103-00011|s20270103-00011|2026-09-01T02:45:00Z",
+      "window_id": "r20270103-00011|s20270103-00011|2026-09-01T02:45:00Z",
+      "scenario_run_id": "r20270103-00011",
+      "source_id": "s20270103-00011",
+      "window_start_utc": "2026-09-01T02:45:00Z",
+      "window_end_utc_exclusive": "2026-09-01T02:50:00Z",
+      "detection_method": "logistic_regression",
+      "score": 0.92074818,
+      "threshold": 0.18123528,
+      "event_ids": [
+        "e20270103-0000139",
+        "e20270103-0000140",
+        "e20270103-0000141",
+        "e20270103-0000142",
+        "e20270103-0000143",
+        "e20270103-0000144"
+      ]
+    },
+    {
+      "alert_id": "logistic_regression|r20270103-00051|s20270103-00051|2026-09-01T12:50:00Z",
+      "window_id": "r20270103-00051|s20270103-00051|2026-09-01T12:50:00Z",
+      "scenario_run_id": "r20270103-00051",
+      "source_id": "s20270103-00051",
+      "window_start_utc": "2026-09-01T12:50:00Z",
+      "window_end_utc_exclusive": "2026-09-01T12:55:00Z",
+      "detection_method": "logistic_regression",
+      "score": 0.20197892,
+      "threshold": 0.18123528,
+      "event_ids": [
+        "e20270103-0000628",
+        "e20270103-0000629",
+        "e20270103-0000630",
+        "e20270103-0000631",
+        "e20270103-0000632",
+        "e20270103-0000633"
+      ]
+    },
+    {
+      "alert_id": "logistic_regression|r20270103-00074|s20270103-00074|2026-09-01T18:30:00Z",
+      "window_id": "r20270103-00074|s20270103-00074|2026-09-01T18:30:00Z",
+      "scenario_run_id": "r20270103-00074",
+      "source_id": "s20270103-00074",
+      "window_start_utc": "2026-09-01T18:30:00Z",
+      "window_end_utc_exclusive": "2026-09-01T18:35:00Z",
+      "detection_method": "logistic_regression",
+      "score": 0.41831199,
+      "threshold": 0.18123528,
+      "event_ids": [
+        "e20270103-0000926",
+        "e20270103-0000927",
+        "e20270103-0000928"
+      ]
+    }
+  ],
+  "mappings": [
+    {
+      "alert_id": "failed_login_count|r20270103-00009|s20270103-00009|2026-09-01T02:15:00Z",
+      "status": "insufficient_evidence",
+      "technique_id": null,
+      "technique_name": null,
+      "reason_code": "failure_reason_unavailable",
+      "rationale": "One or more failures have a missing or unrecognized reason.",
+      "evidence_event_ids": [
+        "e20270103-0000121"
+      ]
+    },
+    {
+      "alert_id": "logistic_regression|r20270103-00009|s20270103-00009|2026-09-01T02:15:00Z",
+      "status": "insufficient_evidence",
+      "technique_id": null,
+      "technique_name": null,
+      "reason_code": "failure_reason_unavailable",
+      "rationale": "One or more failures have a missing or unrecognized reason.",
+      "evidence_event_ids": [
+        "e20270103-0000121"
+      ]
+    },
+    {
+      "alert_id": "logistic_regression|r20270103-00011|s20270103-00011|2026-09-01T02:45:00Z",
+      "status": "proposed",
+      "technique_id": "T1110",
+      "technique_name": "Brute Force",
+      "reason_code": "repeated_invalid_credentials",
+      "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+      "evidence_event_ids": [
+        "e20270103-0000139",
+        "e20270103-0000140",
+        "e20270103-0000141",
+        "e20270103-0000142",
+        "e20270103-0000143",
+        "e20270103-0000144"
+      ]
+    },
+    {
+      "alert_id": "logistic_regression|r20270103-00051|s20270103-00051|2026-09-01T12:50:00Z",
+      "status": "insufficient_evidence",
+      "technique_id": null,
+      "technique_name": null,
+      "reason_code": "alternative_failure_reason",
+      "rationale": "The logs include a service error or account lock with an alternative explanation.",
+      "evidence_event_ids": [
+        "e20270103-0000630"
+      ]
+    },
+    {
+      "alert_id": "logistic_regression|r20270103-00074|s20270103-00074|2026-09-01T18:30:00Z",
+      "status": "proposed",
+      "technique_id": "T1110",
+      "technique_name": "Brute Force",
+      "reason_code": "repeated_invalid_credentials",
+      "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+      "evidence_event_ids": [
+        "e20270103-0000926",
+        "e20270103-0000927",
+        "e20270103-0000928"
+      ]
+    }
+  ]
+}

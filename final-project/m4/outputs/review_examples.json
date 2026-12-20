@@ -1,0 +1,425 @@
+{
+  "suspicious_insufficient_evidence": {
+    "reference": {
+      "label": "suspicious",
+      "technique": "T1110",
+      "sufficiency": "insufficient",
+      "case": "incomplete"
+    },
+    "alert": {
+      "alert_id": "logistic_regression|r20270103-00009|s20270103-00009|2026-09-01T02:15:00Z",
+      "window_id": "r20270103-00009|s20270103-00009|2026-09-01T02:15:00Z",
+      "scenario_run_id": "r20270103-00009",
+      "source_id": "s20270103-00009",
+      "window_start_utc": "2026-09-01T02:15:00Z",
+      "window_end_utc_exclusive": "2026-09-01T02:20:00Z",
+      "detection_method": "logistic_regression",
+      "score": 0.99592595,
+      "threshold": 0.18123528,
+      "event_ids": [
+        "e20270103-0000114",
+        "e20270103-0000115",
+        "e20270103-0000116",
+        "e20270103-0000117",
+        "e20270103-0000118",
+        "e20270103-0000119",
+        "e20270103-0000120",
+        "e20270103-0000121",
+        "e20270103-0000122",
+        "e20270103-0000123",
+        "e20270103-0000124",
+        "e20270103-0000125",
+        "e20270103-0000126"
+      ]
+    },
+    "mapping": {
+      "alert_id": "logistic_regression|r20270103-00009|s20270103-00009|2026-09-01T02:15:00Z",
+      "status": "insufficient_evidence",
+      "technique_id": null,
+      "technique_name": null,
+      "reason_code": "failure_reason_unavailable",
+      "rationale": "One or more failures have a missing or unrecognized reason.",
+      "evidence_event_ids": [
+        "e20270103-0000121"
+      ]
+    },
+    "records": [
+      {
+        "event_id": "e20270103-0000114",
+        "run_id": "r20270103-00009",
+        "timestamp": "2026-09-01T02:16:41.004000Z",
+        "source_id": "s20270103-00009",
+        "account_id": "s20270103-00009-u2",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000115",
+        "run_id": "r20270103-00009",
+        "timestamp": "2026-09-01T02:16:49.111000Z",
+        "source_id": "s20270103-00009",
+        "account_id": "s20270103-00009-u1",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000116",
+        "run_id": "r20270103-00009",
+        "timestamp": "2026-09-01T02:16:50.874000Z",
+        "source_id": "s20270103-00009",
+        "account_id": "s20270103-00009-u3",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000117",
+        "run_id": "r20270103-00009",
+        "timestamp": "2026-09-01T02:16:52.664000Z",
+        "source_id": "s20270103-00009",
+        "account_id": "s20270103-00009-u2",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000118",
+        "run_id": "r20270103-00009",
+        "timestamp": "2026-09-01T02:16:54.197000Z",
+        "source_id": "s20270103-00009",
+        "account_id": "s20270103-00009-u3",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000119",
+        "run_id": "r20270103-00009",
+        "timestamp": "2026-09-01T02:17:12.799000Z",
+        "source_id": "s20270103-00009",
+        "account_id": "s20270103-00009-u1",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000120",
+        "run_id": "r20270103-00009",
+        "timestamp": "2026-09-01T02:17:16.543000Z",
+        "source_id": "s20270103-00009",
+        "account_id": "s20270103-00009-u4",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000121",
+        "run_id": "r20270103-00009",
+        "timestamp": "2026-09-01T02:17:48.483000Z",
+        "source_id": "s20270103-00009",
+        "account_id": "s20270103-00009-u3",
+        "outcome": "failure",
+        "failure_reason": ""
+      },
+      {
+        "event_id": "e20270103-0000122",
+        "run_id": "r20270103-00009",
+        "timestamp": "2026-09-01T02:17:52.359000Z",
+        "source_id": "s20270103-00009",
+        "account_id": "s20270103-00009-u2",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000123",
+        "run_id": "r20270103-00009",
+        "timestamp": "2026-09-01T02:17:53.686000Z",
+        "source_id": "s20270103-00009",
+        "account_id": "s20270103-00009-u3",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000124",
+        "run_id": "r20270103-00009",
+        "timestamp": "2026-09-01T02:18:15.353000Z",
+        "source_id": "s20270103-00009",
+        "account_id": "s20270103-00009-u4",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000125",
+        "run_id": "r20270103-00009",
+        "timestamp": "2026-09-01T02:18:22.776000Z",
+        "source_id": "s20270103-00009",
+        "account_id": "s20270103-00009-u1",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000126",
+        "run_id": "r20270103-00009",
+        "timestamp": "2026-09-01T02:18:26.152000Z",
+        "source_id": "s20270103-00009",
+        "account_id": "s20270103-00009-u4",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      }
+    ]
+  },
+  "suspicious_proposed": {
+    "reference": {
+      "label": "suspicious",
+      "technique": "T1110",
+      "sufficiency": "sufficient",
+      "case": "repeated"
+    },
+    "alert": {
+      "alert_id": "logistic_regression|r20270103-00011|s20270103-00011|2026-09-01T02:45:00Z",
+      "window_id": "r20270103-00011|s20270103-00011|2026-09-01T02:45:00Z",
+      "scenario_run_id": "r20270103-00011",
+      "source_id": "s20270103-00011",
+      "window_start_utc": "2026-09-01T02:45:00Z",
+      "window_end_utc_exclusive": "2026-09-01T02:50:00Z",
+      "detection_method": "logistic_regression",
+      "score": 0.92074818,
+      "threshold": 0.18123528,
+      "event_ids": [
+        "e20270103-0000139",
+        "e20270103-0000140",
+        "e20270103-0000141",
+        "e20270103-0000142",
+        "e20270103-0000143",
+        "e20270103-0000144"
+      ]
+    },
+    "mapping": {
+      "alert_id": "logistic_regression|r20270103-00011|s20270103-00011|2026-09-01T02:45:00Z",
+      "status": "proposed",
+      "technique_id": "T1110",
+      "technique_name": "Brute Force",
+      "reason_code": "repeated_invalid_credentials",
+      "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+      "evidence_event_ids": [
+        "e20270103-0000139",
+        "e20270103-0000140",
+        "e20270103-0000141",
+        "e20270103-0000142",
+        "e20270103-0000143",
+        "e20270103-0000144"
+      ]
+    },
+    "records": [
+      {
+        "event_id": "e20270103-0000139",
+        "run_id": "r20270103-00011",
+        "timestamp": "2026-09-01T02:47:33.223000Z",
+        "source_id": "s20270103-00011",
+        "account_id": "s20270103-00011-u4",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000140",
+        "run_id": "r20270103-00011",
+        "timestamp": "2026-09-01T02:47:38.027000Z",
+        "source_id": "s20270103-00011",
+        "account_id": "s20270103-00011-u4",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000141",
+        "run_id": "r20270103-00011",
+        "timestamp": "2026-09-01T02:48:13.515000Z",
+        "source_id": "s20270103-00011",
+        "account_id": "s20270103-00011-u1",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000142",
+        "run_id": "r20270103-00011",
+        "timestamp": "2026-09-01T02:48:43.976000Z",
+        "source_id": "s20270103-00011",
+        "account_id": "s20270103-00011-u3",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000143",
+        "run_id": "r20270103-00011",
+        "timestamp": "2026-09-01T02:48:50.202000Z",
+        "source_id": "s20270103-00011",
+        "account_id": "s20270103-00011-u3",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000144",
+        "run_id": "r20270103-00011",
+        "timestamp": "2026-09-01T02:49:04.489000Z",
+        "source_id": "s20270103-00011",
+        "account_id": "s20270103-00011-u3",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      }
+    ]
+  },
+  "benign_insufficient_evidence": {
+    "reference": {
+      "label": "benign",
+      "technique": "",
+      "sufficiency": "not_applicable",
+      "case": "lock"
+    },
+    "alert": {
+      "alert_id": "logistic_regression|r20270103-00051|s20270103-00051|2026-09-01T12:50:00Z",
+      "window_id": "r20270103-00051|s20270103-00051|2026-09-01T12:50:00Z",
+      "scenario_run_id": "r20270103-00051",
+      "source_id": "s20270103-00051",
+      "window_start_utc": "2026-09-01T12:50:00Z",
+      "window_end_utc_exclusive": "2026-09-01T12:55:00Z",
+      "detection_method": "logistic_regression",
+      "score": 0.20197892,
+      "threshold": 0.18123528,
+      "event_ids": [
+        "e20270103-0000628",
+        "e20270103-0000629",
+        "e20270103-0000630",
+        "e20270103-0000631",
+        "e20270103-0000632",
+        "e20270103-0000633"
+      ]
+    },
+    "mapping": {
+      "alert_id": "logistic_regression|r20270103-00051|s20270103-00051|2026-09-01T12:50:00Z",
+      "status": "insufficient_evidence",
+      "technique_id": null,
+      "technique_name": null,
+      "reason_code": "alternative_failure_reason",
+      "rationale": "The logs include a service error or account lock with an alternative explanation.",
+      "evidence_event_ids": [
+        "e20270103-0000630"
+      ]
+    },
+    "records": [
+      {
+        "event_id": "e20270103-0000628",
+        "run_id": "r20270103-00051",
+        "timestamp": "2026-09-01T12:51:59.158000Z",
+        "source_id": "s20270103-00051",
+        "account_id": "s20270103-00051-u1",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000629",
+        "run_id": "r20270103-00051",
+        "timestamp": "2026-09-01T12:52:02.339000Z",
+        "source_id": "s20270103-00051",
+        "account_id": "s20270103-00051-u1",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000630",
+        "run_id": "r20270103-00051",
+        "timestamp": "2026-09-01T12:52:09.469000Z",
+        "source_id": "s20270103-00051",
+        "account_id": "s20270103-00051-u1",
+        "outcome": "failure",
+        "failure_reason": "account_locked"
+      },
+      {
+        "event_id": "e20270103-0000631",
+        "run_id": "r20270103-00051",
+        "timestamp": "2026-09-01T12:52:17.545000Z",
+        "source_id": "s20270103-00051",
+        "account_id": "s20270103-00051-u1",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000632",
+        "run_id": "r20270103-00051",
+        "timestamp": "2026-09-01T12:52:17.933000Z",
+        "source_id": "s20270103-00051",
+        "account_id": "s20270103-00051-u1",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000633",
+        "run_id": "r20270103-00051",
+        "timestamp": "2026-09-01T12:52:26.945000Z",
+        "source_id": "s20270103-00051",
+        "account_id": "s20270103-00051-u1",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      }
+    ]
+  },
+  "benign_proposed": {
+    "reference": {
+      "label": "benign",
+      "technique": "",
+      "sufficiency": "not_applicable",
+      "case": "retry"
+    },
+    "alert": {
+      "alert_id": "logistic_regression|r20270103-00074|s20270103-00074|2026-09-01T18:30:00Z",
+      "window_id": "r20270103-00074|s20270103-00074|2026-09-01T18:30:00Z",
+      "scenario_run_id": "r20270103-00074",
+      "source_id": "s20270103-00074",
+      "window_start_utc": "2026-09-01T18:30:00Z",
+      "window_end_utc_exclusive": "2026-09-01T18:35:00Z",
+      "detection_method": "logistic_regression",
+      "score": 0.41831199,
+      "threshold": 0.18123528,
+      "event_ids": [
+        "e20270103-0000926",
+        "e20270103-0000927",
+        "e20270103-0000928"
+      ]
+    },
+    "mapping": {
+      "alert_id": "logistic_regression|r20270103-00074|s20270103-00074|2026-09-01T18:30:00Z",
+      "status": "proposed",
+      "technique_id": "T1110",
+      "technique_name": "Brute Force",
+      "reason_code": "repeated_invalid_credentials",
+      "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+      "evidence_event_ids": [
+        "e20270103-0000926",
+        "e20270103-0000927",
+        "e20270103-0000928"
+      ]
+    },
+    "records": [
+      {
+        "event_id": "e20270103-0000926",
+        "run_id": "r20270103-00074",
+        "timestamp": "2026-09-01T18:34:18.431000Z",
+        "source_id": "s20270103-00074",
+        "account_id": "s20270103-00074-u1",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000927",
+        "run_id": "r20270103-00074",
+        "timestamp": "2026-09-01T18:34:18.959000Z",
+        "source_id": "s20270103-00074",
+        "account_id": "s20270103-00074-u1",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      },
+      {
+        "event_id": "e20270103-0000928",
+        "run_id": "r20270103-00074",
+        "timestamp": "2026-09-01T18:34:28.659000Z",
+        "source_id": "s20270103-00074",
+        "account_id": "s20270103-00074-u1",
+        "outcome": "failure",
+        "failure_reason": "invalid_credentials"
+      }
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "partitions": {
+    "train": {
+      "runs": 3000,
+      "windows": 6000,
+      "events": 40338,
+      "classes": {
+        "benign": 4800,
+        "suspicious": 1200
+      }
+    },
+    "calibration": {
+      "runs": 1000,
+      "windows": 2000,
+      "events": 13499,
+      "classes": {
+        "benign": 1600,
+        "suspicious": 400
+      }
+    },
+    "test": {
+      "runs": 1000,
+      "windows": 2000,
+      "events": 13140,
+      "classes": {
+        "benign": 1600,
+        "suspicious": 400
+      }
+    }
+  },
+  "calibration": {
+    "failed_login_count": {
+      "selected_threshold": 8,
+      "target_false_positive_rate": 0.05,
+      "benign_windows": 1600,
+      "suspicious_windows": 400,
+      "selected_recall": 0.62,
+      "selected_false_positive_rate": 0.04375,
+      "zero_alerts": false
+    },
+    "logistic_regression": {
+      "selected_threshold": 0.18123528,
+      "benign_windows": 1600,
+      "suspicious_windows": 400,
+      "selected_recall": 0.965,
+      "selected_false_positive_rate": 0.05,
+      "target_false_positive_rate": 0.05,
+      "zero_alerts": false
+    }
+  },
+  "test": {
+    "failed_login_count": {
+      "windows": 2000,
+      "alerts": 317,
+      "tp": 250,
+      "fp": 67,
+      "tn": 1533,
+      "fn": 150,
+      "precision": 0.7886435331230284,
+      "recall": 0.625,
+      "f1": 0.697350069735007,
+      "fpr": 0.041875,
+      "meets_recall_target": false,
+      "meets_fpr_target": true
+    },
+    "logistic_regression": {
+      "windows": 2000,
+      "alerts": 465,
+      "tp": 382,
+      "fp": 83,
+      "tn": 1517,
+      "fn": 18,
+      "precision": 0.821505376344086,
+      "recall": 0.955,
+      "f1": 0.8832369942196532,
+      "fpr": 0.051875,
+      "meets_recall_target": true,
+      "meets_fpr_target": false
+    }
+  },
+  "mapping_on_test_alerts": {
+    "failed_login_count": {
+      "alerts": 317,
+      "proposed": 172,
+      "abstained": 145,
+      "coverage": 0.5425867507886435,
+      "proposed_on_benign": 0,
+      "proposals_with_reference": 172,
+      "matching_technique": 172,
+      "technique_agreement": 1.0,
+      "insufficient_reference_alerts": 78,
+      "withheld_on_insufficient": 78,
+      "withholding_rate": 1.0,
+      "decision_reasons": {
+        "alternative_failure_reason": 83,
+        "failure_reason_unavailable": 60,
+        "possible_user_retry": 2,
+        "repeated_invalid_credentials": 172
+      }
+    },
+    "logistic_regression": {
+      "alerts": 465,
+      "proposed": 320,
+      "abstained": 145,
+      "coverage": 0.6881720430107527,
+      "proposed_on_benign": 43,
+      "proposals_with_reference": 277,
+      "matching_technique": 277,
+      "technique_agreement": 1.0,
+      "insufficient_reference_alerts": 105,
+      "withheld_on_insufficient": 105,
+      "withholding_rate": 1.0,
+      "decision_reasons": {
+        "alternative_failure_reason": 40,
+        "failure_reason_unavailable": 80,
+        "possible_user_retry": 7,
+        "repeated_invalid_credentials": 320,
+        "too_few_invalid_credential_failures": 18
+      }
+    }
+  },
+  "m3_replay": {
+    "original_threshold": 4,
+    "original_m3": {
+      "windows": 8,
+      "alerts": 5,
+      "tp": 2,
+      "fp": 3,
+      "tn": 3,
+      "fn": 0,
+      "precision": 0.4,
+      "recall": 1.0,
+      "f1": 0.5714285714285714,
+      "fpr": 0.5,
+      "meets_recall_target": true,
+      "meets_fpr_target": false
+    },
+    "frozen_m4_methods": {
+      "failed_login_count": {
+        "windows": 8,
+        "alerts": 0,
+        "tp": 0,
+        "fp": 0,
+        "tn": 6,
+        "fn": 2,
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "fpr": 0.0,
+        "meets_recall_target": false,
+        "meets_fpr_target": true
+      },
+      "logistic_regression": {
+        "windows": 8,
+        "alerts": 2,
+        "tp": 2,
+        "fp": 0,
+        "tn": 6,
+        "fn": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "fpr": 0.0,
+        "meets_recall_target": true,
+        "meets_fpr_target": true
+      }
+    }
+  }
+}

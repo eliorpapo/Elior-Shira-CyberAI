@@ -1,0 +1,9 @@
+window_id,scenario_run_id,source_id,window_start_utc,failure_count,failure_rate,distinct_accounts,span_seconds,mean_gap_seconds,gap_sd_seconds,service_or_lock_fraction,multiple_failed_accounts,last_attempt_success,failed_login_count_score,failed_login_count_alert,logistic_regression_score,logistic_regression_alert,case,reference,reference_technique,evidence_sufficiency,original_m3_alert
+test-01|demo-boundary|2026-12-09T10:00:00Z,test-01,demo-boundary,2026-12-09T10:00:00Z,3,1.0,1,299.999999,149.9999995,48.0000005,0.0,0,0,3,0,0.15963334,0,demo-boundary,benign,,not_applicable,0
+test-01|demo-evidence|2026-12-09T10:00:00Z,test-01,demo-evidence,2026-12-09T10:00:00Z,5,1.0,2,287.0,71.75,38.54461700419398,0.0,1,0,5,0,0.80122524,1,demo-evidence,suspicious,T1110,sufficient,1
+test-01|demo-incomplete|2026-12-09T10:00:00Z,test-01,demo-incomplete,2026-12-09T10:00:00Z,4,1.0,2,248.0,82.66666666666667,10.402991022884823,0.0,1,0,4,0,0.7517278,1,demo-incomplete,suspicious,T1110,insufficient,1
+test-01|demo-service-error|2026-12-09T10:00:00Z,test-01,demo-service-error,2026-12-09T10:00:00Z,4,1.0,2,172.0,57.333333333333336,42.429025704371554,0.75,1,0,4,0,6.267e-05,0,demo-service-error,benign,,not_applicable,1
+test-01|demo-boundary|2026-12-09T10:05:00Z,test-01,demo-boundary,2026-12-09T10:05:00Z,2,0.6666666666666666,1,72.0,36.0,7.0,0.0,0,1,2,0,0.00860744,0,demo-boundary,benign,,not_applicable,0
+test-02|demo-lock|2026-12-10T11:00:00Z,test-02,demo-lock,2026-12-10T11:00:00Z,4,1.0,1,158.0,52.666666666666664,6.182412330330469,0.25,0,0,4,0,0.01339522,0,demo-lock,benign,,not_applicable,1
+test-02|demo-normal|2026-12-10T11:00:00Z,test-02,demo-normal,2026-12-10T11:00:00Z,1,0.3333333333333333,2,251.0,125.5,68.5,0.0,0,1,1,0,0.00038008,0,demo-normal,benign,,not_applicable,0
+test-02|demo-retry|2026-12-10T11:00:00Z,test-02,demo-retry,2026-12-10T11:00:00Z,4,0.8,1,176.0,44.0,32.17141588429082,0.0,0,1,4,0,0.02322141,0,demo-retry,benign,,not_applicable,1

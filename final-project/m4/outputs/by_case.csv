@@ -1,0 +1,17 @@
+case,method,windows,alerts,tp,fp,tn,fn
+background,failed_login_count,1000,0,0,0,1000,0
+background,logistic_regression,1000,5,0,5,995,0
+incomplete,failed_login_count,100,76,76,0,0,24
+incomplete,logistic_regression,100,95,95,0,0,5
+lock,failed_login_count,80,0,0,0,80,0
+lock,logistic_regression,80,14,0,14,66,0
+outage,failed_login_count,120,67,0,67,53,0
+outage,logistic_regression,120,11,0,11,109,0
+repeated,failed_login_count,260,174,174,0,0,86
+repeated,logistic_regression,260,257,257,0,0,3
+retry,failed_login_count,160,0,0,0,160,0
+retry,logistic_regression,160,52,0,52,108,0
+routine,failed_login_count,240,0,0,0,240,0
+routine,logistic_regression,240,1,0,1,239,0
+subtle,failed_login_count,40,0,0,0,0,40
+subtle,logistic_regression,40,30,30,0,0,10

@@ -1,0 +1,9 @@
+scenario_run_id,source_id,window_start_utc,detection_label,reference_technique,evidence_sufficiency
+test-01,demo-evidence,2026-12-09T10:00:00Z,suspicious,T1110,sufficient
+test-01,demo-incomplete,2026-12-09T10:00:00Z,suspicious,T1110,insufficient
+test-01,demo-service-error,2026-12-09T10:00:00Z,benign,,not_applicable
+test-01,demo-boundary,2026-12-09T10:00:00Z,benign,,not_applicable
+test-01,demo-boundary,2026-12-09T10:05:00Z,benign,,not_applicable
+test-02,demo-retry,2026-12-10T11:00:00Z,benign,,not_applicable
+test-02,demo-normal,2026-12-10T11:00:00Z,benign,,not_applicable
+test-02,demo-lock,2026-12-10T11:00:00Z,benign,,not_applicable

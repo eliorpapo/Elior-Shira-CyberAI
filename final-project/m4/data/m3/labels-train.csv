@@ -1,0 +1,7 @@
+scenario_run_id,source_id,window_start_utc,detection_label,reference_technique,evidence_sufficiency
+train-01,demo-train-routine,2026-12-01T09:00:00Z,benign,,not_applicable
+train-02,demo-train-retry,2026-12-02T09:00:00Z,benign,,not_applicable
+train-03,demo-train-outage,2026-12-03T09:00:00Z,benign,,not_applicable
+train-04,demo-train-short,2026-12-04T09:00:00Z,suspicious,T1110,sufficient
+train-05,demo-train-evidence,2026-12-05T09:00:00Z,suspicious,T1110,sufficient
+train-06,demo-train-gap,2026-12-06T09:00:00Z,suspicious,T1110,insufficient

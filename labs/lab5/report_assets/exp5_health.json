@@ -1,0 +1,1 @@
+{"status":"ok","backend":"treelite-gtil-cpu","max_batch_size":64,"max_wait_ms":15.0,"total_requests":2891,"total_rows":33335,"total_batches":1321,"avg_dynamic_batch_rows":25.2}

@@ -1,0 +1,96 @@
+CPython 3.12.16 | SQLite 3.55.0
+test_bad_status_or_misleading_success (test_pipeline.InputTests.test_bad_status_or_misleading_success) ... ok
+test_batch_id_changes_even_if_only_a_quiet_event_changes (test_pipeline.InputTests.test_batch_id_changes_even_if_only_a_quiet_event_changes) ... ok
+test_empty_input (test_pipeline.InputTests.test_empty_input) ... ok
+test_extra_label_file_ignored_and_input_order_stable (test_pipeline.InputTests.test_extra_label_file_ignored_and_input_order_stable) ... ok
+test_missing_file (test_pipeline.InputTests.test_missing_file) ... ok
+test_model_edit_detected (test_pipeline.InputTests.test_model_edit_detected) ... ok
+test_no_alert_is_valid (test_pipeline.InputTests.test_no_alert_is_valid) ... ok
+test_no_offset (test_pipeline.InputTests.test_no_offset) ... ok
+test_outage_routes_only_to_count_lane (test_pipeline.InputTests.test_outage_routes_only_to_count_lane) ... ok
+test_rendered_csv_cannot_close_script_element (test_pipeline.InputTests.test_rendered_csv_cannot_close_script_element) ... ok
+test_review_cannot_include_training_or_calibration (test_pipeline.InputTests.test_review_cannot_include_training_or_calibration) ... ok
+test_split_conflict (test_pipeline.InputTests.test_split_conflict) ... ok
+test_start_inclusive_next_boundary_and_offsets (test_pipeline.InputTests.test_start_inclusive_next_boundary_and_offsets) ... ok
+test_two_runs_cannot_share_source_and_time (test_pipeline.InputTests.test_two_runs_cannot_share_source_and_time) ... ok
+test_undeclared_run (test_pipeline.InputTests.test_undeclared_run) ... ok
+test_wrong_field_count (test_pipeline.InputTests.test_wrong_field_count) ... ok
+test_wrong_header_or_label_injection (test_pipeline.InputTests.test_wrong_header_or_label_injection) ... ok
+test_agrees_with_frozen_m4_stricter_entrypoint (test_pipeline.IntegrationTests.test_agrees_with_frozen_m4_stricter_entrypoint) ... ok
+test_alert_ids_distinguish_methods_runs_and_escaped_fields (test_pipeline.IntegrationTests.test_alert_ids_distinguish_methods_runs_and_escaped_fields) ... ok
+test_different_output_is_never_overwritten (test_pipeline.IntegrationTests.test_different_output_is_never_overwritten) ... ok
+test_dual_alerts_link_to_one_case (test_pipeline.IntegrationTests.test_dual_alerts_link_to_one_case) ... ok
+test_error_exit_no_partial_output_then_recover (test_pipeline.IntegrationTests.test_error_exit_no_partial_output_then_recover) ... ok
+test_event_citations_are_local_and_time_ordered (test_pipeline.IntegrationTests.test_event_citations_are_local_and_time_ordered) ... ok
+test_expected_delivery_counts (test_pipeline.IntegrationTests.test_expected_delivery_counts) ... ok
+test_high_score_does_not_force_a_mapping (test_pipeline.IntegrationTests.test_high_score_does_not_force_a_mapping) ... ok
+test_m4_comparison_retained_alongside_m5 (test_pipeline.IntegrationTests.test_m4_comparison_retained_alongside_m5) ... ok
+test_no_reference_data_or_decisions_in_detection (test_pipeline.IntegrationTests.test_no_reference_data_or_decisions_in_detection) ... ok
+test_score_explanation_reconstructs_probability (test_pipeline.IntegrationTests.test_score_explanation_reconstructs_probability) ... ok
+test_accept_requires_all_citations (test_review.ReviewTests.test_accept_requires_all_citations) ... ok
+test_blank_or_invalid_reason_reviewer_and_action (test_review.ReviewTests.test_blank_or_invalid_reason_reviewer_and_action) ... ok
+test_cannot_accept_an_abstention (test_review.ReviewTests.test_cannot_accept_an_abstention) ... ok
+test_concurrent_writers_commit_one_revision (test_review.ReviewTests.test_concurrent_writers_commit_one_revision) ... ok
+test_damaged_snapshot_is_detected_on_reopen (test_review.ReviewTests.test_damaged_snapshot_is_detected_on_reopen) ... ok
+test_database_rejects_edits_and_deletion (test_review.ReviewTests.test_database_rejects_edits_and_deletion) ... ok
+test_open_evidence_request_tracks_both_alerts (test_review.ReviewTests.test_open_evidence_request_tracks_both_alerts) ... ok
+test_reject_foreign_or_repeated_event_ids (test_review.ReviewTests.test_reject_foreign_or_repeated_event_ids) ... ok
+test_requires_a_cited_event_even_for_a_challenge (test_review.ReviewTests.test_requires_a_cited_event_even_for_a_challenge) ... ok
+test_review_is_persistent_even_after_rebuilding (test_review.ReviewTests.test_review_is_persistent_even_after_rebuilding) ... ok
+test_revision_keeps_recommendation_and_original_reason (test_review.ReviewTests.test_revision_keeps_recommendation_and_original_reason) ... ok
+test_separate_batches_cannot_reuse_history (test_review.ReviewTests.test_separate_batches_cannot_reuse_history) ... ok
+test_stale_batch_and_stale_revision (test_review.ReviewTests.test_stale_batch_and_stale_revision) ... ok
+test_unknown_case_and_recommendation_override (test_review.ReviewTests.test_unknown_case_and_recommendation_override) ... ok
+test_http_create_reload_and_stale_replay (test_review.ServerTests.test_http_create_reload_and_stale_replay) ... ok
+test_invalid_requests_are_not_saved (test_review.ServerTests.test_invalid_requests_are_not_saved) ... ok
+test_no_false_acknowledgement_on_disk_error (test_review.ServerTests.test_no_false_acknowledgement_on_disk_error) ... ok
+test_server_local_and_no_arbitrary_file_access (test_review.ServerTests.test_server_local_and_no_arbitrary_file_access) ... ok
+test_wrong_origin_and_token (test_review.ServerTests.test_wrong_origin_and_token) ... ok
+
+----------------------------------------------------------------------
+Ran 47 tests in 1.043s
+
+OK
+EXPECTED ERROR  exit 2  ERROR | examples/invalid/events.csv:3: duplicate event ID 'e1'
+PASS  Invalid input leaves no output. Retry the same destination with valid input.
+PASS  Two independent demo runs produced all eight reference files byte for byte
+PASS  Identical rerun accepted. Three scripted records retrieved from fresh SQLite connections.
+PASS  Count-only example reproduced. No priority case or suggested technique.
+PASS  27 CSV rows independently reconstructed from confusion counts
+PASS  Rates and targets recalculated for 24 detector and queue comparisons
+Rebuilding followup ...
+december 10000 windows
+  m4_failed_login_count     TP 1280 FP  350  recall 64.0000%  FPR  4.3750%
+  m4_logistic_regression    TP 1931 FP  404  recall 96.5500%  FPR  5.0500%
+  m4_union                  TP 1932 FP  723  recall 96.6000%  FPR  9.0375%
+  m5_failed_login_count     TP 1085 FP  294  recall 54.2500%  FPR  3.6750%
+  m5_logistic_regression    TP 1896 FP  281  recall 94.8000%  FPR  3.5125%
+  m5_union                  TP 1897 FP  549  recall 94.8500%  FPR  6.8625%
+m4_test 2000 windows
+  m4_failed_login_count     TP  250 FP   67  recall 62.5000%  FPR  4.1875%
+  m4_logistic_regression    TP  382 FP   83  recall 95.5000%  FPR  5.1875%
+  m4_union                  TP  384 FP  142  recall 96.0000%  FPR  8.8750%
+  m5_failed_login_count     TP  199 FP   58  recall 49.7500%  FPR  3.6250%
+  m5_logistic_regression    TP  376 FP   66  recall 94.0000%  FPR  4.1250%
+  m5_union                  TP  376 FP  117  recall 94.0000%  FPR  7.3125%
+m5_new 10000 windows
+  m4_failed_login_count     TP 1253 FP  386  recall 62.6500%  FPR  4.8250%
+  m4_logistic_regression    TP 1932 FP  462  recall 96.6000%  FPR  5.7750%
+  m4_union                  TP 1932 FP  813  recall 96.6000%  FPR 10.1625%
+  m5_failed_login_count     TP 1076 FP  323  recall 53.8000%  FPR  4.0375%
+  m5_logistic_regression    TP 1894 FP  304  recall 94.7000%  FPR  3.8000%
+  m5_union                  TP 1894 FP  602  recall 94.7000%  FPR  7.5250%
+retry_shift 10000 windows
+  m4_failed_login_count     TP 1266 FP  373  recall 63.3000%  FPR  4.6625%
+  m4_logistic_regression    TP 1920 FP  691  recall 96.0000%  FPR  8.6375%
+  m4_union                  TP 1921 FP 1027  recall 96.0500%  FPR 12.8375%
+  m5_failed_login_count     TP 1086 FP  315  recall 54.3000%  FPR  3.9375%
+  m5_logistic_regression    TP 1889 FP  509  recall 94.4500%  FPR  6.3625%
+  m5_union                  TP 1890 FP  794  recall 94.5000%  FPR  9.9250%
+PASS  Pinned M4 CSVs, separated sample identities and all 32,000 scored windows
+Rebuilding confirmation ...
+PASS  New 10,000-window end-to-end confirmation through the label-free loader
+  priority   TP 1881  FP 281  recall 94.0500%  FPR 3.5125%
+  count      TP 1066  FP 305  recall 53.3000%  FPR 3.8125%
+  union      TP 1882  FP 553  recall 94.1000%  FPR 6.9125%
+VERIFIED | FULL

@@ -1,0 +1,56 @@
+{
+  "count": {
+    "f1": 0.6324532779590626,
+    "fn": 934,
+    "fp": 305,
+    "fpr": 0.038125,
+    "precision": 0.7775346462436178,
+    "recall": 0.533,
+    "tn": 7695,
+    "tp": 1066
+  },
+  "priority": {
+    "f1": 0.9038923594425757,
+    "fn": 119,
+    "fp": 281,
+    "fpr": 0.035125,
+    "precision": 0.8700277520814061,
+    "recall": 0.9405,
+    "tn": 7719,
+    "tp": 1881
+  },
+  "seed": 20270112,
+  "summary": {
+    "alerts": 3533,
+    "batch_id": "1345635cfa80c81894c6a0a03c46dc7657f32bc4e4ec011a8f35700bec835499",
+    "by_detector": {
+      "failed_login_count": 1371,
+      "logistic_regression": 2162
+    },
+    "cases": 2435,
+    "comparison_only": 273,
+    "events": 66843,
+    "model_sha256": "0c18f03dfdfe302b9ebdb277cf5e9d1c8ce0781d2467094dcc02f3e358fd0263",
+    "priority_cases": 2162,
+    "proposals": 1564,
+    "quiet_windows": 7565,
+    "runs": 5000,
+    "schema": 1,
+    "thresholds": {
+      "failed_login_count": 9,
+      "logistic_regression": 0.28734624
+    },
+    "windows": 10000,
+    "withheld": 871
+  },
+  "union": {
+    "f1": 0.8487034949267193,
+    "fn": 118,
+    "fp": 553,
+    "fpr": 0.069125,
+    "precision": 0.7728952772073922,
+    "recall": 0.941,
+    "tn": 7447,
+    "tp": 1882
+  }
+}

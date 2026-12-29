@@ -1,0 +1,1178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Login review · CyberAI</title>
+<style>* {
+  box-sizing: border-box;
+}
+:root {
+  --ink: #142d42;
+  --teal: #006e67;
+  --line: #d9e3e9;
+  --muted: #50667a;
+  --bg: #f2f6f8;
+  --mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font:
+    14px/1.45 system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+.wrap {
+  max-width: 1580px;
+  margin: auto;
+  padding: 0 3.2%;
+}
+header {
+  color: #fff;
+  background: #102a40;
+}
+.top,
+.brand,
+.intro,
+.context,
+.line,
+.stats,
+footer,
+#stats,
+#nav {
+  display: flex;
+  align-items: center;
+}
+.top {
+  height: 66px;
+  gap: 18px;
+}
+.brand {
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+.brand svg {
+  width: 30px;
+}
+.divider {
+  height: 22px;
+  background: #426071;
+  width: 1px;
+}
+.station {
+  color: #ccdae3;
+  font-weight: 500;
+}
+#mode {
+  margin-left: auto;
+  font-size: 12px;
+  color: #86ebd9;
+  font-weight: 600;
+}
+button,
+select,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+  background: white;
+  border-radius: 7px;
+  border: 1px solid #c6d5df;
+  padding: 9px 11px;
+  max-width: 100%;
+}
+button,
+select,
+summary,
+input[type="checkbox"] {
+  cursor: pointer;
+}
+button {
+  font-weight: 600;
+  font-size: 13px;
+}
+button:disabled {
+  cursor: default;
+  opacity: 0.54;
+}
+button:focus-visible,
+select:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+summary:focus-visible {
+  outline: 3px solid #3199e0;
+  outline-offset: 2px;
+}
+button:hover:not(:disabled) {
+  background: #eef7f7;
+}
+#download {
+  border-color: #53748a;
+  background: #1a3b52;
+  color: white;
+  padding: 8px 14px;
+}
+#download:hover:not(:disabled) {
+  background: #275572;
+}
+.intro {
+  justify-content: space-between;
+  gap: 16px;
+  padding: 27px 0 17px;
+}
+.kicker {
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: 1.6px;
+  color: var(--teal);
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h1 {
+  font-size: 31px;
+  line-height: 1.22;
+  letter-spacing: -1px;
+  margin-top: 4px;
+}
+h2 {
+  font-size: 16px;
+  letter-spacing: -0.28px;
+}
+h3 {
+  font-size: 14px;
+}
+#stats > div {
+  padding: 0 22px;
+  border-left: 1px solid #ccdbe3;
+}
+#stats > div:first-child {
+  border: 0;
+}
+#stats > div:last-child {
+  padding-right: 0;
+}
+#stats b {
+  display: block;
+  font-size: 23px;
+  line-height: 1.1;
+  font-weight: 650;
+  letter-spacing: -0.7px;
+  font-variant-numeric: tabular-nums;
+}
+#stats small,
+.sub {
+  color: var(--muted);
+  font-size: 12px;
+}
+.context {
+  justify-content: space-between;
+  padding: 10px 0 17px;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--muted);
+  flex-wrap: wrap;
+}
+#batch {
+  font: 12px var(--mono);
+}
+.grid {
+  display: grid;
+  grid-template-columns: minmax(225px, 21fr) minmax(460px, 51fr) minmax(
+      293px,
+      28fr
+    );
+  gap: 16px;
+  align-items: start;
+}
+.panel {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  box-shadow: 0 2px 3px #0e243606;
+  min-width: 0;
+  overflow: hidden;
+}
+.padded,
+#review {
+  padding: 19px;
+}
+#total {
+  float: right;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 500;
+}
+select,
+input:not([type="checkbox"]),
+textarea {
+  width: 100%;
+  font-size: 13px;
+}
+.list select,
+.list input {
+  margin-top: 12px;
+}
+.list input {
+  margin-top: 7px;
+}
+#queue {
+  max-height: 56vh;
+  overflow: auto;
+}
+button.case {
+  border: 0;
+  border-top: 1px solid #e2e9ee;
+  padding: 15px 17px;
+  text-align: left;
+  width: 100%;
+  border-radius: 0;
+  display: block;
+  font-weight: 500;
+}
+.case.selected,
+.case.selected:hover {
+  background: #e5f6f2;
+  box-shadow: inset 4px 0 0 #00877c;
+}
+.case .source {
+  font-size: 13px;
+  font-weight: 650;
+  word-break: break-all;
+}
+.case .line {
+  margin: 3px 0 9px;
+  font-size: 11.5px;
+  color: var(--muted);
+}
+.tag {
+  display: inline-block;
+  font-size: 11.5px;
+  font-weight: 650;
+  padding: 4px 8px;
+  border-radius: 5px;
+  color: #165a95;
+  background: #e6f1fc;
+  line-height: 1.3;
+}
+.tag.hold {
+  color: #8b4d09;
+  background: #fff0d2;
+}
+.tag.ok {
+  background: #d9f4ea;
+  color: #00655c;
+}
+.tag.no {
+  background: #f9e8ed;
+  color: #9a3650;
+}
+.line,
+#nav,
+footer {
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+#nav:not(:empty) {
+  padding: 10px;
+}
+.help {
+  font-size: 12px;
+  color: var(--muted);
+  padding: 16px;
+  border-top: 1px solid var(--line);
+  background: #f9fbfc;
+}
+#detail {
+  min-width: 0;
+}
+#detail > .panel + .panel {
+  margin-top: 14px;
+}
+.casehead {
+  padding: 18px 20px 15px;
+}
+.casehead h2 {
+  font: 600 17px var(--mono);
+  overflow-wrap: anywhere;
+}
+.casehead .sub {
+  margin-top: 6px;
+}
+.scores {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 16px;
+}
+.score {
+  background: #f5f8fa;
+  border-radius: 8px;
+  padding: 12px 14px;
+  font-size: 12px;
+}
+.score strong {
+  font-size: 21px;
+  letter-spacing: -0.65px;
+  display: block;
+  line-height: 1.35;
+  margin: 2px 0;
+}
+.score .sub {
+  font-size: 11.5px;
+  margin: 1px 0;
+}
+.track {
+  background: #dbe4eb;
+  height: 6px;
+  border-radius: 5px;
+  margin: 10px 0 7px;
+  position: relative;
+}
+.bar {
+  background: #0b8b81;
+  border-radius: 5px;
+  height: 100%;
+}
+.tick {
+  position: absolute;
+  top: -3px;
+  height: 12px;
+  width: 2px;
+  background: #172c42;
+}
+.mapping {
+  padding: 14px 16px;
+  border-radius: 8px;
+  background: #edf5fd;
+  margin-top: 15px;
+}
+.mapping.amber {
+  background: #fff5df;
+}
+.mapping p {
+  font-size: 13px;
+  margin: 6px 0 0;
+  color: #344f62;
+}
+.mapping h3 {
+  color: #194f81;
+}
+.amber h3 {
+  color: #82500e;
+}
+details {
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+summary {
+  font-weight: 600;
+  color: var(--teal);
+  padding: 12px 0 0;
+}
+details p {
+  margin-top: 8px;
+  color: var(--muted);
+}
+pre,
+code {
+  font: 11px/1.55 var(--mono);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.evidence {
+  padding: 16px 20px 9px;
+}
+.evidence p {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 4px 0;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+  text-align: left;
+}
+th {
+  color: #566d7d;
+  font-weight: 550;
+  background: #f4f8fa;
+  font-size: 11px;
+}
+td,
+th {
+  padding: 9px 7px;
+  border-bottom: 1px solid #e7eef2;
+  overflow-wrap: anywhere;
+}
+tr:last-child td {
+  border-bottom: 0;
+}
+td:first-child,
+th:first-child {
+  padding-left: 17px;
+}
+td:last-child,
+th:last-child {
+  padding-right: 12px;
+}
+td.time {
+  white-space: nowrap;
+  font: 11px var(--mono);
+}
+td small {
+  display: block;
+  margin-top: 2px;
+  font: 10px var(--mono);
+  color: var(--muted);
+}
+tr.cited {
+  background: #f0fbf8;
+}
+.marked {
+  color: #00746c;
+  font-size: 11px;
+  font-weight: 700;
+}
+input[type="checkbox"] {
+  accent-color: var(--teal);
+  width: 16px;
+  height: 16px;
+  vertical-align: middle;
+}
+.warn {
+  color: #944d0a;
+  font-weight: 650;
+}
+#review h2 {
+  margin-bottom: 7px;
+}
+#review p,
+.decision p {
+  font-size: 13px;
+  color: #415a6b;
+}
+.decision {
+  border-left: 3px solid #26a795;
+  border-radius: 0 7px 7px 0;
+  background: #f4f8fa;
+  padding: 12px;
+  margin: 16px 0 0;
+  overflow-wrap: anywhere;
+}
+.decision p {
+  margin: 8px 0;
+  white-space: pre-line;
+}
+.reviewnote {
+  border-top: 1px solid var(--line);
+  margin-top: 18px;
+  padding-top: 14px;
+  font-size: 12px;
+  color: var(--muted);
+}
+label.field {
+  display: block;
+  font-weight: 600;
+  font-size: 12px;
+  margin: 14px 0 5px;
+}
+textarea {
+  resize: vertical;
+  min-height: 96px;
+}
+.submit {
+  background: var(--teal);
+  color: white;
+  border: 0;
+  width: 100%;
+  padding: 11px;
+  margin: 13px 0 0;
+}
+.submit:hover:not(:disabled) {
+  background: #005954;
+}
+#feedback {
+  color: #a1332d;
+  font-size: 12px;
+  margin-top: 9px;
+}
+#feedback.good {
+  color: var(--teal);
+}
+footer {
+  font-size: 11px;
+  color: var(--muted);
+  padding: 17px 0 24px;
+}
+.sr {
+  position: absolute;
+  left: -10000px;
+}
+#detail .blank {
+  padding: 35px;
+}
+@media (max-width: 1130px) {
+  .wrap {
+    padding: 0 2%;
+  }
+  .grid {
+    grid-template-columns: 235px 1fr;
+    gap: 13px;
+  }
+  #review {
+    grid-column: 2;
+  }
+  .list {
+    grid-row: 1/3;
+  }
+}
+@media (max-width: 760px) {
+  .wrap {
+    padding: 0 13px;
+  }
+  .grid {
+    display: flex;
+    flex-direction: column;
+  }
+  .grid > * {
+    width: 100%;
+  }
+  #queue {
+    max-height: 205px;
+  }
+  .intro {
+    align-items: flex-start;
+    flex-direction: column;
+    padding-top: 20px;
+  }
+  #stats {
+    width: 100%;
+    justify-content: space-between;
+  }
+  #stats > div {
+    padding: 0 7px;
+  }
+  #stats > div:first-child {
+    padding-left: 0;
+  }
+  #stats small {
+    font-size: 10px;
+  }
+  #stats b {
+    font-size: 18px;
+  }
+  .divider,
+  .station {
+    display: none;
+  }
+  .top {
+    gap: 9px;
+    height: 59px;
+  }
+  .brand {
+    font-size: 16px;
+    gap: 5px;
+  }
+  .brand svg {
+    width: 23px;
+  }
+  #download {
+    padding: 6px;
+    font-size: 11px;
+  }
+  #mode {
+    font-size: 10px;
+  }
+  .casehead,
+  .padded {
+    padding: 14px;
+  }
+  .scores {
+    gap: 8px;
+  }
+  .score {
+    padding: 9px;
+  }
+  .score strong {
+    font-size: 18px;
+  }
+  td,
+  th {
+    font-size: 11px;
+    padding: 7px 4px;
+  }
+  td:first-child,
+  th:first-child {
+    padding-left: 8px;
+  }
+  td.time {
+    font-size: 10px;
+    white-space: normal;
+  }
+  td small {
+    font-size: 9px;
+  }
+  td:last-child {
+    padding-right: 5px;
+  }
+  .evidence {
+    padding: 12px;
+  }
+  #detail .blank {
+    padding: 20px;
+  }
+}
+#jump {
+  font-size: 12px;
+  color: var(--teal);
+  padding: 3px 0;
+  border: 0;
+}
+tr.cited:focus {
+  outline: 2px solid #008476;
+  outline-offset: -2px;
+}
+@media (min-width: 1131px) and (min-height: 740px) {
+  #review,
+  .list {
+    position: sticky;
+    top: 12px;
+    max-height: calc(100vh - 24px);
+    overflow: auto;
+  }
+}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap top">
+<div class="brand"><svg aria-hidden="true" viewBox="0 0 36 36" fill="none" stroke-width="3.6" stroke-linecap="round"><path d="M5 12 18 5l13 7M5 19l13 7 13-7" stroke="#45decb"/><path d="m5 26 13 7 13-7" stroke="#fff"/></svg>CyberAI</div>
+<span class="divider"></span><span class="station">Login review</span>
+<span id="mode"></span><button id="download">Export history ↓</button>
+</div>
+</header>
+<main class="wrap">
+<div class="intro"><div><div class="kicker">GROUP 11 &nbsp; / &nbsp; MILESTONE 05</div><h1>Review queue</h1></div><div id="stats"></div></div>
+<div class="context"><span id="batch"></span><span id="how"></span></div>
+<div class="grid">
+<aside class="list panel">
+<div class="padded">
+<h2>Cases <span id="total"></span></h2>
+<label class="sr" for="lane">Filter queue</label>
+<select id="lane"><option value="priority">Model alerts</option><option value="comparison">Count only</option><option value="all">All flagged windows</option><option value="open">Unreviewed</option><option value="waiting">Evidence requested</option></select>
+<label class="sr" for="search">Search</label><input type="search" id="search" placeholder="Find a source or event">
+</div><div id="queue"></div><div id="nav"></div>
+<div class="help">A case groups alerts for the same source and five-minute window. The count-only lane stays separate.</div>
+</aside>
+<div id="detail"></div>
+<aside id="review" class="panel" aria-label="Analyst review"></aside>
+</div>
+<footer><span>Suspicious login detection &nbsp; / &nbsp; Shira Rivlin &amp; Elior Papo</span><span>All times UTC &nbsp; · &nbsp; No automatic enforcement</span></footer>
+</main>
+<script id="packet" type="application/json">{"cases":[{"alert_ids":["failed_login_count|r20270103-00009|s20270103-00009|2026-09-01T02:15:00Z","logistic_regression|r20270103-00009|s20270103-00009|2026-09-01T02:15:00Z"],"end_exclusive_utc":"2026-09-01T02:20:00Z","event_count":13,"events":[{"account_id":"s20270103-00009-u2","event_id":"e20270103-0000114","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:16:41.004000Z"},{"account_id":"s20270103-00009-u1","event_id":"e20270103-0000115","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:16:49.111000Z"},{"account_id":"s20270103-00009-u3","event_id":"e20270103-0000116","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:16:50.874000Z"},{"account_id":"s20270103-00009-u2","event_id":"e20270103-0000117","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:16:52.664000Z"},{"account_id":"s20270103-00009-u3","event_id":"e20270103-0000118","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:16:54.197000Z"},{"account_id":"s20270103-00009-u1","event_id":"e20270103-0000119","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:17:12.799000Z"},{"account_id":"s20270103-00009-u4","event_id":"e20270103-0000120","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:17:16.543000Z"},{"account_id":"s20270103-00009-u3","event_id":"e20270103-0000121","failure_reason":"","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:17:48.483000Z"},{"account_id":"s20270103-00009-u2","event_id":"e20270103-0000122","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:17:52.359000Z"},{"account_id":"s20270103-00009-u3","event_id":"e20270103-0000123","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:17:53.686000Z"},{"account_id":"s20270103-00009-u4","event_id":"e20270103-0000124","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:18:15.353000Z"},{"account_id":"s20270103-00009-u1","event_id":"e20270103-0000125","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:18:22.776000Z"},{"account_id":"s20270103-00009-u4","event_id":"e20270103-0000126","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:18:26.152000Z"}],"explanation":{"contributions":{"distinct_accounts":-0.7711488101180839,"failure_count":5.021755656411904,"failure_rate":2.3747356219721065,"gap_sd_seconds":-0.002883864511153797,"last_attempt_success":1.415496959296182,"mean_gap_seconds":-0.028448218067537417,"multiple_failed_accounts":1.8706427628303222,"service_or_lock_fraction":0.726511215948953,"span_seconds":-0.0508278889974658},"intercept":-5.056799292666779,"log_odds":5.4990341420984485},"features":{"distinct_accounts":4,"failure_count":13,"failure_rate":1.0,"gap_sd_seconds":9.513153265639925,"last_attempt_success":0,"mean_gap_seconds":8.762333333333332,"multiple_failed_accounts":1,"service_or_lock_fraction":0.0,"span_seconds":105.148},"flags":{"failed_login_count":true,"logistic_regression":true},"lane":"priority","mapping":{"evidence_event_ids":["e20270103-0000121"],"rationale":"One or more failures have a missing or unrecognized reason.","reason_code":"failure_reason_unavailable","status":"insufficient_evidence","technique_id":null,"technique_name":null},"scenario_run_id":"r20270103-00009","scores":{"failed_login_count":13,"logistic_regression":0.99592595},"source_id":"s20270103-00009","start_utc":"2026-09-01T02:15:00Z","window_id":"r20270103-00009|s20270103-00009|2026-09-01T02:15:00Z"},{"alert_ids":["logistic_regression|r20270103-00011|s20270103-00011|2026-09-01T02:45:00Z"],"end_exclusive_utc":"2026-09-01T02:50:00Z","event_count":6,"events":[{"account_id":"s20270103-00011-u4","event_id":"e20270103-0000139","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00011","source_id":"s20270103-00011","timestamp":"2026-09-01T02:47:33.223000Z"},{"account_id":"s20270103-00011-u4","event_id":"e20270103-0000140","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00011","source_id":"s20270103-00011","timestamp":"2026-09-01T02:47:38.027000Z"},{"account_id":"s20270103-00011-u1","event_id":"e20270103-0000141","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00011","source_id":"s20270103-00011","timestamp":"2026-09-01T02:48:13.515000Z"},{"account_id":"s20270103-00011-u3","event_id":"e20270103-0000142","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00011","source_id":"s20270103-00011","timestamp":"2026-09-01T02:48:43.976000Z"},{"account_id":"s20270103-00011-u3","event_id":"e20270103-0000143","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00011","source_id":"s20270103-00011","timestamp":"2026-09-01T02:48:50.202000Z"},{"account_id":"s20270103-00011-u3","event_id":"e20270103-0000144","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00011","source_id":"s20270103-00011","timestamp":"2026-09-01T02:49:04.489000Z"}],"explanation":{"contributions":{"distinct_accounts":-0.31457757855024265,"failure_count":1.414666150848558,"failure_rate":2.3747356219721065,"gap_sd_seconds":-0.0005402762213571998,"last_attempt_success":1.415496959296182,"mean_gap_seconds":-0.007472971638840733,"multiple_failed_accounts":1.8706427628303222,"service_or_lock_fraction":0.726511215948953,"span_seconds":0.029893622026061117},"intercept":-5.056799292666779,"log_odds":2.4525562138449635},"features":{"distinct_accounts":3,"failure_count":6,"failure_rate":1.0,"gap_sd_seconds":12.548577407817987,"last_attempt_success":0,"mean_gap_seconds":18.2532,"multiple_failed_accounts":1,"service_or_lock_fraction":0.0,"span_seconds":91.266},"flags":{"failed_login_count":false,"logistic_regression":true},"lane":"priority","mapping":{"evidence_event_ids":["e20270103-0000139","e20270103-0000140","e20270103-0000141","e20270103-0000142","e20270103-0000143","e20270103-0000144"],"rationale":"Repeated invalid-credential failures in this window support an analyst review.","reason_code":"repeated_invalid_credentials","status":"proposed","technique_id":"T1110","technique_name":"Brute Force"},"scenario_run_id":"r20270103-00011","scores":{"failed_login_count":6,"logistic_regression":0.92074818},"source_id":"s20270103-00011","start_utc":"2026-09-01T02:45:00Z","window_id":"r20270103-00011|s20270103-00011|2026-09-01T02:45:00Z"},{"alert_ids":["logistic_regression|r20270103-00074|s20270103-00074|2026-09-01T18:30:00Z"],"end_exclusive_utc":"2026-09-01T18:35:00Z","event_count":3,"events":[{"account_id":"s20270103-00074-u1","event_id":"e20270103-0000926","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00074","source_id":"s20270103-00074","timestamp":"2026-09-01T18:34:18.431000Z"},{"account_id":"s20270103-00074-u1","event_id":"e20270103-0000927","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00074","source_id":"s20270103-00074","timestamp":"2026-09-01T18:34:18.959000Z"},{"account_id":"s20270103-00074-u1","event_id":"e20270103-0000928","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00074","source_id":"s20270103-00074","timestamp":"2026-09-01T18:34:28.659000Z"}],"explanation":{"contributions":{"distinct_accounts":0.5985648845854399,"failure_count":-0.13122935153573312,"failure_rate":2.3747356219721065,"gap_sd_seconds":-0.0066880177874406215,"last_attempt_success":1.415496959296182,"mean_gap_seconds":-0.0365112004492688,"multiple_failed_accounts":-0.7149035575985959,"service_or_lock_fraction":0.726511215948953,"span_seconds":0.5011160546960352},"intercept":-5.056799292666779,"log_odds":-0.32970668353910065},"features":{"distinct_accounts":1,"failure_count":3,"failure_rate":1.0,"gap_sd_seconds":4.585999999999999,"last_attempt_success":0,"mean_gap_seconds":5.114,"multiple_failed_accounts":0,"service_or_lock_fraction":0.0,"span_seconds":10.228},"flags":{"failed_login_count":false,"logistic_regression":true},"lane":"priority","mapping":{"evidence_event_ids":["e20270103-0000926","e20270103-0000927","e20270103-0000928"],"rationale":"Repeated invalid-credential failures in this window support an analyst review.","reason_code":"repeated_invalid_credentials","status":"proposed","technique_id":"T1110","technique_name":"Brute Force"},"scenario_run_id":"r20270103-00074","scores":{"failed_login_count":3,"logistic_regression":0.41831199},"source_id":"s20270103-00074","start_utc":"2026-09-01T18:30:00Z","window_id":"r20270103-00074|s20270103-00074|2026-09-01T18:30:00Z"}],"history":[{"alert_ids":["logistic_regression|r20270103-00011|s20270103-00011|2026-09-01T02:45:00Z"],"analyst":"Scripted example","batch_id":"0e27bc8005fcd0160cdeb875d379150683baa6d00f248b11bed5628935ed5c68","case":{"alert_ids":["logistic_regression|r20270103-00011|s20270103-00011|2026-09-01T02:45:00Z"],"end_exclusive_utc":"2026-09-01T02:50:00Z","event_count":6,"events":[{"account_id":"s20270103-00011-u4","event_id":"e20270103-0000139","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00011","source_id":"s20270103-00011","timestamp":"2026-09-01T02:47:33.223000Z"},{"account_id":"s20270103-00011-u4","event_id":"e20270103-0000140","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00011","source_id":"s20270103-00011","timestamp":"2026-09-01T02:47:38.027000Z"},{"account_id":"s20270103-00011-u1","event_id":"e20270103-0000141","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00011","source_id":"s20270103-00011","timestamp":"2026-09-01T02:48:13.515000Z"},{"account_id":"s20270103-00011-u3","event_id":"e20270103-0000142","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00011","source_id":"s20270103-00011","timestamp":"2026-09-01T02:48:43.976000Z"},{"account_id":"s20270103-00011-u3","event_id":"e20270103-0000143","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00011","source_id":"s20270103-00011","timestamp":"2026-09-01T02:48:50.202000Z"},{"account_id":"s20270103-00011-u3","event_id":"e20270103-0000144","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00011","source_id":"s20270103-00011","timestamp":"2026-09-01T02:49:04.489000Z"}],"explanation":{"contributions":{"distinct_accounts":-0.31457757855024265,"failure_count":1.414666150848558,"failure_rate":2.3747356219721065,"gap_sd_seconds":-0.0005402762213571998,"last_attempt_success":1.415496959296182,"mean_gap_seconds":-0.007472971638840733,"multiple_failed_accounts":1.8706427628303222,"service_or_lock_fraction":0.726511215948953,"span_seconds":0.029893622026061117},"intercept":-5.056799292666779,"log_odds":2.4525562138449635},"features":{"distinct_accounts":3,"failure_count":6,"failure_rate":1.0,"gap_sd_seconds":12.548577407817987,"last_attempt_success":0,"mean_gap_seconds":18.2532,"multiple_failed_accounts":1,"service_or_lock_fraction":0.0,"span_seconds":91.266},"flags":{"failed_login_count":false,"logistic_regression":true},"lane":"priority","mapping":{"evidence_event_ids":["e20270103-0000139","e20270103-0000140","e20270103-0000141","e20270103-0000142","e20270103-0000143","e20270103-0000144"],"rationale":"Repeated invalid-credential failures in this window support an analyst review.","reason_code":"repeated_invalid_credentials","status":"proposed","technique_id":"T1110","technique_name":"Brute Force"},"scenario_run_id":"r20270103-00011","scores":{"failed_login_count":6,"logistic_regression":0.92074818},"source_id":"s20270103-00011","start_utc":"2026-09-01T02:45:00Z","window_id":"r20270103-00011|s20270103-00011|2026-09-01T02:45:00Z"},"checked_event_ids":["e20270103-0000139","e20270103-0000140","e20270103-0000141","e20270103-0000142","e20270103-0000143","e20270103-0000144"],"decided_at_utc":"2026-12-29T09:00:00Z","decision":"accept","previous":null,"reason":"Six explicit invalid-credential failures span multiple accounts. The records support a T1110 hypothesis for investigation. They do not establish a compromise.","record_sha256":"e4efe2f79169a7124a1fcf21fed25b50e4272b06032c3f364060726d048871bf","revision":1,"scripted":true,"window_id":"r20270103-00011|s20270103-00011|2026-09-01T02:45:00Z"},{"alert_ids":["logistic_regression|r20270103-00074|s20270103-00074|2026-09-01T18:30:00Z"],"analyst":"Scripted example","batch_id":"0e27bc8005fcd0160cdeb875d379150683baa6d00f248b11bed5628935ed5c68","case":{"alert_ids":["logistic_regression|r20270103-00074|s20270103-00074|2026-09-01T18:30:00Z"],"end_exclusive_utc":"2026-09-01T18:35:00Z","event_count":3,"events":[{"account_id":"s20270103-00074-u1","event_id":"e20270103-0000926","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00074","source_id":"s20270103-00074","timestamp":"2026-09-01T18:34:18.431000Z"},{"account_id":"s20270103-00074-u1","event_id":"e20270103-0000927","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00074","source_id":"s20270103-00074","timestamp":"2026-09-01T18:34:18.959000Z"},{"account_id":"s20270103-00074-u1","event_id":"e20270103-0000928","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00074","source_id":"s20270103-00074","timestamp":"2026-09-01T18:34:28.659000Z"}],"explanation":{"contributions":{"distinct_accounts":0.5985648845854399,"failure_count":-0.13122935153573312,"failure_rate":2.3747356219721065,"gap_sd_seconds":-0.0066880177874406215,"last_attempt_success":1.415496959296182,"mean_gap_seconds":-0.0365112004492688,"multiple_failed_accounts":-0.7149035575985959,"service_or_lock_fraction":0.726511215948953,"span_seconds":0.5011160546960352},"intercept":-5.056799292666779,"log_odds":-0.32970668353910065},"features":{"distinct_accounts":1,"failure_count":3,"failure_rate":1.0,"gap_sd_seconds":4.585999999999999,"last_attempt_success":0,"mean_gap_seconds":5.114,"multiple_failed_accounts":0,"service_or_lock_fraction":0.0,"span_seconds":10.228},"flags":{"failed_login_count":false,"logistic_regression":true},"lane":"priority","mapping":{"evidence_event_ids":["e20270103-0000926","e20270103-0000927","e20270103-0000928"],"rationale":"Repeated invalid-credential failures in this window support an analyst review.","reason_code":"repeated_invalid_credentials","status":"proposed","technique_id":"T1110","technique_name":"Brute Force"},"scenario_run_id":"r20270103-00074","scores":{"failed_login_count":3,"logistic_regression":0.41831199},"source_id":"s20270103-00074","start_utc":"2026-09-01T18:30:00Z","window_id":"r20270103-00074|s20270103-00074|2026-09-01T18:30:00Z"},"checked_event_ids":["e20270103-0000926","e20270103-0000927","e20270103-0000928"],"decided_at_utc":"2026-12-29T09:02:00Z","decision":"reject","previous":null,"reason":"Three failures affect one account in about ten seconds. A user retry is plausible. I would check the adjacent sign-ins before attributing this to T1110.","record_sha256":"995d06745aad32122968ebbc43f45db8675df7b519a6100841164fac478123d4","revision":1,"scripted":true,"window_id":"r20270103-00074|s20270103-00074|2026-09-01T18:30:00Z"},{"alert_ids":["failed_login_count|r20270103-00009|s20270103-00009|2026-09-01T02:15:00Z","logistic_regression|r20270103-00009|s20270103-00009|2026-09-01T02:15:00Z"],"analyst":"Scripted example","batch_id":"0e27bc8005fcd0160cdeb875d379150683baa6d00f248b11bed5628935ed5c68","case":{"alert_ids":["failed_login_count|r20270103-00009|s20270103-00009|2026-09-01T02:15:00Z","logistic_regression|r20270103-00009|s20270103-00009|2026-09-01T02:15:00Z"],"end_exclusive_utc":"2026-09-01T02:20:00Z","event_count":13,"events":[{"account_id":"s20270103-00009-u2","event_id":"e20270103-0000114","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:16:41.004000Z"},{"account_id":"s20270103-00009-u1","event_id":"e20270103-0000115","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:16:49.111000Z"},{"account_id":"s20270103-00009-u3","event_id":"e20270103-0000116","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:16:50.874000Z"},{"account_id":"s20270103-00009-u2","event_id":"e20270103-0000117","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:16:52.664000Z"},{"account_id":"s20270103-00009-u3","event_id":"e20270103-0000118","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:16:54.197000Z"},{"account_id":"s20270103-00009-u1","event_id":"e20270103-0000119","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:17:12.799000Z"},{"account_id":"s20270103-00009-u4","event_id":"e20270103-0000120","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:17:16.543000Z"},{"account_id":"s20270103-00009-u3","event_id":"e20270103-0000121","failure_reason":"","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:17:48.483000Z"},{"account_id":"s20270103-00009-u2","event_id":"e20270103-0000122","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:17:52.359000Z"},{"account_id":"s20270103-00009-u3","event_id":"e20270103-0000123","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:17:53.686000Z"},{"account_id":"s20270103-00009-u4","event_id":"e20270103-0000124","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:18:15.353000Z"},{"account_id":"s20270103-00009-u1","event_id":"e20270103-0000125","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:18:22.776000Z"},{"account_id":"s20270103-00009-u4","event_id":"e20270103-0000126","failure_reason":"invalid_credentials","outcome":"failure","scenario_run_id":"r20270103-00009","source_id":"s20270103-00009","timestamp":"2026-09-01T02:18:26.152000Z"}],"explanation":{"contributions":{"distinct_accounts":-0.7711488101180839,"failure_count":5.021755656411904,"failure_rate":2.3747356219721065,"gap_sd_seconds":-0.002883864511153797,"last_attempt_success":1.415496959296182,"mean_gap_seconds":-0.028448218067537417,"multiple_failed_accounts":1.8706427628303222,"service_or_lock_fraction":0.726511215948953,"span_seconds":-0.0508278889974658},"intercept":-5.056799292666779,"log_odds":5.4990341420984485},"features":{"distinct_accounts":4,"failure_count":13,"failure_rate":1.0,"gap_sd_seconds":9.513153265639925,"last_attempt_success":0,"mean_gap_seconds":8.762333333333332,"multiple_failed_accounts":1,"service_or_lock_fraction":0.0,"span_seconds":105.148},"flags":{"failed_login_count":true,"logistic_regression":true},"lane":"priority","mapping":{"evidence_event_ids":["e20270103-0000121"],"rationale":"One or more failures have a missing or unrecognized reason.","reason_code":"failure_reason_unavailable","status":"insufficient_evidence","technique_id":null,"technique_name":null},"scenario_run_id":"r20270103-00009","scores":{"failed_login_count":13,"logistic_regression":0.99592595},"source_id":"s20270103-00009","start_utc":"2026-09-01T02:15:00Z","window_id":"r20270103-00009|s20270103-00009|2026-09-01T02:15:00Z"},"checked_event_ids":["e20270103-0000121"],"decided_at_utc":"2026-12-29T09:04:00Z","decision":"request_evidence","previous":null,"reason":"Event e20270103-0000121 has no failure reason. Request the original service record before suggesting a technique, even though the score is high.","record_sha256":"52d9dc88d435413e1656b9d90f6be63c8ab4819199c667a325dfe24ddb4a1f90","revision":1,"scripted":true,"window_id":"r20270103-00009|s20270103-00009|2026-09-01T02:15:00Z"}],"summary":{"alerts":4,"batch_id":"0e27bc8005fcd0160cdeb875d379150683baa6d00f248b11bed5628935ed5c68","by_detector":{"failed_login_count":1,"logistic_regression":3},"cases":3,"comparison_only":0,"events":56,"model_sha256":"0c18f03dfdfe302b9ebdb277cf5e9d1c8ce0781d2467094dcc02f3e358fd0263","priority_cases":3,"proposals":2,"quiet_windows":5,"runs":4,"schema":1,"thresholds":{"failed_login_count":9,"logistic_regression":0.28734624},"windows":8,"withheld":1},"token":null}</script>
+<script>"use strict";
+const $ = (id) => document.getElementById(id);
+const {
+  summary: s,
+  cases,
+  history: log,
+  token,
+} = JSON.parse($("packet").textContent);
+const live = !!token;
+const escapeMap = {
+  "&": "&amp;",
+  "<": "&lt;",
+  ">": "&gt;",
+  '"': "&quot;",
+  "'": "&#39;",
+};
+const esc = (v) => String(v).replace(/[&<>"']/g, (c) => escapeMap[c]);
+const ml = "logistic_regression",
+  base = "failed_login_count";
+const actions = {
+  accept: "Accepted",
+  reject: "Challenged",
+  request_evidence: "Evidence requested",
+};
+const status = (r) =>
+  '<span class="tag ' +
+  { accept: "ok", reject: "no", request_evidence: "hold" }[r.decision] +
+  '">' +
+  actions[r.decision] +
+  "</span>";
+const reviews = (key) => log.filter((r) => r.window_id === key);
+const seen = (key) => reviews(key).at(-1);
+const time = (iso) => esc(iso.substring(11, 19));
+const badge = (c) =>
+  c.mapping.technique_id
+    ? '<span class="tag">T1110 proposed</span>'
+    : '<span class="tag hold">Evidence gap</span>';
+const defaults = cases.some((c) => c.lane === "priority") ? "priority" : "all";
+$("lane").value = defaults;
+let current = null,
+  page = 0,
+  analyst = "",
+  busy = false;
+const drafts = new Map();
+$("mode").textContent = live
+  ? "Local session"
+  : log.length
+    ? "Scripted replay"
+    : "Read-only scan";
+$("how").textContent = live
+  ? "Local SQLite history · Check the records you reviewed"
+  : "Read-only · Run python3 run.py serve to record a decision";
+$("batch").textContent =
+  "Batch " +
+  s.batch_id.slice(0, 12) +
+  "  /  " +
+  s.runs +
+  " runs  /  " +
+  s.comparison_only +
+  " count only";
+function updateStats() {
+  const reviewed = new Set(log.map((r) => r.window_id)).size;
+  $("stats").innerHTML = [
+    [s.events, "Events"],
+    [s.windows, "Windows"],
+    [s.alerts, "Alerts"],
+    [s.priority_cases, "Priority"],
+    [reviewed + "/" + s.cases, "Reviewed"],
+  ]
+    .map(([n, l]) => "<div><b>" + n + "</b><small>" + l + "</small></div>")
+    .join("");
+  $("download").disabled = !log.length;
+}
+function visible() {
+  const search = $("search").value.trim().toLowerCase(),
+    lane = $("lane").value;
+  return cases.filter(
+    (c) =>
+      (lane === "all" ||
+        lane === c.lane ||
+        (lane === "open" && !seen(c.window_id)) ||
+        (lane === "waiting" &&
+          seen(c.window_id)?.decision === "request_evidence")) &&
+      (!search ||
+        c.window_id.toLowerCase().includes(search) ||
+        c.events.some(
+          (e) =>
+            e.event_id.toLowerCase().includes(search) ||
+            e.account_id.toLowerCase().includes(search),
+        )),
+  );
+}
+function list(reset) {
+  const records = visible();
+  if (reset) {
+    page = 0;
+    current = records[0] || null;
+  }
+  $("total").textContent = records.length;
+  const rows = records.slice(page * 25, page * 25 + 25);
+  $("queue").innerHTML =
+    rows
+      .map((c, i) => {
+        const r = seen(c.window_id);
+        return (
+          '<button class="case ' +
+          (c === current ? "selected" : "") +
+          '" data-index="' +
+          i +
+          '" aria-pressed="' +
+          (c === current) +
+          '">' +
+          '<div class="source">' +
+          esc(c.source_id) +
+          '</div><div class="line"><span>' +
+          time(c.start_utc) +
+          " UTC</span><span>" +
+          c.event_count +
+          " events</span></div>" +
+          (r ? status(r) : badge(c)) +
+          "</button>"
+        );
+      })
+      .join("") || '<div class="help">No matching cases.</div>';
+  $("queue")
+    .querySelectorAll("button")
+    .forEach(
+      (b) =>
+        (b.onclick = () => {
+          if (busy) return;
+          saveDraft();
+          current = rows[Number(b.dataset.index)];
+          list(false);
+          detail();
+          if (innerWidth < 761) $("detail").scrollIntoView();
+        }),
+    );
+  $("nav").innerHTML = "";
+  if (records.length > 25) {
+    $("nav").innerHTML =
+      '<button id="prev">Previous</button><small>' +
+      (page + 1) +
+      " / " +
+      Math.ceil(records.length / 25) +
+      '</small><button id="next">Next</button>';
+    $("prev").disabled = !page;
+    $("next").disabled = (page + 1) * 25 >= records.length;
+    for (const [id, step] of [
+      ["prev", -1],
+      ["next", 1],
+    ])
+      $(id).onclick = () => {
+        if (busy) return;
+        saveDraft();
+        page += step;
+        current = records[page * 25];
+        list(false);
+        detail();
+        $("queue").scrollTop = 0;
+      };
+  }
+}
+function saveDraft() {
+  if (!current || !$("reason")) return;
+  analyst = $("analyst").value;
+  drafts.set(current.window_id, {
+    reason: $("reason").value,
+    decision: $("action").value,
+    ids: checked(),
+  });
+}
+function checked() {
+  return Array.from(document.querySelectorAll("input.event:checked")).map(
+    (x) => x.value,
+  );
+}
+function score(c, m) {
+  const val = c.scores[m],
+    limit = s.thresholds[m],
+    scale = m === ml ? 1 : Math.max(limit + 3, val);
+  return (
+    '<div class="score"><div class="line"><b>' +
+    (m === ml ? "Logistic regression" : "Failure count") +
+    '</b><span class="sub">' +
+    (c.flags[m] ? "Flagged" : "Quiet") +
+    "</span></div>" +
+    "<strong>" +
+    (m === ml ? val.toFixed(8) : val) +
+    '</strong><div class="track"><div class="bar" style="width:' +
+    (100 * val) / scale +
+    '%"></div><span class="tick" style="left:' +
+    (100 * limit) / scale +
+    '%"></span></div>' +
+    '<div class="sub">Cutoff ≥ ' +
+    limit +
+    "</div></div>"
+  );
+}
+function detail() {
+  const c = current;
+  if (!c) {
+    $("detail").innerHTML =
+      '<div class="panel blank"><h2>No flagged windows in this view</h2><p>Check the filter or search term. Quiet windows do not require review.</p></div>';
+    $("review").hidden = true;
+    return;
+  }
+  $("review").hidden = false;
+  const m = c.mapping,
+    gap = !m.technique_id,
+    entries = reviews(c.window_id);
+  const d = drafts.get(c.window_id) || { ids: [], reason: "", decision: "" };
+  const terms = Object.entries(c.explanation.contributions).sort(
+    (a, b) => Math.abs(b[1]) - Math.abs(a[1]),
+  );
+  const why = terms
+    .map(
+      ([k, v]) =>
+        "<tr><td>" +
+        esc(k.replaceAll("_", " ")) +
+        "</td><td>" +
+        Number(c.features[k].toFixed(4)) +
+        "</td><td>" +
+        (v > 0 ? "+" : "") +
+        v.toFixed(4) +
+        "</td></tr>",
+    )
+    .join("");
+  const rows = c.events
+    .map((e) => {
+      const cited = m.evidence_event_ids.includes(e.event_id);
+      const pick = live
+        ? '<input type="checkbox" class="event" value="' +
+          esc(e.event_id) +
+          '" aria-label="Checked ' +
+          esc(e.event_id) +
+          '" ' +
+          (d.ids.includes(e.event_id) ? "checked" : "") +
+          ">"
+        : entries.at(-1)?.checked_event_ids.includes(e.event_id)
+          ? '<span class="marked">✓</span>'
+          : "";
+      const same = e.account_id.startsWith(c.source_id + "-")
+        ? e.account_id.slice(c.source_id.length + 1)
+        : e.account_id;
+      return (
+        '<tr class="' +
+        (cited ? "cited" : "") +
+        '"><td>' +
+        pick +
+        '</td><td class="time">' +
+        esc(e.timestamp.slice(11, -1)) +
+        "<small>" +
+        esc(e.event_id) +
+        "</small></td>" +
+        '<td title="' +
+        esc(e.account_id) +
+        '">' +
+        esc(same) +
+        "</td><td>" +
+        esc(e.outcome) +
+        "<small>" +
+        (e.failure_reason
+          ? esc(e.failure_reason.replaceAll("_", " "))
+          : e.outcome === "failure"
+            ? '<b class="warn">Reason missing</b>'
+            : "—") +
+        "</small></td>" +
+        '<td class="marked">' +
+        (cited ? "Cited" : "") +
+        "</td></tr>"
+      );
+    })
+    .join("");
+  $("detail").innerHTML =
+    '<section class="panel casehead"><div class="line"><h2>' +
+    esc(c.source_id) +
+    "</h2>" +
+    badge(c) +
+    "</div>" +
+    '<p class="sub">' +
+    esc(c.start_utc.slice(0, 10)) +
+    " · " +
+    time(c.start_utc) +
+    " – " +
+    time(c.end_exclusive_utc) +
+    " UTC, end excluded</p>" +
+    '<div class="scores">' +
+    score(c, ml) +
+    score(c, base) +
+    "</div>" +
+    '<div class="mapping ' +
+    (gap ? "amber" : "") +
+    '"><h3>' +
+    (gap ? "Insufficient evidence for attribution" : "T1110 · Brute Force") +
+    "</h3><p>" +
+    esc(m.rationale) +
+    "</p></div>" +
+    "<details><summary>Why this score? View all nine features</summary><p>Each signed term moves the model’s log-odds relative to its training mean. The logistic score ranks windows. It does not prove a technique.</p>" +
+    "<table><thead><tr><th>Feature</th><th>Value</th><th>Log-odds term</th></tr></thead><tbody>" +
+    why +
+    "</tbody></table>" +
+    "<p>Intercept " +
+    c.explanation.intercept.toFixed(4) +
+    " · Total " +
+    c.explanation.log_odds.toFixed(4) +
+    "</p></details>" +
+    "<details><summary>Trace " +
+    c.alert_ids.length +
+    " alert ID" +
+    (c.alert_ids.length > 1 ? "s" : "") +
+    " and source records</summary><pre>" +
+    esc(c.alert_ids.join("\n\n")) +
+    "</pre>" +
+    "<p>Complete normalized records, including full account IDs</p><pre>" +
+    esc(JSON.stringify(c.events, null, 2)) +
+    "</pre></details></section>" +
+    '<section class="panel"><div class="evidence"><div class="line"><h2>Source events</h2><span class="sub">' +
+    m.evidence_event_ids.length +
+    " cited / " +
+    c.events.length +
+    " total</span></div>" +
+    "<p>" +
+    (live
+      ? "Check records you inspected. "
+      : "Checks show the saved selections. ") +
+    'Cited rows are shaded.</p><button id="jump">Go to first citation ↓</button></div>' +
+    "<table><thead><tr><th>✓</th><th>Time / event ID</th><th>Account</th><th>Outcome</th><th>Link</th></tr></thead><tbody>" +
+    rows +
+    "</tbody></table></section>";
+  $("jump").onclick = () => {
+    const row = document.querySelector("tr.cited");
+    row.scrollIntoView({ block: "center" });
+    row.tabIndex = -1;
+    row.focus({ preventScroll: true });
+  };
+  const historyHtml = entries
+    .slice()
+    .reverse()
+    .map(
+      (r) =>
+        '<div class="decision">' +
+        status(r) +
+        "<p>" +
+        esc(r.reason) +
+        '</p><div class="sub">' +
+        esc(r.analyst) +
+        " · Revision " +
+        r.revision +
+        '</div><div class="sub">' +
+        esc(r.decided_at_utc) +
+        " · " +
+        r.checked_event_ids.length +
+        " checked</div><details><summary>Checked events</summary><pre>" +
+        esc(r.checked_event_ids.join("\n")) +
+        "</pre></details></div>",
+    )
+    .join("");
+  $("review").innerHTML =
+    "<h2>" +
+    (live
+      ? "Analyst decision"
+      : entries.length
+        ? "Scripted decision"
+        : "Review status") +
+    "</h2>" +
+    "<p>" +
+    (live
+      ? "Review the cited events and explain your decision. The original recommendation stays on record."
+      : entries.length
+        ? "Illustrative review with a fixed time. No human rating was collected."
+        : "Awaiting review. Open the local session to record a decision.") +
+    "</p>" +
+    (live
+      ? '<form id="form"><label class="field" for="analyst">Reviewer alias</label><input id="analyst" required maxlength="48" placeholder="Your alias">' +
+        '<label class="field" for="action">Decision</label><select id="action" required><option value="">Choose a decision</option><option value="accept" ' +
+        (gap ? "disabled" : "") +
+        '>Accept proposal</option><option value="reject">Challenge / reject</option><option value="request_evidence">Request more evidence</option></select>' +
+        '<label class="field" for="reason">Rationale</label><textarea id="reason" required minlength="12" maxlength="1000" placeholder="Which records support your decision? What remains uncertain?"></textarea>' +
+        '<div class="sub" id="rule">' +
+        (gap
+          ? "There is no technique to accept. Check a cited event."
+          : "Check all cited events to accept, or at least one to challenge or request evidence.") +
+        "</div>" +
+        '<button class="submit" type="submit">' +
+        (entries.length ? "Save new revision" : "Save decision") +
+        '</button></form><div role="status" id="feedback"></div>'
+      : "") +
+    (live && entries.length ? "<h3>Saved history</h3>" : "") +
+    historyHtml +
+    '<div class="reviewnote">A request for evidence stays open. No decision changes a detector output or blocks an account.</div>';
+  if (live) {
+    $("analyst").value = analyst;
+    $("reason").value = d.reason;
+    $("action").value = d.decision;
+    const updateEvidence = () => {
+      const n = checked().filter((id) =>
+        m.evidence_event_ids.includes(id),
+      ).length;
+      $("jump").textContent =
+        "Go to first citation ↓  ·  " +
+        n +
+        " of " +
+        m.evidence_event_ids.length +
+        " checked";
+      if (!busy && $("feedback").textContent.startsWith("Inspect"))
+        $("feedback").textContent = "";
+    };
+    document
+      .querySelectorAll("input.event")
+      .forEach((b) => (b.onchange = updateEvidence));
+    updateEvidence();
+    $("form").onsubmit = (e) => {
+      e.preventDefault();
+      submit(c, entries.length);
+    };
+  }
+}
+async function submit(c, revision) {
+  if (busy) return;
+  const info = $("feedback");
+  info.className = "";
+  info.textContent = "Saving…";
+  const payload = {
+    batch_id: s.batch_id,
+    window_id: c.window_id,
+    revision,
+    analyst: $("analyst").value,
+    decision: $("action").value,
+    reason: $("reason").value,
+    checked_event_ids: checked(),
+  };
+  function lock(v) {
+    busy = v;
+    document
+      .querySelectorAll(
+        "#form input,#form textarea,#form select,#form button,input.event,#search,#lane",
+      )
+      .forEach((n) => (n.disabled = v));
+  }
+  lock(true);
+  try {
+    const reply = await fetch("/decision", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", "X-Review-Token": token },
+      body: JSON.stringify(payload),
+    });
+    const item = await reply.json();
+    if (!reply.ok) {
+      info.textContent = item.error;
+      return;
+    }
+    log.push(item);
+    drafts.delete(c.window_id);
+    analyst = item.analyst;
+    if (["open", "waiting"].includes($("lane").value)) $("lane").value = c.lane;
+    page = Math.max(0, Math.floor(visible().indexOf(c) / 25));
+    list(false);
+    detail();
+    updateStats();
+    $("feedback").className = "good";
+    $("feedback").textContent =
+      "Saved revision " + item.revision + " to local history.";
+  } catch (e) {
+    info.textContent = "Save status unknown. Reload to verify before retrying.";
+  } finally {
+    lock(false);
+  }
+}
+function filter() {
+  if (!busy) {
+    saveDraft();
+    list(true);
+    detail();
+  }
+}
+$("search").oninput = filter;
+$("lane").onchange = filter;
+$("download").onclick = () => {
+  const blob = new Blob([JSON.stringify({ batch: s, history: log }, null, 2)], {
+    type: "application/json",
+  });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "review-" + s.batch_id.slice(0, 12) + ".json";
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1500);
+};
+list(true);
+detail();
+updateStats();
+</script>
+</body>
+</html>

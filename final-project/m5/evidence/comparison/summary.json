@@ -1,0 +1,23 @@
+{
+  "alerts": 1,
+  "batch_id": "1451db1591a84a65f298156375ec9d1e193a0c7eb27fec300438888df6488054",
+  "by_detector": {
+    "failed_login_count": 1,
+    "logistic_regression": 0
+  },
+  "cases": 1,
+  "comparison_only": 1,
+  "events": 15,
+  "model_sha256": "0c18f03dfdfe302b9ebdb277cf5e9d1c8ce0781d2467094dcc02f3e358fd0263",
+  "priority_cases": 0,
+  "proposals": 0,
+  "quiet_windows": 1,
+  "runs": 1,
+  "schema": 1,
+  "thresholds": {
+    "failed_login_count": 9,
+    "logistic_regression": 0.28734624
+  },
+  "windows": 2,
+  "withheld": 1
+}

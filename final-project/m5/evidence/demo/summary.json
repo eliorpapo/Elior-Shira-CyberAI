@@ -1,0 +1,32 @@
+{
+  "alerts": 4,
+  "batch_id": "0e27bc8005fcd0160cdeb875d379150683baa6d00f248b11bed5628935ed5c68",
+  "by_detector": {
+    "failed_login_count": 1,
+    "logistic_regression": 3
+  },
+  "cases": 3,
+  "comparison_only": 0,
+  "events": 56,
+  "model_sha256": "0c18f03dfdfe302b9ebdb277cf5e9d1c8ce0781d2467094dcc02f3e358fd0263",
+  "priority_cases": 3,
+  "proposals": 2,
+  "quiet_windows": 5,
+  "runs": 4,
+  "schema": 1,
+  "scripted_review": {
+    "accepted": 1,
+    "challenged": 1,
+    "history_entries": 3,
+    "pending_evidence": 1,
+    "reviewed_cases": 3,
+    "with_cited_event": 3,
+    "with_rationale": 3
+  },
+  "thresholds": {
+    "failed_login_count": 9,
+    "logistic_regression": 0.28734624
+  },
+  "windows": 8,
+  "withheld": 1
+}

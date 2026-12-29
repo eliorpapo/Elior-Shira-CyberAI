@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Login review · CyberAI</title>
+<style>/* STYLE */</style>
+</head>
+<body>
+<header>
+<div class="wrap top">
+<div class="brand"><svg aria-hidden="true" viewBox="0 0 36 36" fill="none" stroke-width="3.6" stroke-linecap="round"><path d="M5 12 18 5l13 7M5 19l13 7 13-7" stroke="#45decb"/><path d="m5 26 13 7 13-7" stroke="#fff"/></svg>CyberAI</div>
+<span class="divider"></span><span class="station">Login review</span>
+<span id="mode"></span><button id="download">Export history ↓</button>
+</div>
+</header>
+<main class="wrap">
+<div class="intro"><div><div class="kicker">GROUP 11 &nbsp; / &nbsp; MILESTONE 05</div><h1>Review queue</h1></div><div id="stats"></div></div>
+<div class="context"><span id="batch"></span><span id="how"></span></div>
+<div class="grid">
+<aside class="list panel">
+<div class="padded">
+<h2>Cases <span id="total"></span></h2>
+<label class="sr" for="lane">Filter queue</label>
+<select id="lane"><option value="priority">Model alerts</option><option value="comparison">Count only</option><option value="all">All flagged windows</option><option value="open">Unreviewed</option><option value="waiting">Evidence requested</option></select>
+<label class="sr" for="search">Search</label><input type="search" id="search" placeholder="Find a source or event">
+</div><div id="queue"></div><div id="nav"></div>
+<div class="help">A case groups alerts for the same source and five-minute window. The count-only lane stays separate.</div>
+</aside>
+<div id="detail"></div>
+<aside id="review" class="panel" aria-label="Analyst review"></aside>
+</div>
+<footer><span>Suspicious login detection &nbsp; / &nbsp; Shira Rivlin &amp; Elior Papo</span><span>All times UTC &nbsp; · &nbsp; No automatic enforcement</span></footer>
+</main>
+<script id="packet" type="application/json">/* PACKET */</script>
+<script>/* APP */</script>
+</body>
+</html>

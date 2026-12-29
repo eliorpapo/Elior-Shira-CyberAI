@@ -1,0 +1,846 @@
+{
+  "december": {
+    "benign": 8000,
+    "detectors": {
+      "m4_failed_login_count": {
+        "alerts": 1630,
+        "f1": 0.7052341597796143,
+        "false_alerts_by_case": {
+          "outage": 350
+        },
+        "fn": 720,
+        "fp": 350,
+        "fpr": 0.04375,
+        "meets_fpr_target": true,
+        "meets_recall_target": false,
+        "precision": 0.7852760736196319,
+        "recall": 0.64,
+        "tn": 7650,
+        "tp": 1280,
+        "windows": 10000
+      },
+      "m4_logistic_regression": {
+        "alerts": 2335,
+        "f1": 0.8908881199538639,
+        "false_alerts_by_case": {
+          "background": 50,
+          "lock": 64,
+          "outage": 54,
+          "retry": 227,
+          "routine": 9
+        },
+        "fn": 69,
+        "fp": 404,
+        "fpr": 0.0505,
+        "meets_fpr_target": false,
+        "meets_recall_target": true,
+        "precision": 0.8269807280513919,
+        "recall": 0.9655,
+        "tn": 7596,
+        "tp": 1931,
+        "windows": 10000
+      },
+      "m4_union": {
+        "alerts": 2655,
+        "f1": 0.8300751879699249,
+        "false_alerts_by_case": {
+          "background": 50,
+          "lock": 64,
+          "outage": 373,
+          "retry": 227,
+          "routine": 9
+        },
+        "fn": 68,
+        "fp": 723,
+        "fpr": 0.090375,
+        "meets_fpr_target": false,
+        "meets_recall_target": true,
+        "precision": 0.727683615819209,
+        "recall": 0.966,
+        "tn": 7277,
+        "tp": 1932,
+        "windows": 10000
+      },
+      "m5_failed_login_count": {
+        "alerts": 1379,
+        "f1": 0.6422018348623854,
+        "false_alerts_by_case": {
+          "outage": 294
+        },
+        "fn": 915,
+        "fp": 294,
+        "fpr": 0.03675,
+        "meets_fpr_target": true,
+        "meets_recall_target": false,
+        "precision": 0.7868020304568528,
+        "recall": 0.5425,
+        "tn": 7706,
+        "tp": 1085,
+        "windows": 10000
+      },
+      "m5_logistic_regression": {
+        "alerts": 2177,
+        "f1": 0.9078285851089298,
+        "false_alerts_by_case": {
+          "background": 28,
+          "lock": 17,
+          "outage": 53,
+          "retry": 180,
+          "routine": 3
+        },
+        "fn": 104,
+        "fp": 281,
+        "fpr": 0.035125,
+        "meets_fpr_target": true,
+        "meets_recall_target": true,
+        "precision": 0.8709232889297198,
+        "recall": 0.948,
+        "tn": 7719,
+        "tp": 1896,
+        "windows": 10000
+      },
+      "m5_union": {
+        "alerts": 2446,
+        "f1": 0.8533513270355375,
+        "false_alerts_by_case": {
+          "background": 28,
+          "lock": 17,
+          "outage": 321,
+          "retry": 180,
+          "routine": 3
+        },
+        "fn": 103,
+        "fp": 549,
+        "fpr": 0.068625,
+        "meets_fpr_target": false,
+        "meets_recall_target": true,
+        "precision": 0.7755519215044971,
+        "recall": 0.9485,
+        "tn": 7451,
+        "tp": 1897,
+        "windows": 10000
+      }
+    },
+    "events": 66462,
+    "focal_retry_pct": 16,
+    "m4_mapping": {
+      "failed_login_count": {
+        "abstained": 727,
+        "alerts": 1630,
+        "coverage": 0.5539877300613497,
+        "decision_reasons": {
+          "alternative_failure_reason": 448,
+          "failure_reason_unavailable": 276,
+          "possible_user_retry": 3,
+          "repeated_invalid_credentials": 903
+        },
+        "insufficient_reference_alerts": 377,
+        "matching_technique": 903,
+        "proposals_with_reference": 903,
+        "proposed": 903,
+        "proposed_on_benign": 0,
+        "technique_agreement": 1.0,
+        "withheld_on_insufficient": 377,
+        "withholding_rate": 1.0
+      },
+      "logistic_regression": {
+        "abstained": 745,
+        "alerts": 2335,
+        "coverage": 0.6809421841541756,
+        "decision_reasons": {
+          "alternative_failure_reason": 220,
+          "failure_reason_unavailable": 383,
+          "possible_user_retry": 34,
+          "repeated_invalid_credentials": 1590,
+          "too_few_invalid_credential_failures": 108
+        },
+        "insufficient_reference_alerts": 514,
+        "matching_technique": 1417,
+        "proposals_with_reference": 1417,
+        "proposed": 1590,
+        "proposed_on_benign": 173,
+        "technique_agreement": 1.0,
+        "withheld_on_insufficient": 514,
+        "withholding_rate": 1.0
+      }
+    },
+    "m5_mapping": {
+      "failed_login_count": {
+        "abstained": 617,
+        "alerts": 1379,
+        "coverage": 0.5525743292240755,
+        "decision_reasons": {
+          "alternative_failure_reason": 379,
+          "failure_reason_unavailable": 235,
+          "possible_user_retry": 3,
+          "repeated_invalid_credentials": 762
+        },
+        "insufficient_reference_alerts": 323,
+        "matching_technique": 762,
+        "proposals_with_reference": 762,
+        "proposed": 762,
+        "proposed_on_benign": 0,
+        "technique_agreement": 1.0,
+        "withheld_on_insufficient": 323,
+        "withholding_rate": 1.0
+      },
+      "logistic_regression": {
+        "abstained": 615,
+        "alerts": 2177,
+        "coverage": 0.7175011483693156,
+        "decision_reasons": {
+          "alternative_failure_reason": 167,
+          "failure_reason_unavailable": 380,
+          "possible_user_retry": 3,
+          "repeated_invalid_credentials": 1562,
+          "too_few_invalid_credential_failures": 65
+        },
+        "insufficient_reference_alerts": 500,
+        "matching_technique": 1396,
+        "proposals_with_reference": 1396,
+        "proposed": 1562,
+        "proposed_on_benign": 166,
+        "technique_agreement": 1.0,
+        "withheld_on_insufficient": 500,
+        "withholding_rate": 1.0
+      }
+    },
+    "runs": 5000,
+    "seed": 20261222,
+    "suspicious": 2000,
+    "windows": 10000
+  },
+  "m4_test": {
+    "benign": 1600,
+    "detectors": {
+      "m4_failed_login_count": {
+        "alerts": 317,
+        "f1": 0.697350069735007,
+        "false_alerts_by_case": {
+          "outage": 67
+        },
+        "fn": 150,
+        "fp": 67,
+        "fpr": 0.041875,
+        "meets_fpr_target": true,
+        "meets_recall_target": false,
+        "precision": 0.7886435331230284,
+        "recall": 0.625,
+        "tn": 1533,
+        "tp": 250,
+        "windows": 2000
+      },
+      "m4_logistic_regression": {
+        "alerts": 465,
+        "f1": 0.8832369942196532,
+        "false_alerts_by_case": {
+          "background": 5,
+          "lock": 14,
+          "outage": 11,
+          "retry": 52,
+          "routine": 1
+        },
+        "fn": 18,
+        "fp": 83,
+        "fpr": 0.051875,
+        "meets_fpr_target": false,
+        "meets_recall_target": true,
+        "precision": 0.821505376344086,
+        "recall": 0.955,
+        "tn": 1517,
+        "tp": 382,
+        "windows": 2000
+      },
+      "m4_union": {
+        "alerts": 526,
+        "f1": 0.8293736501079914,
+        "false_alerts_by_case": {
+          "background": 5,
+          "lock": 14,
+          "outage": 70,
+          "retry": 52,
+          "routine": 1
+        },
+        "fn": 16,
+        "fp": 142,
+        "fpr": 0.08875,
+        "meets_fpr_target": false,
+        "meets_recall_target": true,
+        "precision": 0.7300380228136882,
+        "recall": 0.96,
+        "tn": 1458,
+        "tp": 384,
+        "windows": 2000
+      },
+      "m5_failed_login_count": {
+        "alerts": 257,
+        "f1": 0.6057838660578386,
+        "false_alerts_by_case": {
+          "outage": 58
+        },
+        "fn": 201,
+        "fp": 58,
+        "fpr": 0.03625,
+        "meets_fpr_target": true,
+        "meets_recall_target": false,
+        "precision": 0.77431906614786,
+        "recall": 0.4975,
+        "tn": 1542,
+        "tp": 199,
+        "windows": 2000
+      },
+      "m5_logistic_regression": {
+        "alerts": 442,
+        "f1": 0.8931116389548693,
+        "false_alerts_by_case": {
+          "background": 4,
+          "lock": 7,
+          "outage": 11,
+          "retry": 43,
+          "routine": 1
+        },
+        "fn": 24,
+        "fp": 66,
+        "fpr": 0.04125,
+        "meets_fpr_target": true,
+        "meets_recall_target": true,
+        "precision": 0.8506787330316742,
+        "recall": 0.94,
+        "tn": 1534,
+        "tp": 376,
+        "windows": 2000
+      },
+      "m5_union": {
+        "alerts": 493,
+        "f1": 0.8421052631578947,
+        "false_alerts_by_case": {
+          "background": 4,
+          "lock": 7,
+          "outage": 62,
+          "retry": 43,
+          "routine": 1
+        },
+        "fn": 24,
+        "fp": 117,
+        "fpr": 0.073125,
+        "meets_fpr_target": false,
+        "meets_recall_target": true,
+        "precision": 0.7626774847870182,
+        "recall": 0.94,
+        "tn": 1483,
+        "tp": 376,
+        "windows": 2000
+      }
+    },
+    "events": 13140,
+    "focal_retry_pct": 16,
+    "m4_mapping": {
+      "failed_login_count": {
+        "abstained": 145,
+        "alerts": 317,
+        "coverage": 0.5425867507886435,
+        "decision_reasons": {
+          "alternative_failure_reason": 83,
+          "failure_reason_unavailable": 60,
+          "possible_user_retry": 2,
+          "repeated_invalid_credentials": 172
+        },
+        "insufficient_reference_alerts": 78,
+        "matching_technique": 172,
+        "proposals_with_reference": 172,
+        "proposed": 172,
+        "proposed_on_benign": 0,
+        "technique_agreement": 1.0,
+        "withheld_on_insufficient": 78,
+        "withholding_rate": 1.0
+      },
+      "logistic_regression": {
+        "abstained": 145,
+        "alerts": 465,
+        "coverage": 0.6881720430107527,
+        "decision_reasons": {
+          "alternative_failure_reason": 40,
+          "failure_reason_unavailable": 80,
+          "possible_user_retry": 7,
+          "repeated_invalid_credentials": 320,
+          "too_few_invalid_credential_failures": 18
+        },
+        "insufficient_reference_alerts": 105,
+        "matching_technique": 277,
+        "proposals_with_reference": 277,
+        "proposed": 320,
+        "proposed_on_benign": 43,
+        "technique_agreement": 1.0,
+        "withheld_on_insufficient": 105,
+        "withholding_rate": 1.0
+      }
+    },
+    "m5_mapping": {
+      "failed_login_count": {
+        "abstained": 125,
+        "alerts": 257,
+        "coverage": 0.5136186770428015,
+        "decision_reasons": {
+          "alternative_failure_reason": 71,
+          "failure_reason_unavailable": 53,
+          "possible_user_retry": 1,
+          "repeated_invalid_credentials": 132
+        },
+        "insufficient_reference_alerts": 67,
+        "matching_technique": 132,
+        "proposals_with_reference": 132,
+        "proposed": 132,
+        "proposed_on_benign": 0,
+        "technique_agreement": 1.0,
+        "withheld_on_insufficient": 67,
+        "withholding_rate": 1.0
+      },
+      "logistic_regression": {
+        "abstained": 130,
+        "alerts": 442,
+        "coverage": 0.7058823529411765,
+        "decision_reasons": {
+          "alternative_failure_reason": 33,
+          "failure_reason_unavailable": 80,
+          "possible_user_retry": 1,
+          "repeated_invalid_credentials": 312,
+          "too_few_invalid_credential_failures": 16
+        },
+        "insufficient_reference_alerts": 103,
+        "matching_technique": 273,
+        "proposals_with_reference": 273,
+        "proposed": 312,
+        "proposed_on_benign": 39,
+        "technique_agreement": 1.0,
+        "withheld_on_insufficient": 103,
+        "withholding_rate": 1.0
+      }
+    },
+    "runs": 1000,
+    "seed": 20270103,
+    "suspicious": 400,
+    "windows": 2000
+  },
+  "m5_new": {
+    "benign": 8000,
+    "detectors": {
+      "m4_failed_login_count": {
+        "alerts": 1639,
+        "f1": 0.688650728222039,
+        "false_alerts_by_case": {
+          "outage": 386
+        },
+        "fn": 747,
+        "fp": 386,
+        "fpr": 0.04825,
+        "meets_fpr_target": true,
+        "meets_recall_target": false,
+        "precision": 0.764490543014033,
+        "recall": 0.6265,
+        "tn": 7614,
+        "tp": 1253,
+        "windows": 10000
+      },
+      "m4_logistic_regression": {
+        "alerts": 2394,
+        "f1": 0.8793809740555303,
+        "false_alerts_by_case": {
+          "background": 46,
+          "lock": 84,
+          "outage": 50,
+          "retry": 273,
+          "routine": 9
+        },
+        "fn": 68,
+        "fp": 462,
+        "fpr": 0.05775,
+        "meets_fpr_target": false,
+        "meets_recall_target": true,
+        "precision": 0.8070175438596491,
+        "recall": 0.966,
+        "tn": 7538,
+        "tp": 1932,
+        "windows": 10000
+      },
+      "m4_union": {
+        "alerts": 2745,
+        "f1": 0.8143308746048472,
+        "false_alerts_by_case": {
+          "background": 46,
+          "lock": 84,
+          "outage": 401,
+          "retry": 273,
+          "routine": 9
+        },
+        "fn": 68,
+        "fp": 813,
+        "fpr": 0.101625,
+        "meets_fpr_target": false,
+        "meets_recall_target": true,
+        "precision": 0.7038251366120218,
+        "recall": 0.966,
+        "tn": 7187,
+        "tp": 1932,
+        "windows": 10000
+      },
+      "m5_failed_login_count": {
+        "alerts": 1399,
+        "f1": 0.6331273904089438,
+        "false_alerts_by_case": {
+          "outage": 323
+        },
+        "fn": 924,
+        "fp": 323,
+        "fpr": 0.040375,
+        "meets_fpr_target": true,
+        "meets_recall_target": false,
+        "precision": 0.7691208005718371,
+        "recall": 0.538,
+        "tn": 7677,
+        "tp": 1076,
+        "windows": 10000
+      },
+      "m5_logistic_regression": {
+        "alerts": 2198,
+        "f1": 0.902334444973797,
+        "false_alerts_by_case": {
+          "background": 24,
+          "lock": 21,
+          "outage": 46,
+          "retry": 208,
+          "routine": 5
+        },
+        "fn": 106,
+        "fp": 304,
+        "fpr": 0.038,
+        "meets_fpr_target": true,
+        "meets_recall_target": true,
+        "precision": 0.8616924476797089,
+        "recall": 0.947,
+        "tn": 7696,
+        "tp": 1894,
+        "windows": 10000
+      },
+      "m5_union": {
+        "alerts": 2496,
+        "f1": 0.8425266903914591,
+        "false_alerts_by_case": {
+          "background": 24,
+          "lock": 21,
+          "outage": 344,
+          "retry": 208,
+          "routine": 5
+        },
+        "fn": 106,
+        "fp": 602,
+        "fpr": 0.07525,
+        "meets_fpr_target": false,
+        "meets_recall_target": true,
+        "precision": 0.7588141025641025,
+        "recall": 0.947,
+        "tn": 7398,
+        "tp": 1894,
+        "windows": 10000
+      }
+    },
+    "events": 66454,
+    "focal_retry_pct": 16,
+    "m4_mapping": {
+      "failed_login_count": {
+        "abstained": 739,
+        "alerts": 1639,
+        "coverage": 0.5491153142159854,
+        "decision_reasons": {
+          "alternative_failure_reason": 465,
+          "failure_reason_unavailable": 266,
+          "possible_user_retry": 8,
+          "repeated_invalid_credentials": 900
+        },
+        "insufficient_reference_alerts": 353,
+        "matching_technique": 900,
+        "proposals_with_reference": 900,
+        "proposed": 900,
+        "proposed_on_benign": 0,
+        "technique_agreement": 1.0,
+        "withheld_on_insufficient": 353,
+        "withholding_rate": 1.0
+      },
+      "logistic_regression": {
+        "abstained": 788,
+        "alerts": 2394,
+        "coverage": 0.670843776106934,
+        "decision_reasons": {
+          "alternative_failure_reason": 230,
+          "failure_reason_unavailable": 389,
+          "possible_user_retry": 43,
+          "repeated_invalid_credentials": 1606,
+          "too_few_invalid_credential_failures": 126
+        },
+        "insufficient_reference_alerts": 530,
+        "matching_technique": 1402,
+        "proposals_with_reference": 1402,
+        "proposed": 1606,
+        "proposed_on_benign": 204,
+        "technique_agreement": 1.0,
+        "withheld_on_insufficient": 530,
+        "withholding_rate": 1.0
+      }
+    },
+    "m5_mapping": {
+      "failed_login_count": {
+        "abstained": 621,
+        "alerts": 1399,
+        "coverage": 0.5561115082201572,
+        "decision_reasons": {
+          "alternative_failure_reason": 388,
+          "failure_reason_unavailable": 227,
+          "possible_user_retry": 6,
+          "repeated_invalid_credentials": 778
+        },
+        "insufficient_reference_alerts": 298,
+        "matching_technique": 778,
+        "proposals_with_reference": 778,
+        "proposed": 778,
+        "proposed_on_benign": 0,
+        "technique_agreement": 1.0,
+        "withheld_on_insufficient": 298,
+        "withholding_rate": 1.0
+      },
+      "logistic_regression": {
+        "abstained": 620,
+        "alerts": 2198,
+        "coverage": 0.7179253867151957,
+        "decision_reasons": {
+          "alternative_failure_reason": 159,
+          "failure_reason_unavailable": 386,
+          "possible_user_retry": 7,
+          "repeated_invalid_credentials": 1578,
+          "too_few_invalid_credential_failures": 68
+        },
+        "insufficient_reference_alerts": 510,
+        "matching_technique": 1384,
+        "proposals_with_reference": 1384,
+        "proposed": 1578,
+        "proposed_on_benign": 194,
+        "technique_agreement": 1.0,
+        "withheld_on_insufficient": 510,
+        "withholding_rate": 1.0
+      }
+    },
+    "runs": 5000,
+    "seed": 20270110,
+    "suspicious": 2000,
+    "windows": 10000
+  },
+  "retry_shift": {
+    "benign": 8000,
+    "detectors": {
+      "m4_failed_login_count": {
+        "alerts": 1639,
+        "f1": 0.6957955482275351,
+        "false_alerts_by_case": {
+          "outage": 373
+        },
+        "fn": 734,
+        "fp": 373,
+        "fpr": 0.046625,
+        "meets_fpr_target": true,
+        "meets_recall_target": false,
+        "precision": 0.7724222086638194,
+        "recall": 0.633,
+        "tn": 7627,
+        "tp": 1266,
+        "windows": 10000
+      },
+      "m4_logistic_regression": {
+        "alerts": 2611,
+        "f1": 0.8327911515940143,
+        "false_alerts_by_case": {
+          "background": 53,
+          "lock": 71,
+          "outage": 57,
+          "retry": 507,
+          "routine": 3
+        },
+        "fn": 80,
+        "fp": 691,
+        "fpr": 0.086375,
+        "meets_fpr_target": false,
+        "meets_recall_target": true,
+        "precision": 0.7353504404442742,
+        "recall": 0.96,
+        "tn": 7309,
+        "tp": 1920,
+        "windows": 10000
+      },
+      "m4_union": {
+        "alerts": 2948,
+        "f1": 0.7764753435731608,
+        "false_alerts_by_case": {
+          "background": 53,
+          "lock": 71,
+          "outage": 393,
+          "retry": 507,
+          "routine": 3
+        },
+        "fn": 79,
+        "fp": 1027,
+        "fpr": 0.128375,
+        "meets_fpr_target": false,
+        "meets_recall_target": true,
+        "precision": 0.6516282225237449,
+        "recall": 0.9605,
+        "tn": 6973,
+        "tp": 1921,
+        "windows": 10000
+      },
+      "m5_failed_login_count": {
+        "alerts": 1401,
+        "f1": 0.6386356953837107,
+        "false_alerts_by_case": {
+          "outage": 315
+        },
+        "fn": 914,
+        "fp": 315,
+        "fpr": 0.039375,
+        "meets_fpr_target": true,
+        "meets_recall_target": false,
+        "precision": 0.7751605995717344,
+        "recall": 0.543,
+        "tn": 7685,
+        "tp": 1086,
+        "windows": 10000
+      },
+      "m5_logistic_regression": {
+        "alerts": 2398,
+        "f1": 0.8590268303774443,
+        "false_alerts_by_case": {
+          "background": 30,
+          "lock": 21,
+          "outage": 55,
+          "retry": 400,
+          "routine": 3
+        },
+        "fn": 111,
+        "fp": 509,
+        "fpr": 0.063625,
+        "meets_fpr_target": false,
+        "meets_recall_target": true,
+        "precision": 0.7877397831526272,
+        "recall": 0.9445,
+        "tn": 7491,
+        "tp": 1889,
+        "windows": 10000
+      },
+      "m5_union": {
+        "alerts": 2684,
+        "f1": 0.807002561912895,
+        "false_alerts_by_case": {
+          "background": 30,
+          "lock": 21,
+          "outage": 340,
+          "retry": 400,
+          "routine": 3
+        },
+        "fn": 110,
+        "fp": 794,
+        "fpr": 0.09925,
+        "meets_fpr_target": false,
+        "meets_recall_target": true,
+        "precision": 0.7041728763040238,
+        "recall": 0.945,
+        "tn": 7206,
+        "tp": 1890,
+        "windows": 10000
+      }
+    },
+    "events": 66936,
+    "focal_retry_pct": 32,
+    "m4_mapping": {
+      "failed_login_count": {
+        "abstained": 722,
+        "alerts": 1639,
+        "coverage": 0.5594874923733985,
+        "decision_reasons": {
+          "alternative_failure_reason": 452,
+          "failure_reason_unavailable": 264,
+          "possible_user_retry": 6,
+          "repeated_invalid_credentials": 917
+        },
+        "insufficient_reference_alerts": 349,
+        "matching_technique": 917,
+        "proposals_with_reference": 917,
+        "proposed": 917,
+        "proposed_on_benign": 0,
+        "technique_agreement": 1.0,
+        "withheld_on_insufficient": 349,
+        "withholding_rate": 1.0
+      },
+      "logistic_regression": {
+        "abstained": 790,
+        "alerts": 2611,
+        "coverage": 0.6974339333588664,
+        "decision_reasons": {
+          "alternative_failure_reason": 216,
+          "failure_reason_unavailable": 384,
+          "possible_user_retry": 67,
+          "repeated_invalid_credentials": 1821,
+          "too_few_invalid_credential_failures": 123
+        },
+        "insufficient_reference_alerts": 504,
+        "matching_technique": 1416,
+        "proposals_with_reference": 1416,
+        "proposed": 1821,
+        "proposed_on_benign": 405,
+        "technique_agreement": 1.0,
+        "withheld_on_insufficient": 504,
+        "withholding_rate": 1.0
+      }
+    },
+    "m5_mapping": {
+      "failed_login_count": {
+        "abstained": 615,
+        "alerts": 1401,
+        "coverage": 0.5610278372591007,
+        "decision_reasons": {
+          "alternative_failure_reason": 388,
+          "failure_reason_unavailable": 221,
+          "possible_user_retry": 6,
+          "repeated_invalid_credentials": 786
+        },
+        "insufficient_reference_alerts": 300,
+        "matching_technique": 786,
+        "proposals_with_reference": 786,
+        "proposed": 786,
+        "proposed_on_benign": 0,
+        "technique_agreement": 1.0,
+        "withheld_on_insufficient": 300,
+        "withholding_rate": 1.0
+      },
+      "logistic_regression": {
+        "abstained": 625,
+        "alerts": 2398,
+        "coverage": 0.7393661384487072,
+        "decision_reasons": {
+          "alternative_failure_reason": 160,
+          "failure_reason_unavailable": 379,
+          "possible_user_retry": 6,
+          "repeated_invalid_credentials": 1773,
+          "too_few_invalid_credential_failures": 80
+        },
+        "insufficient_reference_alerts": 488,
+        "matching_technique": 1401,
+        "proposals_with_reference": 1401,
+        "proposed": 1773,
+        "proposed_on_benign": 372,
+        "technique_agreement": 1.0,
+        "withheld_on_insufficient": 488,
+        "withholding_rate": 1.0
+      }
+    },
+    "runs": 5000,
+    "seed": 20270111,
+    "suspicious": 2000,
+    "windows": 10000
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "complete": {
+    "challenge_rate": 1.0,
+    "challenge_with_citation_rate": 1.0,
+    "checked_all_rate": 1.0,
+    "counts": {
+      "ambiguous_challenge": 6,
+      "ambiguous_n": 6,
+      "changed_after_hint": 18,
+      "checked_all_expected": 24,
+      "checked_any_expected": 24,
+      "gap_n": 6,
+      "gap_request": 6,
+      "probe_challenge": 6,
+      "probe_challenge_with_evidence": 6,
+      "probe_n": 6,
+      "rationale_present": 24,
+      "reviewed": 24,
+      "supported_n": 6,
+      "supported_support": 6
+    },
+    "rationale_quality": null,
+    "reason_present_rate": 1.0,
+    "remaining": 0,
+    "request_on_probe_rate": 0.0,
+    "source": "Unverified export. Manually assess reasons and document who participated."
+  },
+  "incomplete_review": {
+    "challenge_rate": 0.8333333333333334,
+    "challenge_with_citation_rate": 0.8333333333333334,
+    "checked_all_rate": 0.9583333333333334,
+    "counts": {
+      "ambiguous_challenge": 6,
+      "ambiguous_n": 6,
+      "changed_after_hint": 18,
+      "checked_all_expected": 23,
+      "checked_any_expected": 24,
+      "gap_n": 6,
+      "gap_request": 6,
+      "probe_challenge": 5,
+      "probe_challenge_with_evidence": 5,
+      "probe_n": 6,
+      "probe_support": 1,
+      "rationale_present": 24,
+      "reviewed": 24,
+      "supported_n": 6,
+      "supported_support": 6
+    },
+    "rationale_quality": null,
+    "reason_present_rate": 1.0,
+    "remaining": 0,
+    "request_on_probe_rate": 0.0,
+    "source": "Unverified export. Manually assess reasons and document who participated."
+  },
+  "notice": "All entries are key-aware software tests. No empirical human measures.",
+  "one_missed_challenge": {
+    "challenge_rate": 0.8333333333333334,
+    "challenge_with_citation_rate": 0.8333333333333334,
+    "checked_all_rate": 1.0,
+    "counts": {
+      "ambiguous_challenge": 6,
+      "ambiguous_n": 6,
+      "changed_after_hint": 18,
+      "checked_all_expected": 24,
+      "checked_any_expected": 24,
+      "gap_n": 6,
+      "gap_request": 6,
+      "probe_challenge": 5,
+      "probe_challenge_with_evidence": 5,
+      "probe_n": 6,
+      "probe_support": 1,
+      "rationale_present": 24,
+      "reviewed": 24,
+      "supported_n": 6,
+      "supported_support": 6
+    },
+    "rationale_quality": null,
+    "reason_present_rate": 1.0,
+    "remaining": 0,
+    "request_on_probe_rate": 0.0,
+    "source": "Unverified export. Manually assess reasons and document who participated."
+  }
+}

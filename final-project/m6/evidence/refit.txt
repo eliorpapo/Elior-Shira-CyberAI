@@ -1,0 +1,3 @@
+PASS  Eight live-engine demo files with scripted SQLite decisions
+PASS  Refit within numerical tolerance. Exact files: True
+VERIFIED | QUICK + REFIT

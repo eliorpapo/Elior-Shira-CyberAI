@@ -1,0 +1,953 @@
+[
+  {
+    "contributions": {
+      "contributions": {
+        "all_failed_volume": 3.405966954226686,
+        "distinct_accounts": -0.19715325245511317,
+        "distinct_failed_accounts": -0.07066744752196356,
+        "early_failure_volume": 2.0673110412107834,
+        "failed_account_concentration": 0.1109271527563187,
+        "failure_breadth_above_two": -0.0666244605195778,
+        "failure_count": -0.5532412510450629,
+        "failure_rate": 7.7001171226120455,
+        "gap_sd_seconds": 0.0094853474741671,
+        "has_lock": 0.3188868262966764,
+        "has_unexplained_failure": -0.0035688484298585623,
+        "high_volume": -2.2739926918756552,
+        "invalid_only": -3.281964833671741,
+        "invalid_share": 1.4941673881686484,
+        "last_attempt_success": -0.27987957234922933,
+        "log_seconds_per_failure": 1.6580643809379056,
+        "log_successes": -5.15175279626059,
+        "mean_gap_seconds": 0.16567097976119607,
+        "multiple_alternatives": 1.422633285474735,
+        "multiple_failed_accounts": -0.1441634475111454,
+        "other_reason_count": 0.6298183628723764,
+        "repeat_volume": -0.10886559195333305,
+        "service_or_lock_fraction": 0.7729171982793679,
+        "single_account_log_gap": -3.1983493360917166,
+        "single_account_volume": -0.3713687962107428,
+        "span_seconds": -0.8053076213184236,
+        "success_after_final_failure": 0.22075521812924423,
+        "success_before_final_failure": -0.506375740184414,
+        "two_account_log_gap": 0.4913294322613934,
+        "unresolved_single_account": -0.20538783061342492
+      },
+      "intercept": -5.326888071858751,
+      "log_odds": -2.0775008994091992
+    },
+    "events": [
+      {
+        "account": "s622012-00215-u1",
+        "id": "e622012-0000544",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-03T05:50:23.513000+00:00"
+      },
+      {
+        "account": "s622012-00215-u1",
+        "id": "e622012-0000545",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-03T05:50:42.519000+00:00"
+      },
+      {
+        "account": "s622012-00215-u1",
+        "id": "e622012-0000546",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-03T05:51:03.333000+00:00"
+      },
+      {
+        "account": "s622012-00215-u1",
+        "id": "e622012-0000547",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-03T05:51:30.252000+00:00"
+      },
+      {
+        "account": "s622012-00215-u1",
+        "id": "e622012-0000548",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-03T05:52:31.409000+00:00"
+      },
+      {
+        "account": "s622012-00215-u1",
+        "id": "e622012-0000549",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-03T05:52:52.543000+00:00"
+      },
+      {
+        "account": "s622012-00215-u1",
+        "id": "e622012-0000550",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-03T05:53:15.531000+00:00"
+      }
+    ],
+    "evidence": {
+      "evidence_event_ids": [
+        "e622012-0000544",
+        "e622012-0000545",
+        "e622012-0000546",
+        "e622012-0000547",
+        "e622012-0000548",
+        "e622012-0000549",
+        "e622012-0000550"
+      ],
+      "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+      "reason_code": "repeated_invalid_credentials",
+      "status": "proposed",
+      "technique_id": "T1110",
+      "technique_name": "Brute Force"
+    },
+    "kind": "retry_corrected",
+    "observation": {
+      "arm": "retry_heavy",
+      "case": "retry",
+      "count": 0,
+      "extended": 1,
+      "extended_score": 0.3139303,
+      "failures": 7,
+      "m5": 1,
+      "m5_recut": 1,
+      "m6": 0,
+      "new_score": 0.11130292,
+      "old_score": 0.70069302,
+      "reason": "repeated_invalid_credentials",
+      "reference": "",
+      "refit9": 1,
+      "refit_score": 0.61500132,
+      "retry_group": "one_no_success",
+      "run": "r622012-00215",
+      "source": "s622012-00215",
+      "start": "2026-09-03T05:50:00Z",
+      "suff": "not_applicable",
+      "technique": "T1110",
+      "truth": 0,
+      "union": 0
+    }
+  },
+  {
+    "contributions": {
+      "contributions": {
+        "all_failed_volume": 1.0177913365694888,
+        "distinct_accounts": -0.19715325245511317,
+        "distinct_failed_accounts": -0.07066744752196356,
+        "early_failure_volume": 2.0673110412107834,
+        "failed_account_concentration": 0.1109271527563187,
+        "failure_breadth_above_two": -0.0666244605195778,
+        "failure_count": 0.1019015652702226,
+        "failure_rate": 7.7001171226120455,
+        "gap_sd_seconds": 0.21075480698022883,
+        "has_lock": 0.3188868262966764,
+        "has_unexplained_failure": -0.0035688484298585623,
+        "high_volume": -2.2739926918756552,
+        "invalid_only": -3.281964833671741,
+        "invalid_share": 1.4941673881686484,
+        "last_attempt_success": -0.27987957234922933,
+        "log_seconds_per_failure": 2.3763096935854913,
+        "log_successes": -5.15175279626059,
+        "mean_gap_seconds": 0.9574275644658001,
+        "multiple_alternatives": 1.422633285474735,
+        "multiple_failed_accounts": -0.1441634475111454,
+        "other_reason_count": 0.6298183628723764,
+        "repeat_volume": 0.08617390046932105,
+        "service_or_lock_fraction": 0.7729171982793679,
+        "single_account_log_gap": -4.179569337773621,
+        "single_account_volume": -0.0800669080818727,
+        "span_seconds": -0.2160504901244278,
+        "success_after_final_failure": 0.22075521812924423,
+        "success_before_final_failure": -0.506375740184414,
+        "two_account_log_gap": 0.4913294322613934,
+        "unresolved_single_account": -0.20538783061342492
+      },
+      "intercept": -5.326888071858751,
+      "log_odds": -2.004883833829244
+    },
+    "events": [
+      {
+        "account": "s622012-00074-u1",
+        "id": "e622012-0000140",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-01T18:37:13.825000+00:00"
+      },
+      {
+        "account": "s622012-00074-u1",
+        "id": "e622012-0000141",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-01T18:38:43.838000+00:00"
+      },
+      {
+        "account": "s622012-00074-u1",
+        "id": "e622012-0000142",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-01T18:39:11.251000+00:00"
+      }
+    ],
+    "evidence": {
+      "evidence_event_ids": [
+        "e622012-0000140",
+        "e622012-0000141",
+        "e622012-0000142"
+      ],
+      "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+      "reason_code": "repeated_invalid_credentials",
+      "status": "proposed",
+      "technique_id": "T1110",
+      "technique_name": "Brute Force"
+    },
+    "kind": "retry_persists",
+    "observation": {
+      "arm": "retry_heavy",
+      "case": "retry",
+      "count": 0,
+      "extended": 1,
+      "extended_score": 0.31872455,
+      "failures": 3,
+      "m5": 1,
+      "m5_recut": 0,
+      "m6": 1,
+      "new_score": 0.1186911,
+      "old_score": 0.30704652,
+      "reason": "repeated_invalid_credentials",
+      "reference": "",
+      "refit9": 0,
+      "refit_score": 0.2582059,
+      "retry_group": "one_no_success",
+      "run": "r622012-00074",
+      "source": "s622012-00074",
+      "start": "2026-09-01T18:35:00Z",
+      "suff": "not_applicable",
+      "technique": "T1110",
+      "truth": 0,
+      "union": 1
+    }
+  },
+  {
+    "contributions": {
+      "contributions": {
+        "all_failed_volume": 2.8089230498123867,
+        "distinct_accounts": -0.004548475708912267,
+        "distinct_failed_accounts": 0.29810986156368474,
+        "early_failure_volume": 2.0673110412107834,
+        "failed_account_concentration": 0.006040725192737312,
+        "failure_breadth_above_two": -0.0666244605195778,
+        "failure_count": -0.3894555469662415,
+        "failure_rate": 7.7001171226120455,
+        "gap_sd_seconds": 0.06508076239969734,
+        "has_lock": 0.3188868262966764,
+        "has_unexplained_failure": -0.0035688484298585623,
+        "high_volume": -2.2739926918756552,
+        "invalid_only": -3.281964833671741,
+        "invalid_share": 1.4941673881686484,
+        "last_attempt_success": -0.27987957234922933,
+        "log_seconds_per_failure": 1.8434675268451177,
+        "log_successes": -5.15175279626059,
+        "mean_gap_seconds": 0.32038722652847024,
+        "multiple_alternatives": 1.422633285474735,
+        "multiple_failed_accounts": 0.4480600903845654,
+        "other_reason_count": 0.6298183628723764,
+        "repeat_volume": -0.060105718847669534,
+        "service_or_lock_fraction": 0.7729171982793679,
+        "single_account_log_gap": 1.5576442041435032,
+        "single_account_volume": 0.1384095080147799,
+        "span_seconds": -0.8126906055970118,
+        "success_after_final_failure": 0.22075521812924423,
+        "success_before_final_failure": -0.506375740184414,
+        "two_account_log_gap": -3.9071136755020133,
+        "unresolved_single_account": 0.021149581513933192
+      },
+      "intercept": -5.326888071858751,
+      "log_odds": 0.0689179416710875
+    },
+    "events": [
+      {
+        "account": "s622012-00110-u1",
+        "id": "e622012-0000261",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-02T03:31:53.559000+00:00"
+      },
+      {
+        "account": "s622012-00110-u1",
+        "id": "e622012-0000262",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-02T03:32:09.884000+00:00"
+      },
+      {
+        "account": "s622012-00110-u2",
+        "id": "e622012-0000263",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-02T03:32:27.965000+00:00"
+      },
+      {
+        "account": "s622012-00110-u1",
+        "id": "e622012-0000264",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-02T03:33:30.740000+00:00"
+      },
+      {
+        "account": "s622012-00110-u1",
+        "id": "e622012-0000265",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-02T03:34:23.397000+00:00"
+      },
+      {
+        "account": "s622012-00110-u2",
+        "id": "e622012-0000266",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-02T03:34:46.261000+00:00"
+      }
+    ],
+    "evidence": {
+      "evidence_event_ids": [
+        "e622012-0000261",
+        "e622012-0000262",
+        "e622012-0000263",
+        "e622012-0000264",
+        "e622012-0000265",
+        "e622012-0000266"
+      ],
+      "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+      "reason_code": "repeated_invalid_credentials",
+      "status": "proposed",
+      "technique_id": "T1110",
+      "technique_name": "Brute Force"
+    },
+    "kind": "benign_proposal",
+    "observation": {
+      "arm": "retry_heavy",
+      "case": "retry",
+      "count": 0,
+      "extended": 1,
+      "extended_score": 0.81753781,
+      "failures": 6,
+      "m5": 1,
+      "m5_recut": 1,
+      "m6": 1,
+      "new_score": 0.51722267,
+      "old_score": 0.92249981,
+      "reason": "repeated_invalid_credentials",
+      "reference": "",
+      "refit9": 1,
+      "refit_score": 0.9076832,
+      "retry_group": "several_no_success",
+      "run": "r622012-00110",
+      "source": "s622012-00110",
+      "start": "2026-09-02T03:30:00Z",
+      "suff": "not_applicable",
+      "technique": "T1110",
+      "truth": 0,
+      "union": 1
+    }
+  },
+  {
+    "contributions": {
+      "contributions": {
+        "all_failed_volume": 1.0177913365694888,
+        "distinct_accounts": -0.19715325245511317,
+        "distinct_failed_accounts": -0.07066744752196356,
+        "early_failure_volume": 2.0673110412107834,
+        "failed_account_concentration": 0.1109271527563187,
+        "failure_breadth_above_two": -0.0666244605195778,
+        "failure_count": 0.1019015652702226,
+        "failure_rate": 7.7001171226120455,
+        "gap_sd_seconds": -0.033102135033593307,
+        "has_lock": 0.3188868262966764,
+        "has_unexplained_failure": -0.0035688484298585623,
+        "high_volume": -2.2739926918756552,
+        "invalid_only": -3.281964833671741,
+        "invalid_share": 1.4941673881686484,
+        "last_attempt_success": -0.27987957234922933,
+        "log_seconds_per_failure": 1.8759763672535659,
+        "log_successes": -5.15175279626059,
+        "mean_gap_seconds": 0.35051227763162673,
+        "multiple_alternatives": 1.422633285474735,
+        "multiple_failed_accounts": -0.1441634475111454,
+        "other_reason_count": 0.6298183628723764,
+        "repeat_volume": 0.08617390046932105,
+        "service_or_lock_fraction": 0.7729171982793679,
+        "single_account_log_gap": -3.496046509764846,
+        "single_account_volume": -0.0800669080818727,
+        "span_seconds": 0.28110283281051224,
+        "success_after_final_failure": 0.22075521812924423,
+        "success_before_final_failure": -0.506375740184414,
+        "two_account_log_gap": 0.4913294322613934,
+        "unresolved_single_account": -0.20538783061342492
+      },
+      "intercept": -5.326888071858751,
+      "log_odds": -2.1753132380654496
+    },
+    "events": [
+      {
+        "account": "s622012-01083-u1",
+        "id": "e622012-0002773",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-12T06:46:54.179000+00:00"
+      },
+      {
+        "account": "s622012-01083-u1",
+        "id": "e622012-0002774",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-12T06:47:18.633000+00:00"
+      },
+      {
+        "account": "s622012-01083-u1",
+        "id": "e622012-0002775",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-12T06:48:05.546000+00:00"
+      }
+    ],
+    "evidence": {
+      "evidence_event_ids": [
+        "e622012-0002773",
+        "e622012-0002774",
+        "e622012-0002775"
+      ],
+      "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+      "reason_code": "repeated_invalid_credentials",
+      "status": "proposed",
+      "technique_id": "T1110",
+      "technique_name": "Brute Force"
+    },
+    "kind": "lost_detection",
+    "observation": {
+      "arm": "retry_heavy",
+      "case": "subtle",
+      "count": 0,
+      "extended": 1,
+      "extended_score": 0.33013844,
+      "failures": 3,
+      "m5": 1,
+      "m5_recut": 0,
+      "m6": 0,
+      "new_score": 0.10198938,
+      "old_score": 0.35148218,
+      "reason": "repeated_invalid_credentials",
+      "reference": "T1110",
+      "refit9": 0,
+      "refit_score": 0.28134547,
+      "retry_group": "",
+      "run": "r622012-01083",
+      "source": "s622012-01083",
+      "start": "2026-09-12T06:45:00Z",
+      "suff": "sufficient",
+      "technique": "T1110",
+      "truth": 1,
+      "union": 0
+    }
+  },
+  {
+    "contributions": {
+      "contributions": {
+        "all_failed_volume": 2.8089230498123867,
+        "distinct_accounts": -0.19715325245511317,
+        "distinct_failed_accounts": -0.07066744752196356,
+        "early_failure_volume": 2.0673110412107834,
+        "failed_account_concentration": 0.1109271527563187,
+        "failure_breadth_above_two": -0.0666244605195778,
+        "failure_count": -0.3894555469662415,
+        "failure_rate": 7.7001171226120455,
+        "gap_sd_seconds": -0.13074201962285825,
+        "has_lock": 0.3188868262966764,
+        "has_unexplained_failure": -0.0035688484298585623,
+        "high_volume": -2.2739926918756552,
+        "invalid_only": 5.922927676795991,
+        "invalid_share": 0.6102202031287466,
+        "last_attempt_success": -0.27987957234922933,
+        "log_seconds_per_failure": -0.11237007661834911,
+        "log_successes": -5.15175279626059,
+        "mean_gap_seconds": -0.47678946039251835,
+        "multiple_alternatives": 1.422633285474735,
+        "multiple_failed_accounts": -0.1441634475111454,
+        "other_reason_count": -1.1153116582704043,
+        "repeat_volume": -0.060105718847669534,
+        "service_or_lock_fraction": -2.483238308029973,
+        "single_account_log_gap": -0.7796970026466707,
+        "single_account_volume": -0.29854332417852525,
+        "span_seconds": 0.8198232207408377,
+        "success_after_final_failure": 0.22075521812924423,
+        "success_before_final_failure": -0.506375740184414,
+        "two_account_log_gap": 0.4913294322613934,
+        "unresolved_single_account": -0.20538783061342492
+      },
+      "intercept": -5.326888071858751,
+      "log_odds": 2.4211469540662254
+    },
+    "events": [
+      {
+        "account": "s622012-00111-u1",
+        "id": "e622012-0000275",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-02T03:48:27.551000+00:00"
+      },
+      {
+        "account": "s622012-00111-u1",
+        "id": "e622012-0000276",
+        "outcome": "failure",
+        "reason": "service_error",
+        "time": "2026-09-02T03:48:29.141000+00:00"
+      },
+      {
+        "account": "s622012-00111-u1",
+        "id": "e622012-0000277",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-02T03:48:37.475000+00:00"
+      },
+      {
+        "account": "s622012-00111-u1",
+        "id": "e622012-0000278",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-02T03:48:39.051000+00:00"
+      },
+      {
+        "account": "s622012-00111-u1",
+        "id": "e622012-0000279",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-02T03:48:47.114000+00:00"
+      },
+      {
+        "account": "s622012-00111-u1",
+        "id": "e622012-0000280",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-02T03:48:49.008000+00:00"
+      }
+    ],
+    "evidence": {
+      "evidence_event_ids": [
+        "e622012-0000276"
+      ],
+      "rationale": "The logs include a service error or account lock with an alternative explanation.",
+      "reason_code": "alternative_failure_reason",
+      "status": "insufficient_evidence",
+      "technique_id": null,
+      "technique_name": null
+    },
+    "kind": "recovered_detection",
+    "observation": {
+      "arm": "retry_heavy",
+      "case": "incomplete",
+      "count": 0,
+      "extended": 1,
+      "extended_score": 0.82623642,
+      "failures": 6,
+      "m5": 0,
+      "m5_recut": 0,
+      "m6": 1,
+      "new_score": 0.91842572,
+      "old_score": 0.20750796,
+      "reason": "alternative_failure_reason",
+      "reference": "T1110",
+      "refit9": 0,
+      "refit_score": 0.19323747,
+      "retry_group": "",
+      "run": "r622012-00111",
+      "source": "s622012-00111",
+      "start": "2026-09-02T03:45:00Z",
+      "suff": "insufficient",
+      "technique": "",
+      "truth": 1,
+      "union": 1
+    }
+  },
+  {
+    "contributions": {
+      "contributions": {
+        "all_failed_volume": 5.794142571883882,
+        "distinct_accounts": -0.004548475708912267,
+        "distinct_failed_accounts": 0.29810986156368474,
+        "early_failure_volume": 2.0673110412107834,
+        "failed_account_concentration": -0.03209979392129228,
+        "failure_breadth_above_two": -0.0666244605195778,
+        "failure_count": -1.2083840673603485,
+        "failure_rate": 7.7001171226120455,
+        "gap_sd_seconds": -0.13072111049971616,
+        "has_lock": 0.3188868262966764,
+        "has_unexplained_failure": 0.10715772504031533,
+        "high_volume": 15.65385050782221,
+        "invalid_only": 5.922927676795991,
+        "invalid_share": 1.0120143781468836,
+        "last_attempt_success": -0.27987957234922933,
+        "log_seconds_per_failure": -0.525055393990487,
+        "log_successes": -5.15175279626059,
+        "mean_gap_seconds": -0.5229376337690711,
+        "multiple_alternatives": 1.422633285474735,
+        "multiple_failed_accounts": 0.4480600903845654,
+        "other_reason_count": -1.1153116582704043,
+        "repeat_volume": -0.3039050843759872,
+        "service_or_lock_fraction": 0.7729171982793679,
+        "single_account_log_gap": 1.5576442041435032,
+        "single_account_volume": 0.1384095080147799,
+        "span_seconds": 0.7772307412623151,
+        "success_after_final_failure": 0.22075521812924423,
+        "success_before_final_failure": -0.506375740184414,
+        "two_account_log_gap": -1.0659587246251727,
+        "unresolved_single_account": 0.021149581513933192
+      },
+      "intercept": -5.326888071858751,
+      "log_odds": 27.99287495488096
+    },
+    "events": [
+      {
+        "account": "s622012-00062-u1",
+        "id": "e622012-0000086",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-01T15:34:24.223000+00:00"
+      },
+      {
+        "account": "s622012-00062-u2",
+        "id": "e622012-0000087",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-01T15:34:24.232000+00:00"
+      },
+      {
+        "account": "s622012-00062-u1",
+        "id": "e622012-0000088",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-01T15:34:25.236000+00:00"
+      },
+      {
+        "account": "s622012-00062-u1",
+        "id": "e622012-0000089",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-01T15:34:32.854000+00:00"
+      },
+      {
+        "account": "s622012-00062-u2",
+        "id": "e622012-0000090",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-01T15:34:33.935000+00:00"
+      },
+      {
+        "account": "s622012-00062-u2",
+        "id": "e622012-0000091",
+        "outcome": "failure",
+        "reason": "",
+        "time": "2026-09-01T15:34:34.962000+00:00"
+      },
+      {
+        "account": "s622012-00062-u1",
+        "id": "e622012-0000092",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-01T15:34:35.971000+00:00"
+      },
+      {
+        "account": "s622012-00062-u1",
+        "id": "e622012-0000093",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-01T15:34:37.303000+00:00"
+      },
+      {
+        "account": "s622012-00062-u2",
+        "id": "e622012-0000094",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-01T15:34:37.813000+00:00"
+      },
+      {
+        "account": "s622012-00062-u2",
+        "id": "e622012-0000095",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-01T15:34:39.687000+00:00"
+      },
+      {
+        "account": "s622012-00062-u1",
+        "id": "e622012-0000096",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-01T15:34:49.626000+00:00"
+      }
+    ],
+    "evidence": {
+      "evidence_event_ids": [
+        "e622012-0000091"
+      ],
+      "rationale": "One or more failures have a missing or unrecognized reason.",
+      "reason_code": "failure_reason_unavailable",
+      "status": "insufficient_evidence",
+      "technique_id": null,
+      "technique_name": null
+    },
+    "kind": "evidence_gap",
+    "observation": {
+      "arm": "retry_heavy",
+      "case": "incomplete",
+      "count": 1,
+      "extended": 1,
+      "extended_score": 1.0,
+      "failures": 11,
+      "m5": 1,
+      "m5_recut": 1,
+      "m6": 1,
+      "new_score": 1.0,
+      "old_score": 0.99706074,
+      "reason": "failure_reason_unavailable",
+      "reference": "T1110",
+      "refit9": 1,
+      "refit_score": 0.99812651,
+      "retry_group": "",
+      "run": "r622012-00062",
+      "source": "s622012-00062",
+      "start": "2026-09-01T15:30:00Z",
+      "suff": "insufficient",
+      "technique": "",
+      "truth": 1,
+      "union": 1
+    }
+  },
+  {
+    "contributions": {
+      "contributions": {
+        "all_failed_volume": -0.7733403766734085,
+        "distinct_accounts": 0.18805630103728863,
+        "distinct_failed_accounts": 0.6668871706493331,
+        "early_failure_volume": 2.0673110412107834,
+        "failed_account_concentration": -0.04640248858905337,
+        "failure_breadth_above_two": 0.29590460132907187,
+        "failure_count": -0.3894555469662415,
+        "failure_rate": 3.7218871724247244,
+        "gap_sd_seconds": -0.10365020693851584,
+        "has_lock": 0.3188868262966764,
+        "has_unexplained_failure": -0.0035688484298585623,
+        "high_volume": -2.2739926918756552,
+        "invalid_only": -3.281964833671741,
+        "invalid_share": 1.4941673881686484,
+        "last_attempt_success": -0.27987957234922933,
+        "log_seconds_per_failure": 0.8517800318974447,
+        "log_successes": 0.10147691266701064,
+        "mean_gap_seconds": -0.354002497411081,
+        "multiple_alternatives": 1.422633285474735,
+        "multiple_failed_accounts": 0.4480600903845654,
+        "other_reason_count": 0.6298183628723764,
+        "repeat_volume": -0.060105718847669534,
+        "service_or_lock_fraction": 0.7729171982793679,
+        "single_account_log_gap": 1.5576442041435032,
+        "single_account_volume": 0.1384095080147799,
+        "span_seconds": 0.3751495316691964,
+        "success_after_final_failure": 0.22075521812924423,
+        "success_before_final_failure": 0.6746755488754438,
+        "two_account_log_gap": 0.4913294322613934,
+        "unresolved_single_account": 0.021149581513933192
+      },
+      "intercept": -5.326888071858751,
+      "log_odds": 3.5656485536883156
+    },
+    "events": [
+      {
+        "account": "s622012-00041-u1",
+        "id": "e622012-0000058",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-01T10:16:48.291000+00:00"
+      },
+      {
+        "account": "s622012-00041-u2",
+        "id": "e622012-0000059",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-01T10:16:57.942000+00:00"
+      },
+      {
+        "account": "s622012-00041-u1",
+        "id": "e622012-0000060",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-01T10:16:59.653000+00:00"
+      },
+      {
+        "account": "s622012-00041-u2",
+        "id": "e622012-0000061",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-01T10:17:07.349000+00:00"
+      },
+      {
+        "account": "s622012-00041-u3",
+        "id": "e622012-0000062",
+        "outcome": "success",
+        "reason": "",
+        "time": "2026-09-01T10:17:18.300000+00:00"
+      },
+      {
+        "account": "s622012-00041-u1",
+        "id": "e622012-0000063",
+        "outcome": "success",
+        "reason": "",
+        "time": "2026-09-01T10:17:22.662000+00:00"
+      },
+      {
+        "account": "s622012-00041-u3",
+        "id": "e622012-0000064",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-01T10:17:30.785000+00:00"
+      },
+      {
+        "account": "s622012-00041-u1",
+        "id": "e622012-0000065",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-01T10:17:50.945000+00:00"
+      }
+    ],
+    "evidence": {
+      "evidence_event_ids": [
+        "e622012-0000058",
+        "e622012-0000059",
+        "e622012-0000060",
+        "e622012-0000061",
+        "e622012-0000064",
+        "e622012-0000065"
+      ],
+      "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+      "reason_code": "repeated_invalid_credentials",
+      "status": "proposed",
+      "technique_id": "T1110",
+      "technique_name": "Brute Force"
+    },
+    "kind": "supported",
+    "observation": {
+      "arm": "retry_heavy",
+      "case": "repeated",
+      "count": 0,
+      "extended": 1,
+      "extended_score": 0.99816355,
+      "failures": 6,
+      "m5": 1,
+      "m5_recut": 1,
+      "m6": 1,
+      "new_score": 0.97249905,
+      "old_score": 0.82810461,
+      "reason": "repeated_invalid_credentials",
+      "reference": "T1110",
+      "refit9": 1,
+      "refit_score": 0.85041248,
+      "retry_group": "",
+      "run": "r622012-00041",
+      "source": "s622012-00041",
+      "start": "2026-09-01T10:15:00Z",
+      "suff": "sufficient",
+      "technique": "T1110",
+      "truth": 1,
+      "union": 1
+    }
+  },
+  {
+    "contributions": {
+      "contributions": {
+        "all_failed_volume": 0.42074743215518984,
+        "distinct_accounts": -0.19715325245511317,
+        "distinct_failed_accounts": -0.07066744752196356,
+        "early_failure_volume": 2.0673110412107834,
+        "failed_account_concentration": 0.1109271527563187,
+        "failure_breadth_above_two": -0.0666244605195778,
+        "failure_count": 0.26568726934904396,
+        "failure_rate": 7.7001171226120455,
+        "gap_sd_seconds": -0.16954076537883703,
+        "has_lock": 0.3188868262966764,
+        "has_unexplained_failure": -0.0035688484298585623,
+        "high_volume": -2.2739926918756552,
+        "invalid_only": -3.281964833671741,
+        "invalid_share": 1.4941673881686484,
+        "last_attempt_success": -0.27987957234922933,
+        "log_seconds_per_failure": 1.944216231055934,
+        "log_successes": -5.15175279626059,
+        "mean_gap_seconds": 0.41693707975349376,
+        "multiple_alternatives": 1.422633285474735,
+        "multiple_failed_accounts": -0.1441634475111454,
+        "other_reason_count": 0.6298183628723764,
+        "repeat_volume": 0.08617390046932105,
+        "service_or_lock_fraction": 0.7729171982793679,
+        "single_account_log_gap": -3.5892713705413293,
+        "single_account_volume": -0.007241436049655173,
+        "span_seconds": 0.6390588381187348,
+        "success_after_final_failure": 0.22075521812924423,
+        "success_before_final_failure": -0.506375740184414,
+        "two_account_log_gap": 0.4913294322613934,
+        "unresolved_single_account": -0.20538783061342492
+      },
+      "intercept": -5.326888071858751,
+      "log_odds": -2.272788786257979
+    },
+    "events": [
+      {
+        "account": "s622012-00263-u1",
+        "id": "e622012-0000749",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-03T17:48:28.983000+00:00"
+      },
+      {
+        "account": "s622012-00263-u1",
+        "id": "e622012-0000750",
+        "outcome": "failure",
+        "reason": "invalid_credentials",
+        "time": "2026-09-03T17:49:07.187000+00:00"
+      }
+    ],
+    "evidence": {
+      "evidence_event_ids": [
+        "e622012-0000749",
+        "e622012-0000750"
+      ],
+      "rationale": "Too few failures explicitly record invalid credentials.",
+      "reason_code": "too_few_invalid_credential_failures",
+      "status": "insufficient_evidence",
+      "technique_id": null,
+      "technique_name": null
+    },
+    "kind": "missed_by_both",
+    "observation": {
+      "arm": "retry_heavy",
+      "case": "subtle",
+      "count": 0,
+      "extended": 0,
+      "extended_score": 0.20237258,
+      "failures": 2,
+      "m5": 0,
+      "m5_recut": 0,
+      "m6": 0,
+      "new_score": 0.0934018,
+      "old_score": 0.28128605,
+      "reason": "too_few_invalid_credential_failures",
+      "reference": "T1110",
+      "refit9": 0,
+      "refit_score": 0.22690093,
+      "retry_group": "",
+      "run": "r622012-00263",
+      "source": "s622012-00263",
+      "start": "2026-09-03T17:45:00Z",
+      "suff": "insufficient",
+      "technique": "",
+      "truth": 1,
+      "union": 0
+    }
+  }
+]

@@ -1,0 +1,19 @@
+Chromium 149.0.7827.0 | Playwright 1.62.0
+PASS  Fresh live review has three cases and no scripted records
+PASS  An abstention cannot be accepted
+PASS  Citation control locates the missing reason
+PASS  Evidence request persisted
+PASS  Concurrent stale decision returns 409
+PASS  Incomplete evidence check rejected
+PASS  All three paths survive a browser reload
+PASS  Pending evidence remains visible
+PASS  Search retrieves a case by event ID
+PASS  A revision retains the original rejection
+PASS  JSON export contains four linked live records with evidence snapshots
+PASS  Saved reviews survive a process restart
+PASS  Standalone replay is read-only and marked scripted
+PASS  No page overflow at 390px
+PASS  No page overflow at 768px
+PASS  No page overflow at 1200px
+PASS  No page overflow at 1460px
+PASS  No JavaScript exceptions (0)

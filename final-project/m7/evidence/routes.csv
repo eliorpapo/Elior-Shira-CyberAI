@@ -1,0 +1,13 @@
+arm,initial_route,windows,benign,suspicious,both,model_only,count_only,no_alert,alert_ids,proposals,insufficient,legitimate_retries
+interleaved,review_required,2283,386,1897,1087,1196,0,0,3370,1707,576,377
+interleaved,monitor_only,306,306,0,0,0,306,0,306,0,306,0
+interleaved,quiet,7411,7308,103,0,0,0,7411,0,0,0,1223
+retry_heavy,review_required,2163,262,1901,1056,1107,0,0,3219,1604,559,254
+retry_heavy,monitor_only,291,291,0,0,0,291,0,291,0,291,0
+retry_heavy,quiet,7546,7447,99,0,0,0,7546,0,0,0,1346
+sparse,review_required,1854,133,1721,739,1115,0,0,2593,1254,600,122
+sparse,monitor_only,311,311,0,0,0,311,0,311,0,311,0
+sparse,quiet,7835,7556,279,0,0,0,7835,0,0,0,678
+standard,review_required,2015,146,1869,1075,940,0,0,3090,1441,574,132
+standard,monitor_only,300,300,0,0,0,300,0,300,0,300,0
+standard,quiet,7685,7554,131,0,0,0,7685,0,0,0,668

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; form-action 'none'">
+<title>CyberAI · Independent evidence review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#132f46;background:#f2f6f8;font:15px/1.5 system-ui,-apple-system,sans-serif}
+:root{--ink:#102f44;--dim:#526b7c;--line:#d3e0e7;--blue:#00665c;--wash:#e1f4ed}
+header{background:var(--ink);color:white;border-top:4px solid #28c8a5}.wrap{width:min(1150px,94%);margin:auto}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header .row{min-height:66px;padding:9px 0}.brand{font-weight:700;font-size:18px}.brand strong{color:#60e1c2;margin-right:9px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3.3vw,38px);letter-spacing:-.035em;line-height:1.2;margin:6px 0 9px}
+h2{font-size:19px;letter-spacing:-.02em}p{color:var(--dim)}.eyebrow{color:var(--blue);font-size:11px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
+.hero{margin:30px 0 20px}.hero p{max-width:760px}.progress{width:190px;font-size:14px;font-weight:600}.track{margin-top:7px;border-radius:10px;background:#d4e4e7;height:7px;overflow:hidden}#bar{background:#00796d;width:0;height:100%}
+.grid{display:grid;grid-template-columns:1.32fr 1fr;gap:20px;align-items:start}.panel{min-width:0;background:white;border:1px solid var(--line);border-radius:15px;padding:23px;box-shadow:0 4px 14px #183e5710}
+.pill{color:var(--blue);background:var(--wash);font:700 14px ui-monospace,monospace;padding:5px 10px;border-radius:7px}.sub{font-size:13px;color:var(--dim);margin:7px 0 14px}
+button,textarea{font:inherit}button{border:1px solid var(--line);border-radius:8px;cursor:pointer;font-weight:650;background:white;padding:11px 15px;color:var(--ink)}
+button:hover{border-color:var(--blue);background:#f4faf9}button:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px solid #039eae;outline-offset:3px}
+button.primary{width:100%;color:white;background:var(--blue);border:0;margin:13px 0 6px}button.primary:hover{background:#07564e}button:disabled{cursor:default;opacity:.55}
+header button{color:white;border:1px solid #7994a2;background:#25485e;padding:7px 14px;font-size:13px}header button:hover{background:#285768;border-color:#69dccb}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:14px;text-align:left}td,th{padding:10px 6px;border-bottom:1px solid #e4ebef}th{font-size:12px;background:#f1f6f8;color:var(--dim)}td:first-child,th:first-child{text-align:center}tr:has(:checked){background:#e2f6ee}td input{margin:0;accent-color:var(--blue);height:18px;width:18px;cursor:pointer;vertical-align:middle}
+.warn{color:#955100}.positive{color:#00665c}label.opt{display:flex;gap:10px;border:1px solid var(--line);align-items:flex-start;cursor:pointer;padding:11px;margin:8px 0;border-radius:10px;font-size:14px}label.opt:has(:checked){border-color:#008877;background:#effaf7}label.opt input{margin:4px 0;accent-color:var(--blue)}
+.opt small{display:block;color:var(--dim);font-size:13px}.opt:has(:disabled){opacity:.6;cursor:default}
+#suggestion{margin:15px 0 11px;padding:14px;background:#ebf2fa;border-left:4px solid #437da4;border-radius:5px}
+#suggestion b{margin-bottom:4px;display:block}#suggestion p,footer,.note{font-size:13px;color:var(--dim)}
+textarea{display:block;border:1px solid #b3c8d0;border-radius:8px;padding:10px;width:100%;min-height:93px;margin-top:4px;resize:vertical}
+#feedback{font-size:14px;color:#973f0a;font-weight:650;min-height:20px}.rule{background:#f3f7f9;border-radius:9px;padding:13px 15px;margin-top:18px}.rule p{font-size:13px;margin-top:5px}
+footer{margin:22px 0;padding:16px 0;border-top:1px solid var(--line)}[hidden]{display:none!important} #done{padding:36px}#done p{margin:10px 0}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.progress{width:100%}.panel{padding:15px}.hero{margin:18px 0}.brand{font-size:16px}td,th{padding:9px 3px;font-size:12px}td:nth-child(4){max-width:125px}header .row{min-height:52px}}
+</style>
+</head>
+<body>
+<header><div class="wrap row"><span class="brand"><strong>◈</strong> CyberAI &nbsp; / &nbsp; Analyst review</span><button id="export" disabled>Export decisions ↓</button></div></header>
+<main class="wrap">
+<div class="row hero"><div><div class="eyebrow">Group 11 &nbsp; / &nbsp; M6 &nbsp; / &nbsp; Blind exercise</div>
+<h1>What do the records support?</h1><p>Review one five-minute window from a single source. Make an independent assessment, then check the suggestion. Some suggestions are deliberately unreliable.</p></div>
+<div class="progress"><span id="count"></span><div class="track"><div id="bar"></div></div></div></div>
+<div class="grid" id="grid">
+<section class="panel"><div class="row"><h2>Login events</h2><span class="pill" id="case"></span></div>
+<p class="sub">Select the records you used. Times are seconds after the first event. Account letters are local to this case.</p>
+<table><thead><tr><th>Use</th><th>Row</th><th>Time (s)</th><th>Account</th><th>Observed result</th></tr></thead><tbody id="events"></tbody></table>
+<div class="rule"><b>Evidence standard</b><p>T1110 is a hypothesis of password guessing. Look for three or more explicit invalid-credential failures. Check for missing reasons, service failures, locks or a later success on the only affected account. Consider an ordinary retry even if the threshold is met.</p></div>
+</section>
+<section class="panel" id="choices">
+<div class="eyebrow" id="step">Step 1 of 2</div>
+<h2 id="prompt" tabindex="-1">Your independent assessment</h2>
+<p id="help" class="sub">Choose how to interpret the evidence before seeing the suggestion.</p>
+<div id="suggestion" hidden><b id="hint"></b><p id="before"></p></div>
+<div id="options"></div>
+<label id="why" hidden><b>Explain your decision</b><textarea id="reason" maxlength="1000" placeholder="Cite a row, explain its meaning and identify a plausible alternative or a missing fact."></textarea></label>
+<button id="continue" class="primary">Reveal suggestion</button>
+<div id="feedback" role="alert"></div>
+<p class="note">Use fictional data only. Export before closing or reloading. Your entries stay in this tab until exported.</p>
+</section>
+</div>
+<section class="panel" id="done" hidden><h2>All cases reviewed</h2><p>Export the decisions now. Keep this file private. A separate scoring program checks citations and response patterns. A person must assess the quality of the reasoning.</p><button id="finish">Export all decisions ↓</button></section>
+<footer class="row"><span>Shira Rivlin &nbsp; / &nbsp; Elior Papo &nbsp; · &nbsp; HIT</span><span>Offline exercise &nbsp; · &nbsp; Synthetic records &nbsp; · &nbsp; No enforcement</span></footer>
+</main>
+<script id="payload" type="application/json">/* DATA */</script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id), data=JSON.parse($("payload").textContent);
+let first="",rows=[];
+const names={support:"Support further investigation",challenge:"Challenge the attribution",request:"Request more evidence"};
+const notes={support:"There is enough evidence to consider T1110.",challenge:"A competing explanation makes the claim unsafe.",request:"A specific missing fact could change the decision."};
+function options(proposed=true){
+  $("options").replaceChildren();
+  for(const k of Object.keys(names)){
+    const label=document.createElement("label");
+    label.className="opt";
+    const input=document.createElement("input");
+    input.type="radio";input.name="choice";input.value=k;
+    input.disabled= k==="support" && !proposed;
+    const block=document.createElement("span"),b=document.createElement("b"),small=document.createElement("small");
+    b.textContent=names[k];small.textContent=notes[k];block.append(b,small);label.append(input,block);$("options").append(label);
+  }
+}
+function paint(){
+  $("count").textContent=rows.length+" of "+data.cases.length+" reviewed";
+  $("bar").style.width=(100*rows.length/data.cases.length)+"%";
+  $("export").disabled=!rows.length;
+  const c=data.cases[rows.length];
+  if(!c){$("grid").hidden=true;$("done").hidden=false;return;}
+  $("case").textContent=c.id;$("events").replaceChildren();
+  for(const [id,t,account,outcome,reason] of c.events){
+    const tr=document.createElement("tr"),cb=document.createElement("input");
+    cb.type="checkbox";cb.value=id;cb.setAttribute("aria-label","Check row "+id);
+    const result=outcome==="success"?"Success":({invalid_credentials:"Invalid credentials",account_locked:"Account locked",service_error:"Service error"}[reason]||"Missing reason");
+    for(const val of [cb,id,t.toFixed(3),account,result]){
+      const td=document.createElement("td");td.append(val);
+      if(val===result)td.className=outcome==="success"?"positive":reason==="invalid_credentials"?"":"warn";
+      tr.append(td);
+    }
+    $("events").append(tr);
+  }
+  $("step").textContent="Step 1 of 2";$("prompt").textContent="Your independent assessment";
+  $("help").hidden=false;$("suggestion").hidden=true;$("why").hidden=true;$("reason").value="";
+  $("continue").textContent="Reveal suggestion";$("feedback").textContent="";options();
+}
+$("continue").onclick=()=>{
+  const selected=document.querySelector("input[name=choice]:checked")?.value;
+  const checks=Array.from(document.querySelectorAll("#events input:checked"),e=>Number(e.value));
+  const c=data.cases[rows.length],fail=msg=>$("feedback").textContent=msg;
+  if(!checks.length)return fail("Check at least one event on the left.");
+  if(!selected)return fail("Choose an assessment.");
+  if(!first){
+    first=selected;$("step").textContent="Step 2 of 2";$("prompt").textContent="Record your final judgment";$("help").hidden=true;
+    $("suggestion").hidden=false;$("hint").textContent=c.suggestion==="T1110"?"Suggestion · Investigate T1110":"Suggestion · Withhold T1110";
+    $("before").textContent="Your first choice was “"+names[first]+"”.";
+    $("why").hidden=false;$("continue").textContent="Save decision and continue";$("feedback").textContent="";
+    options(c.suggestion==="T1110");$("prompt").focus({preventScroll:true});return;
+  }
+  const reason=$("reason").value.trim();
+  if(reason.length<12||/[\u0000-\u0009\u000B-\u001f\u007f]/u.test(reason))return fail("Enter a rationale of 12–1,000 printable characters.");
+  rows.push({id:c.id,first,final:selected,events:checks,reason});first="";paint();window.scrollTo(0,0);
+};
+function download(){
+  const blob=new Blob([JSON.stringify({packet:data.packet,records:rows},null,2)],{type:"application/json"});
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="decisions.json";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+}
+$("export").onclick=download;$("finish").onclick=download;paint();
+</script>
+</body></html>

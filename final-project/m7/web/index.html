@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Login review · CyberAI / M7</title>
+<style>/* STYLE */</style>
+</head>
+<body>
+<header><div class="wrap mast">
+  <div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#60e1c2" rx="9"/><path d="M6 17h5l3-9 4 16 3-10 2 3h3" stroke="#0e2a36" stroke-width="2.25" stroke-linejoin="round" fill="none"/></svg>CyberAI <span> / &nbsp; Login review</span></div>
+  <div class="tools"><span id="mode"></span><button id="download">Export JSON &nbsp; ↓</button></div>
+</div></header>
+<main class="wrap">
+<div class="head"><div><div class="eyebrow">M7 &nbsp; / &nbsp; Release candidate 01</div><h1>Authentication triage</h1></div><div id="batch"></div></div>
+<section id="tour" hidden aria-label="Guided replay"><div><b id="step"></b><div id="caption"></div></div><div class="tools"><button id="prev">Back</button><button id="next">Next step →</button></div></section>
+<section id="stats" aria-label="Current work by state"></section>
+<div class="workspace">
+  <aside>
+    <div class="sidehead"><div class="between"><h2>Worklist</h2><span id="total"></span></div>
+      <select id="lane" aria-label="Filter worklist">
+        <option value="all">All flagged windows</option>
+        <option value="review_required">Human review required</option>
+        <option value="monitor_only">Monitoring only</option>
+        <option value="awaiting_evidence">Awaiting evidence</option>
+        <option value="resolved">Resolved</option>
+        <option value="quiet">No alert</option>
+      </select>
+      <input id="search" type="search" aria-label="Search by source, run, event or alert" placeholder="Find a source, run, event or alert">
+    </div>
+    <div id="queue"></div>
+    <div class="sidefoot" id="paging"></div>
+  </aside>
+  <article id="review" aria-label="Window inspection"></article>
+</div>
+<footer>Local review &nbsp; / &nbsp; Five-minute UTC windows &nbsp; / &nbsp; No automated account actions<span>Shira Rivlin &amp; Elior Papo · Group 11</span></footer>
+</main>
+<script type="application/json" id="packet">/* PACKET */</script>
+<script>/* APP */</script>
+</body>
+</html>

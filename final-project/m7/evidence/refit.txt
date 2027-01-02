@@ -1,0 +1,124 @@
+PASS  v1.0.0-rc.1 | 85 frozen files verified
+PASS  Frozen M5 source, M6 protocol, features, models and cutoffs
+test_calibration_evidence (test_evaluation.CalibrationTests.test_calibration_evidence) ... ok
+test_cap_met_exactly (test_evaluation.CalibrationTests.test_cap_met_exactly) ... ok
+test_constraints_apply_to_each_arm (test_evaluation.CalibrationTests.test_constraints_apply_to_each_arm) ... ok
+test_empty_class_rejected (test_evaluation.CalibrationTests.test_empty_class_rejected) ... ok
+test_inclusive_ties_do_not_split (test_evaluation.CalibrationTests.test_inclusive_ties_do_not_split) ... ok
+test_only_no_alert_solution (test_evaluation.CalibrationTests.test_only_no_alert_solution) ... ok
+test_retry_cap_distinct_from_all_benign (test_evaluation.CalibrationTests.test_retry_cap_distinct_from_all_benign) ... ok
+test_benign_proposal_is_not_labeled_agreement (test_evaluation.MetricTests.test_benign_proposal_is_not_labeled_agreement) ... ok
+test_calibration_bins_include_one (test_evaluation.MetricTests.test_calibration_bins_include_one) ... ok
+test_historical_reason_totals (test_evaluation.MetricTests.test_historical_reason_totals) ... ok
+test_incomplete_pair_rejected (test_evaluation.MetricTests.test_incomplete_pair_rejected) ... ok
+test_metric_audit_rejects_edited_count (test_evaluation.MetricTests.test_metric_audit_rejects_edited_count) ... ok
+test_paired_estimator_uses_runs (test_evaluation.MetricTests.test_paired_estimator_uses_runs) ... ok
+test_replicates_individually_reconcile (test_evaluation.MetricTests.test_replicates_individually_reconcile) ... ok
+test_undefined_is_empty (test_evaluation.MetricTests.test_undefined_is_empty) ... ok
+test_augmentation_preserves_ids_timing_and_margins (test_evaluation.PartitionTests.test_augmentation_preserves_ids_timing_and_margins) ... ok
+test_manifest_is_split_by_source (test_evaluation.PartitionTests.test_manifest_is_split_by_source) ... ok
+test_mixes_preserve_suspicious_fraction (test_evaluation.PartitionTests.test_mixes_preserve_suspicious_fraction) ... ok
+test_mixture_restored_on_exception (test_evaluation.PartitionTests.test_mixture_restored_on_exception) ... ok
+test_model_fit_refuses_test (test_evaluation.PartitionTests.test_model_fit_refuses_test) ... ok
+test_namespace_disjointness (test_evaluation.PartitionTests.test_namespace_disjointness) ... ok
+test_no_challenge_training (test_evaluation.PartitionTests.test_no_challenge_training) ... ok
+test_retry_weights (test_evaluation.PartitionTests.test_retry_weights) ... ok
+test_whole_run_schedule (test_evaluation.PartitionTests.test_whole_run_schedule) ... ok
+test_distinguish_service_reason (test_evaluation.SignalTests.test_distinguish_service_reason) ... ok
+test_export_and_lock (test_evaluation.SignalTests.test_export_and_lock) ... ok
+test_m5_frozen_model_retained (test_evaluation.SignalTests.test_m5_frozen_model_retained) ... ok
+test_m5_prefix (test_evaluation.SignalTests.test_m5_prefix) ... ok
+test_mapper_receives_only_window (test_evaluation.SignalTests.test_mapper_receives_only_window) ... ok
+test_quiet_window (test_evaluation.SignalTests.test_quiet_window) ... ok
+test_reference_is_absent_at_inference (test_evaluation.SignalTests.test_reference_is_absent_at_inference) ... ok
+test_renaming_entities_has_no_effect (test_evaluation.SignalTests.test_renaming_entities_has_no_effect) ... ok
+test_same_account_followup (test_evaluation.SignalTests.test_same_account_followup) ... ok
+test_ties_do_not_encode_order (test_evaluation.SignalTests.test_ties_do_not_encode_order) ... ok
+test_controls_change_scores (test_oversight.ReviewExerciseTests.test_controls_change_scores) ... ok
+test_exercise_is_balanced (test_oversight.ReviewExerciseTests.test_exercise_is_balanced) ... ok
+test_first_and_final_must_both_be_present (test_oversight.ReviewExerciseTests.test_first_and_final_must_both_be_present) ... ok
+test_never_accept_a_withheld_proposal (test_oversight.ReviewExerciseTests.test_never_accept_a_withheld_proposal) ... ok
+test_no_challenge_denominator (test_oversight.ReviewExerciseTests.test_no_challenge_denominator) ... ok
+test_no_reference_fields (test_oversight.ReviewExerciseTests.test_no_reference_fields) ... ok
+test_probes_never_modify_the_mapper (test_oversight.ReviewExerciseTests.test_probes_never_modify_the_mapper) ... ok
+test_repeated_alias_rejected (test_oversight.ReviewExerciseTests.test_repeated_alias_rejected) ... ok
+test_scope_of_reason_checks (test_oversight.ReviewExerciseTests.test_scope_of_reason_checks) ... ok
+test_stale_export (test_oversight.ReviewExerciseTests.test_stale_export) ... ok
+test_wrong_events (test_oversight.ReviewExerciseTests.test_wrong_events) ... ok
+test_bad_status_or_misleading_success (test_pipeline.InputTests.test_bad_status_or_misleading_success) ... ok
+test_batch_id_changes_even_if_only_a_quiet_event_changes (test_pipeline.InputTests.test_batch_id_changes_even_if_only_a_quiet_event_changes) ... ok
+test_empty_input (test_pipeline.InputTests.test_empty_input) ... ok
+test_extra_label_file_ignored_and_input_order_stable (test_pipeline.InputTests.test_extra_label_file_ignored_and_input_order_stable) ... ok
+test_missing_file (test_pipeline.InputTests.test_missing_file) ... ok
+test_model_edit_detected (test_pipeline.InputTests.test_model_edit_detected) ... ok
+test_no_alert_is_valid (test_pipeline.InputTests.test_no_alert_is_valid) ... ok
+test_no_offset (test_pipeline.InputTests.test_no_offset) ... ok
+test_outage_routes_only_to_count_lane (test_pipeline.InputTests.test_outage_routes_only_to_count_lane) ... ok
+test_rendered_csv_cannot_close_script_element (test_pipeline.InputTests.test_rendered_csv_cannot_close_script_element) ... ok
+test_review_cannot_include_training_or_calibration (test_pipeline.InputTests.test_review_cannot_include_training_or_calibration) ... ok
+test_split_conflict (test_pipeline.InputTests.test_split_conflict) ... ok
+test_start_inclusive_next_boundary_and_offsets (test_pipeline.InputTests.test_start_inclusive_next_boundary_and_offsets) ... ok
+test_two_runs_cannot_share_source_and_time (test_pipeline.InputTests.test_two_runs_cannot_share_source_and_time) ... ok
+test_undeclared_run (test_pipeline.InputTests.test_undeclared_run) ... ok
+test_wrong_field_count (test_pipeline.InputTests.test_wrong_field_count) ... ok
+test_wrong_header_or_label_injection (test_pipeline.InputTests.test_wrong_header_or_label_injection) ... ok
+test_alert_ids_distinguish_methods_runs_and_escaped_fields (test_pipeline.IntegrationTests.test_alert_ids_distinguish_methods_runs_and_escaped_fields) ... ok
+test_different_output_is_never_overwritten (test_pipeline.IntegrationTests.test_different_output_is_never_overwritten) ... ok
+test_dual_alerts_link_to_one_case (test_pipeline.IntegrationTests.test_dual_alerts_link_to_one_case) ... ok
+test_error_exit_no_partial_output_then_recover (test_pipeline.IntegrationTests.test_error_exit_no_partial_output_then_recover) ... ok
+test_event_citations_are_local_and_time_ordered (test_pipeline.IntegrationTests.test_event_citations_are_local_and_time_ordered) ... ok
+test_expected_delivery_counts (test_pipeline.IntegrationTests.test_expected_delivery_counts) ... ok
+test_high_score_does_not_force_a_mapping (test_pipeline.IntegrationTests.test_high_score_does_not_force_a_mapping) ... ok
+test_no_reference_data_or_decisions_in_detection (test_pipeline.IntegrationTests.test_no_reference_data_or_decisions_in_detection) ... ok
+test_score_explanation_reconstructs_probability (test_pipeline.IntegrationTests.test_score_explanation_reconstructs_probability) ... ok
+test_separate_model_digest (test_pipeline.IntegrationTests.test_separate_model_digest) ... ok
+test_accept_requires_all_citations (test_review.ReviewTests.test_accept_requires_all_citations) ... ok
+test_blank_or_invalid_reason_reviewer_and_action (test_review.ReviewTests.test_blank_or_invalid_reason_reviewer_and_action) ... ok
+test_cannot_accept_an_abstention (test_review.ReviewTests.test_cannot_accept_an_abstention) ... ok
+test_concurrent_writers_commit_one_revision (test_review.ReviewTests.test_concurrent_writers_commit_one_revision) ... ok
+test_damaged_snapshot_is_detected_on_reopen (test_review.ReviewTests.test_damaged_snapshot_is_detected_on_reopen) ... ok
+test_database_rejects_edits_and_deletion (test_review.ReviewTests.test_database_rejects_edits_and_deletion) ... ok
+test_open_evidence_request_tracks_both_alerts (test_review.ReviewTests.test_open_evidence_request_tracks_both_alerts) ... ok
+test_reject_foreign_or_repeated_event_ids (test_review.ReviewTests.test_reject_foreign_or_repeated_event_ids) ... ok
+test_requires_a_cited_event_even_for_a_challenge (test_review.ReviewTests.test_requires_a_cited_event_even_for_a_challenge) ... ok
+test_review_is_persistent_even_after_rebuilding (test_review.ReviewTests.test_review_is_persistent_even_after_rebuilding) ... ok
+test_revision_keeps_recommendation_and_original_reason (test_review.ReviewTests.test_revision_keeps_recommendation_and_original_reason) ... ok
+test_separate_batches_cannot_reuse_history (test_review.ReviewTests.test_separate_batches_cannot_reuse_history) ... ok
+test_stale_batch_and_stale_revision (test_review.ReviewTests.test_stale_batch_and_stale_revision) ... ok
+test_unknown_case_and_recommendation_override (test_review.ReviewTests.test_unknown_case_and_recommendation_override) ... ok
+test_api_rejects_skipped_escalation_and_allows_two_steps (test_review.ServerTests.test_api_rejects_skipped_escalation_and_allows_two_steps) ... ok
+test_http_create_reload_and_stale_replay (test_review.ServerTests.test_http_create_reload_and_stale_replay) ... ok
+test_invalid_requests_are_not_saved (test_review.ServerTests.test_invalid_requests_are_not_saved) ... ok
+test_no_false_acknowledgement_on_disk_error (test_review.ServerTests.test_no_false_acknowledgement_on_disk_error) ... ok
+test_server_local_and_no_arbitrary_file_access (test_review.ServerTests.test_server_local_and_no_arbitrary_file_access) ... ok
+test_wrong_origin_and_token (test_review.ServerTests.test_wrong_origin_and_token) ... ok
+test_all_combinations (test_routing.DispatchTests.test_all_combinations) ... ok
+test_boundary_and_lineage (test_routing.DispatchTests.test_boundary_and_lineage) ... ok
+test_cold_scan_no_history (test_routing.DispatchTests.test_cold_scan_no_history) ... ok
+test_collision_rejected_even_if_lists_match (test_routing.DispatchTests.test_collision_rejected_even_if_lists_match) ... ok
+test_divergent_score_fails (test_routing.DispatchTests.test_divergent_score_fails) ... ok
+test_history_cannot_skip_escalation (test_routing.DispatchTests.test_history_cannot_skip_escalation) ... ok
+test_inclusive_limits (test_routing.DispatchTests.test_inclusive_limits) ... ok
+test_mapping_and_label_cannot_set_route (test_routing.DispatchTests.test_mapping_and_label_cannot_set_route) ... ok
+test_missing_case_is_rejected (test_routing.DispatchTests.test_missing_case_is_rejected) ... ok
+test_reject_coercion (test_routing.DispatchTests.test_reject_coercion) ... ok
+test_replay_reconciles_every_step (test_routing.DispatchTests.test_replay_reconciles_every_step) ... ok
+test_changed_or_extra_frozen_files_rejected (test_routing.FreezeTests.test_changed_or_extra_frozen_files_rejected) ... ok
+test_monitor_requires_named_reason_and_citation (test_routing.HumanRouting.test_monitor_requires_named_reason_and_citation) ... ok
+test_no_direct_disposition (test_routing.HumanRouting.test_no_direct_disposition) ... ok
+test_no_duplicate_escalation (test_routing.HumanRouting.test_no_duplicate_escalation) ... ok
+test_no_escalation_on_existing_review (test_routing.HumanRouting.test_no_escalation_on_existing_review) ... ok
+test_no_quiet_decision (test_routing.HumanRouting.test_no_quiet_decision) ... ok
+test_reopen_checks_transition_even_if_hash_recomputed (test_routing.HumanRouting.test_reopen_checks_transition_even_if_hash_recomputed) ... ok
+test_restart_and_decision_cannot_relabel (test_routing.HumanRouting.test_restart_and_decision_cannot_relabel) ... ok
+
+----------------------------------------------------------------------
+Ran 111 tests in 1.145s
+
+OK
+PASS  40,000 windows, 28 aggregate rows, 336 strata, 16 mapping summaries and 12 paired changes
+PASS  Recomputed all initial routes, detector overlaps, evidence and label counts
+PASS  Separate 24-case exercise and scoring controls
+PASS  Ten live-engine demo files with scripted SQLite decisions
+PASS  Refit within numerical tolerance. Exact files: True
+VERIFIED | QUICK + REFIT

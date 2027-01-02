@@ -1,0 +1,49 @@
+{
+  "alerts": 6,
+  "batch_id": "a2d40c1753cbdd338eb6a710c7a5f68935899fbdd4104db13f1f75b5e82fe739",
+  "by_detector": {
+    "failed_login_count": 3,
+    "logistic_regression": 3
+  },
+  "cases": 5,
+  "comparison_only": 2,
+  "current_counts": {
+    "awaiting_evidence": 1,
+    "monitor_only": 1,
+    "quiet": 6,
+    "resolved": 3,
+    "review_required": 0
+  },
+  "events": 76,
+  "initial_counts": {
+    "awaiting_evidence": 0,
+    "monitor_only": 2,
+    "quiet": 6,
+    "resolved": 0,
+    "review_required": 3
+  },
+  "model_sha256": "33140113c32a1a62115b7e3077de0989304d0306ccee62d300438b46aa45f1c5",
+  "outstanding": 1,
+  "priority_cases": 3,
+  "proposals": 2,
+  "quiet_windows": 6,
+  "runs": 6,
+  "schema": 2,
+  "scripted_review": {
+    "accepted": 1,
+    "cases_with_actions": 4,
+    "challenged": 2,
+    "escalations": 1,
+    "history_entries": 5,
+    "pending_evidence": 1,
+    "reviewed_cases": 4,
+    "with_cited_event": 4,
+    "with_rationale": 4
+  },
+  "thresholds": {
+    "failed_login_count": 9,
+    "logistic_regression": 0.11258893
+  },
+  "windows": 11,
+  "withheld": 3
+}

@@ -1,0 +1,35 @@
+{
+  "frozen": {
+    "evaluate.py": "366a9598696a3e9e994737e8d66744d9e80f7b0683bdebcb1fc7aaf2458ce06f",
+    "features.py": "9d5457f53cf6766ca58a0341ba79de1916a9074d1508cdea37dcd98e5f72ec3b",
+    "generate_data.py": "fe4a319ef9992073549b32688580a84878982ab02db3a38ca76e4efd08879a09",
+    "m3_core.py": "878450a5498345bd1b67c8408336f77ce6aea6907c4bcc2edb6b4533137b1442",
+    "model.json": "0c18f03dfdfe302b9ebdb277cf5e9d1c8ce0781d2467094dcc02f3e358fd0263",
+    "predict.py": "7cafad80d3c51235a04be1664f615c4c7f71cc65e1d903335cfd8f115eeb7f4d"
+  },
+  "m4": {
+    "events.csv": "c2f9d1f0fc9e7214a6113a7f186f682a3d64b7119c69166dc7dc980e976c1453",
+    "labels-calibration.csv": "8048d721b2bd01afe06688157ab45ab19158fd4d059a6bfa8a0fb9e0728dcd73",
+    "labels-test.csv": "c22427b0de5194eae7d3c0a09b98f8fbf716f505ed29d29721da25295f0622f2",
+    "labels-train.csv": "c448b7dad4aa7b9e73e4ca4682baf232900a625f02ab09c39329ff1844512ee4",
+    "scenario-splits.csv": "6dba76aaa87e6dc5c9cdc93647306754d9fc6192c7895aba54afcae4f2ac46e8"
+  },
+  "m5": "https://github.com/eliorpapo/Elior-Shira-CyberAI/tree/b767423052ed13d16bffb75fba366049ac9ef20d/final-project/m5",
+  "m5_commit": "b767423052ed13d16bffb75fba366049ac9ef20d",
+  "m6_development": "567b95d66487115950dd37460eb2711a15d4efe5bf8ad21899f6cd6e7b3ea022",
+  "m6_model": "33140113c32a1a62115b7e3077de0989304d0306ccee62d300438b46aa45f1c5",
+  "upstream": "https://github.com/eliorpapo/Elior-Shira-CyberAI/tree/721a3afc23c156f5cb46be54d91d59d8b9594ba1/final-project/m4",
+  "verified_github_blobs": {
+    "evidence/followup.json": "7c951d2c34fc729e24ff5c61c15a2eb4c39132f9",
+    "evidence/metrics.csv": "0bd399ad93f83e3c4825ac738766e1cb433acfab",
+    "frozen/evaluate.py": "e051ef9383a583af5b05ef95a4e7c60016de6d19",
+    "frozen/features.py": "25589a48048c6a71bd51be5c272afdf861c528eb",
+    "frozen/generate_data.py": "d7efd98f90ee5ee9b48b21f9788099850d57f02d",
+    "frozen/m3_core.py": "71d4de6d722467c23ac1386bcc5e214ac31c5e69",
+    "frozen/model.json": "8bd51f5267e099187713b921b42c6d9fd9714f17",
+    "frozen/predict.py": "a6ad16a03cdaf5810dcf9b03603f0267fa08ca07",
+    "provenance.json": "85f5cdc21a04d2cd5d0e78cc8c46b9a124b8fec6",
+    "review.py": "3a2429cef69990ebf6980cf809cfa58f97b93d7b",
+    "workflow.py": "4080be16a2f5f92bd6193c35822a468f02fda2bc"
+  }
+}

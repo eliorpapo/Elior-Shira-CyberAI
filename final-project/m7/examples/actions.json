@@ -1,0 +1,56 @@
+[
+  {
+    "run": "r20270103-00011",
+    "time": "2026-12-30T09:00:00Z",
+    "decision": "accept",
+    "checked_event_ids": [
+      "e20270103-0000139",
+      "e20270103-0000140",
+      "e20270103-0000141",
+      "e20270103-0000142",
+      "e20270103-0000143",
+      "e20270103-0000144"
+    ],
+    "reason": "Six explicit invalid-credential failures span multiple accounts. The records support a T1110 hypothesis for investigation. They do not establish a compromise."
+  },
+  {
+    "run": "r20270103-00074",
+    "time": "2026-12-30T09:02:00Z",
+    "decision": "reject",
+    "checked_event_ids": [
+      "e20270103-0000926",
+      "e20270103-0000927",
+      "e20270103-0000928"
+    ],
+    "reason": "Three failures affect one account in about ten seconds. A user retry is plausible. I would check the adjacent sign-ins before attributing this to T1110."
+  },
+  {
+    "run": "r20270103-00009",
+    "time": "2026-12-30T09:04:00Z",
+    "decision": "request_evidence",
+    "checked_event_ids": [
+      "e20270103-0000121"
+    ],
+    "reason": "Event e20270103-0000121 has no failure reason. Request the original service record before suggesting a technique, even though the score is high."
+  },
+  {
+    "run": "rc-b",
+    "time": "2026-12-30T09:06:00Z",
+    "decision": "escalate",
+    "checked_event_ids": [
+      "rc-b-04",
+      "rc-b-05"
+    ],
+    "reason": "The error changes from invalid credentials to service errors for the same account. Check whether the service fault masked a separate login issue."
+  },
+  {
+    "run": "rc-b",
+    "time": "2026-12-30T09:08:00Z",
+    "decision": "reject",
+    "checked_event_ids": [
+      "rc-b-05",
+      "rc-b-10"
+    ],
+    "reason": "Six service errors explain much of this count. I challenge the need for further review on this trace. There is no basis for attributing a technique."
+  }
+]

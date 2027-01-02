@@ -1,0 +1,79 @@
+{
+  "counts": {
+    "awaiting_evidence": 1,
+    "monitor_only": 1,
+    "quiet": 6,
+    "resolved": 3,
+    "review_required": 0
+  },
+  "outstanding": 1,
+  "policy": "rc1-review-v1",
+  "windows": [
+    {
+      "current_state": "awaiting_evidence",
+      "original_route": "review_required",
+      "revision": 1,
+      "window_id": "r20270103-00009|s20270103-00009|2026-09-01T02:15:00Z"
+    },
+    {
+      "current_state": "quiet",
+      "original_route": "quiet",
+      "revision": 0,
+      "window_id": "r20270103-00009|s20270103-00009|2026-09-01T02:20:00Z"
+    },
+    {
+      "current_state": "resolved",
+      "original_route": "review_required",
+      "revision": 1,
+      "window_id": "r20270103-00011|s20270103-00011|2026-09-01T02:45:00Z"
+    },
+    {
+      "current_state": "quiet",
+      "original_route": "quiet",
+      "revision": 0,
+      "window_id": "r20270103-00011|s20270103-00011|2026-09-01T02:50:00Z"
+    },
+    {
+      "current_state": "quiet",
+      "original_route": "quiet",
+      "revision": 0,
+      "window_id": "r20270103-00051|s20270103-00051|2026-09-01T12:45:00Z"
+    },
+    {
+      "current_state": "quiet",
+      "original_route": "quiet",
+      "revision": 0,
+      "window_id": "r20270103-00051|s20270103-00051|2026-09-01T12:50:00Z"
+    },
+    {
+      "current_state": "resolved",
+      "original_route": "review_required",
+      "revision": 1,
+      "window_id": "r20270103-00074|s20270103-00074|2026-09-01T18:30:00Z"
+    },
+    {
+      "current_state": "quiet",
+      "original_route": "quiet",
+      "revision": 0,
+      "window_id": "r20270103-00074|s20270103-00074|2026-09-01T18:35:00Z"
+    },
+    {
+      "current_state": "monitor_only",
+      "original_route": "monitor_only",
+      "revision": 0,
+      "window_id": "rc-a|service-a|2026-10-10T10:00:00Z"
+    },
+    {
+      "current_state": "resolved",
+      "original_route": "monitor_only",
+      "revision": 2,
+      "window_id": "rc-b|service-b|2026-10-10T10:00:00Z"
+    },
+    {
+      "current_state": "quiet",
+      "original_route": "quiet",
+      "revision": 0,
+      "window_id": "rc-a|service-a|2026-10-10T10:05:00Z"
+    }
+  ]
+}

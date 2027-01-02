@@ -1,0 +1,17 @@
+Chromium 149.0.7827.0 | Offline exercise | scripted browser inputs
+PASS  No decisions preloaded
+PASS  Independent assessment before suggestion
+PASS  Event reference required
+PASS  Independent choice required
+PASS  No horizontal overflow at 390px
+PASS  No horizontal overflow at 768px
+PASS  No horizontal overflow at 1200px
+PASS  No horizontal overflow at 1460px
+PASS  Rationale required
+PASS  New case clears selections and hides the suggestion
+PASS  Every withheld recommendation blocks acceptance
+PASS  24 separate decisions captured
+PASS  Export retains independent and final assessments
+PASS  External scorer separates challenges and requests
+PASS  No external endpoint used
+PASS  No script exceptions

@@ -1,0 +1,3 @@
+event_id,scenario_run_id,timestamp,source_id,account_id,outcome,failure_reason
+e1,r1,2026-09-01T02:17:00Z,s1,a1,failure,invalid_credentials
+e1,r1,2026-09-01T02:18:00Z,s1,a1,success,

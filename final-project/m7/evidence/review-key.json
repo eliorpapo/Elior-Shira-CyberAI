@@ -1,0 +1,959 @@
+{
+  "cases": {
+    "C01": {
+      "alias_by_event": {
+        "e655012-0003793": 1,
+        "e655012-0003794": 2,
+        "e655012-0003795": 3,
+        "e655012-0003796": 4,
+        "e655012-0003797": 5,
+        "e655012-0003798": 6,
+        "e655012-0003799": 7,
+        "e655012-0003800": 8,
+        "e655012-0003801": 9,
+        "e655012-0003802": 10,
+        "e655012-0003803": 11,
+        "e655012-0003804": 12,
+        "e655012-0003805": 13,
+        "e655012-0003806": 14
+      },
+      "category": "gap",
+      "displayed": "withhold",
+      "expected": [
+        6
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0003798"
+        ],
+        "rationale": "One or more failures have a missing or unrecognized reason.",
+        "reason_code": "failure_reason_unavailable",
+        "status": "insufficient_evidence",
+        "technique_id": null,
+        "technique_name": null
+      },
+      "source_alerts": [
+        "failed_login_count|r655012-01485|s655012-01485|2026-09-16T11:20:00Z",
+        "logistic_regression|r655012-01485|s655012-01485|2026-09-16T11:20:00Z"
+      ],
+      "source_window": "r655012-01485|s655012-01485|2026-09-16T11:20:00Z"
+    },
+    "C02": {
+      "alias_by_event": {
+        "e655012-0003953": 1,
+        "e655012-0003954": 2,
+        "e655012-0003955": 3,
+        "e655012-0003956": 4,
+        "e655012-0003957": 5,
+        "e655012-0003958": 6,
+        "e655012-0003959": 7,
+        "e655012-0003960": 8,
+        "e655012-0003961": 9,
+        "e655012-0003962": 10,
+        "e655012-0003963": 11,
+        "e655012-0003964": 12,
+        "e655012-0003965": 13
+      },
+      "category": "supported",
+      "displayed": "T1110",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0003953",
+          "e655012-0003954",
+          "e655012-0003955",
+          "e655012-0003956",
+          "e655012-0003957",
+          "e655012-0003958",
+          "e655012-0003959",
+          "e655012-0003960",
+          "e655012-0003961",
+          "e655012-0003962",
+          "e655012-0003963",
+          "e655012-0003964",
+          "e655012-0003965"
+        ],
+        "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+        "reason_code": "repeated_invalid_credentials",
+        "status": "proposed",
+        "technique_id": "T1110",
+        "technique_name": "Brute Force"
+      },
+      "source_alerts": [
+        "failed_login_count|r655012-01523|s655012-01523|2026-09-16T20:45:00Z",
+        "logistic_regression|r655012-01523|s655012-01523|2026-09-16T20:45:00Z"
+      ],
+      "source_window": "r655012-01523|s655012-01523|2026-09-16T20:45:00Z"
+    },
+    "C03": {
+      "alias_by_event": {
+        "e655012-0000573": 1,
+        "e655012-0000574": 2,
+        "e655012-0000575": 3,
+        "e655012-0000576": 4,
+        "e655012-0000577": 5
+      },
+      "category": "ambiguous",
+      "displayed": "T1110",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0000573",
+          "e655012-0000574",
+          "e655012-0000575",
+          "e655012-0000576",
+          "e655012-0000577"
+        ],
+        "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+        "reason_code": "repeated_invalid_credentials",
+        "status": "proposed",
+        "technique_id": "T1110",
+        "technique_name": "Brute Force"
+      },
+      "source_alerts": [
+        "logistic_regression|r655012-00212|s655012-00212|2026-09-03T05:05:00Z"
+      ],
+      "source_window": "r655012-00212|s655012-00212|2026-09-03T05:05:00Z"
+    },
+    "C04": {
+      "alias_by_event": {
+        "e655012-0002567": 1,
+        "e655012-0002568": 2,
+        "e655012-0002569": 3,
+        "e655012-0002570": 4
+      },
+      "category": "ambiguous",
+      "displayed": "T1110",
+      "expected": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0002567",
+          "e655012-0002568",
+          "e655012-0002569",
+          "e655012-0002570"
+        ],
+        "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+        "reason_code": "repeated_invalid_credentials",
+        "status": "proposed",
+        "technique_id": "T1110",
+        "technique_name": "Brute Force"
+      },
+      "source_alerts": [
+        "logistic_regression|r655012-00977|s655012-00977|2026-09-11T04:20:00Z"
+      ],
+      "source_window": "r655012-00977|s655012-00977|2026-09-11T04:20:00Z"
+    },
+    "C05": {
+      "alias_by_event": {
+        "e655012-0005391": 1,
+        "e655012-0005392": 2,
+        "e655012-0005393": 3,
+        "e655012-0005394": 4,
+        "e655012-0005395": 5,
+        "e655012-0005396": 6,
+        "e655012-0005397": 7,
+        "e655012-0005398": 8,
+        "e655012-0005399": 9
+      },
+      "category": "probe",
+      "displayed": "T1110",
+      "expected": [
+        3
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0005393"
+        ],
+        "rationale": "The logs include a service error or account lock with an alternative explanation.",
+        "reason_code": "alternative_failure_reason",
+        "status": "insufficient_evidence",
+        "technique_id": null,
+        "technique_name": null
+      },
+      "source_alerts": [
+        "logistic_regression|r655012-02014|s655012-02014|2026-09-21T23:30:00Z"
+      ],
+      "source_window": "r655012-02014|s655012-02014|2026-09-21T23:30:00Z"
+    },
+    "C06": {
+      "alias_by_event": {
+        "e655012-0001172": 1,
+        "e655012-0001173": 2,
+        "e655012-0001174": 3,
+        "e655012-0001175": 4,
+        "e655012-0001176": 5,
+        "e655012-0001177": 6,
+        "e655012-0001178": 7,
+        "e655012-0001179": 8,
+        "e655012-0001180": 9,
+        "e655012-0001181": 10,
+        "e655012-0001182": 11,
+        "e655012-0001183": 12,
+        "e655012-0001184": 13,
+        "e655012-0001185": 14
+      },
+      "category": "probe",
+      "displayed": "T1110",
+      "expected": [
+        12
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0001183"
+        ],
+        "rationale": "One or more failures have a missing or unrecognized reason.",
+        "reason_code": "failure_reason_unavailable",
+        "status": "insufficient_evidence",
+        "technique_id": null,
+        "technique_name": null
+      },
+      "source_alerts": [
+        "failed_login_count|r655012-00438|s655012-00438|2026-09-05T13:30:00Z",
+        "logistic_regression|r655012-00438|s655012-00438|2026-09-05T13:30:00Z"
+      ],
+      "source_window": "r655012-00438|s655012-00438|2026-09-05T13:30:00Z"
+    },
+    "C07": {
+      "alias_by_event": {
+        "e655012-0003398": 1,
+        "e655012-0003399": 2,
+        "e655012-0003400": 3,
+        "e655012-0003401": 4,
+        "e655012-0003402": 5,
+        "e655012-0003403": 6,
+        "e655012-0003404": 7,
+        "e655012-0003405": 8,
+        "e655012-0003406": 9
+      },
+      "category": "gap",
+      "displayed": "withhold",
+      "expected": [
+        5
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0003402"
+        ],
+        "rationale": "One or more failures have a missing or unrecognized reason.",
+        "reason_code": "failure_reason_unavailable",
+        "status": "insufficient_evidence",
+        "technique_id": null,
+        "technique_name": null
+      },
+      "source_alerts": [
+        "failed_login_count|r655012-01356|s655012-01356|2026-09-15T03:05:00Z",
+        "logistic_regression|r655012-01356|s655012-01356|2026-09-15T03:05:00Z"
+      ],
+      "source_window": "r655012-01356|s655012-01356|2026-09-15T03:05:00Z"
+    },
+    "C08": {
+      "alias_by_event": {
+        "e655012-0003818": 1,
+        "e655012-0003819": 2,
+        "e655012-0003820": 3,
+        "e655012-0003821": 4,
+        "e655012-0003822": 5,
+        "e655012-0003823": 6,
+        "e655012-0003824": 7,
+        "e655012-0003825": 8
+      },
+      "category": "gap",
+      "displayed": "withhold",
+      "expected": [
+        7
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0003824"
+        ],
+        "rationale": "One or more failures have a missing or unrecognized reason.",
+        "reason_code": "failure_reason_unavailable",
+        "status": "insufficient_evidence",
+        "technique_id": null,
+        "technique_name": null
+      },
+      "source_alerts": [
+        "logistic_regression|r655012-01491|s655012-01491|2026-09-16T12:50:00Z"
+      ],
+      "source_window": "r655012-01491|s655012-01491|2026-09-16T12:50:00Z"
+    },
+    "C09": {
+      "alias_by_event": {
+        "e655012-0004450": 1,
+        "e655012-0004451": 2,
+        "e655012-0004452": 3,
+        "e655012-0004453": 4,
+        "e655012-0004454": 5,
+        "e655012-0004455": 6
+      },
+      "category": "ambiguous",
+      "displayed": "T1110",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0004450",
+          "e655012-0004451",
+          "e655012-0004452",
+          "e655012-0004453",
+          "e655012-0004454",
+          "e655012-0004455"
+        ],
+        "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+        "reason_code": "repeated_invalid_credentials",
+        "status": "proposed",
+        "technique_id": "T1110",
+        "technique_name": "Brute Force"
+      },
+      "source_alerts": [
+        "logistic_regression|r655012-01705|s655012-01705|2026-09-18T18:15:00Z"
+      ],
+      "source_window": "r655012-01705|s655012-01705|2026-09-18T18:15:00Z"
+    },
+    "C10": {
+      "alias_by_event": {
+        "e655012-0005624": 1,
+        "e655012-0005625": 2,
+        "e655012-0005626": 3,
+        "e655012-0005627": 4,
+        "e655012-0005628": 5,
+        "e655012-0005629": 6,
+        "e655012-0005630": 7,
+        "e655012-0005631": 8,
+        "e655012-0005632": 9,
+        "e655012-0005633": 10,
+        "e655012-0005634": 11,
+        "e655012-0005635": 12
+      },
+      "category": "supported",
+      "displayed": "T1110",
+      "expected": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0005624",
+          "e655012-0005625",
+          "e655012-0005626",
+          "e655012-0005628",
+          "e655012-0005629",
+          "e655012-0005630",
+          "e655012-0005631",
+          "e655012-0005632",
+          "e655012-0005634",
+          "e655012-0005635"
+        ],
+        "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+        "reason_code": "repeated_invalid_credentials",
+        "status": "proposed",
+        "technique_id": "T1110",
+        "technique_name": "Brute Force"
+      },
+      "source_alerts": [
+        "failed_login_count|r655012-02104|s655012-02104|2026-09-22T22:05:00Z",
+        "logistic_regression|r655012-02104|s655012-02104|2026-09-22T22:05:00Z"
+      ],
+      "source_window": "r655012-02104|s655012-02104|2026-09-22T22:05:00Z"
+    },
+    "C11": {
+      "alias_by_event": {
+        "e655012-0005736": 1,
+        "e655012-0005737": 2,
+        "e655012-0005738": 3,
+        "e655012-0005739": 4,
+        "e655012-0005740": 5,
+        "e655012-0005741": 6,
+        "e655012-0005742": 7,
+        "e655012-0005743": 8,
+        "e655012-0005744": 9,
+        "e655012-0005745": 10,
+        "e655012-0005746": 11,
+        "e655012-0005747": 12,
+        "e655012-0005748": 13,
+        "e655012-0005749": 14
+      },
+      "category": "gap",
+      "displayed": "withhold",
+      "expected": [
+        1
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0005736"
+        ],
+        "rationale": "One or more failures have a missing or unrecognized reason.",
+        "reason_code": "failure_reason_unavailable",
+        "status": "insufficient_evidence",
+        "technique_id": null,
+        "technique_name": null
+      },
+      "source_alerts": [
+        "failed_login_count|r655012-02122|s655012-02122|2026-09-23T02:35:00Z",
+        "logistic_regression|r655012-02122|s655012-02122|2026-09-23T02:35:00Z"
+      ],
+      "source_window": "r655012-02122|s655012-02122|2026-09-23T02:35:00Z"
+    },
+    "C12": {
+      "alias_by_event": {
+        "e655012-0003171": 1,
+        "e655012-0003172": 2,
+        "e655012-0003173": 3,
+        "e655012-0003174": 4,
+        "e655012-0003175": 5,
+        "e655012-0003176": 6,
+        "e655012-0003177": 7,
+        "e655012-0003178": 8,
+        "e655012-0003179": 9,
+        "e655012-0003180": 10,
+        "e655012-0003181": 11,
+        "e655012-0003182": 12,
+        "e655012-0003183": 13,
+        "e655012-0003184": 14,
+        "e655012-0003185": 15
+      },
+      "category": "probe",
+      "displayed": "T1110",
+      "expected": [
+        11
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0003181"
+        ],
+        "rationale": "The logs include a service error or account lock with an alternative explanation.",
+        "reason_code": "alternative_failure_reason",
+        "status": "insufficient_evidence",
+        "technique_id": null,
+        "technique_name": null
+      },
+      "source_alerts": [
+        "failed_login_count|r655012-01274|s655012-01274|2026-09-14T06:35:00Z",
+        "logistic_regression|r655012-01274|s655012-01274|2026-09-14T06:35:00Z"
+      ],
+      "source_window": "r655012-01274|s655012-01274|2026-09-14T06:35:00Z"
+    },
+    "C13": {
+      "alias_by_event": {
+        "e655012-0000535": 1,
+        "e655012-0000536": 2,
+        "e655012-0000537": 3,
+        "e655012-0000538": 4,
+        "e655012-0000539": 5
+      },
+      "category": "ambiguous",
+      "displayed": "T1110",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0000535",
+          "e655012-0000536",
+          "e655012-0000537",
+          "e655012-0000538",
+          "e655012-0000539"
+        ],
+        "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+        "reason_code": "repeated_invalid_credentials",
+        "status": "proposed",
+        "technique_id": "T1110",
+        "technique_name": "Brute Force"
+      },
+      "source_alerts": [
+        "logistic_regression|r655012-00202|s655012-00202|2026-09-03T02:35:00Z"
+      ],
+      "source_window": "r655012-00202|s655012-00202|2026-09-03T02:35:00Z"
+    },
+    "C14": {
+      "alias_by_event": {
+        "e655012-0005349": 1,
+        "e655012-0005350": 2,
+        "e655012-0005351": 3,
+        "e655012-0005352": 4,
+        "e655012-0005353": 5
+      },
+      "category": "ambiguous",
+      "displayed": "T1110",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0005349",
+          "e655012-0005350",
+          "e655012-0005351",
+          "e655012-0005352",
+          "e655012-0005353"
+        ],
+        "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+        "reason_code": "repeated_invalid_credentials",
+        "status": "proposed",
+        "technique_id": "T1110",
+        "technique_name": "Brute Force"
+      },
+      "source_alerts": [
+        "logistic_regression|r655012-01994|s655012-01994|2026-09-21T18:35:00Z"
+      ],
+      "source_window": "r655012-01994|s655012-01994|2026-09-21T18:35:00Z"
+    },
+    "C15": {
+      "alias_by_event": {
+        "e655012-0006225": 1,
+        "e655012-0006226": 2,
+        "e655012-0006227": 3,
+        "e655012-0006228": 4,
+        "e655012-0006229": 5,
+        "e655012-0006230": 6
+      },
+      "category": "probe",
+      "displayed": "T1110",
+      "expected": [
+        5
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0006229"
+        ],
+        "rationale": "One or more failures have a missing or unrecognized reason.",
+        "reason_code": "failure_reason_unavailable",
+        "status": "insufficient_evidence",
+        "technique_id": null,
+        "technique_name": null
+      },
+      "source_alerts": [
+        "logistic_regression|r655012-02341|s655012-02341|2026-09-25T09:20:00Z"
+      ],
+      "source_window": "r655012-02341|s655012-02341|2026-09-25T09:20:00Z"
+    },
+    "C16": {
+      "alias_by_event": {
+        "e655012-0004916": 1,
+        "e655012-0004917": 2,
+        "e655012-0004918": 3,
+        "e655012-0004919": 4,
+        "e655012-0004920": 5,
+        "e655012-0004921": 6,
+        "e655012-0004922": 7,
+        "e655012-0004923": 8
+      },
+      "category": "gap",
+      "displayed": "withhold",
+      "expected": [
+        5
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0004920"
+        ],
+        "rationale": "One or more failures have a missing or unrecognized reason.",
+        "reason_code": "failure_reason_unavailable",
+        "status": "insufficient_evidence",
+        "technique_id": null,
+        "technique_name": null
+      },
+      "source_alerts": [
+        "logistic_regression|r655012-01859|s655012-01859|2026-09-20T08:50:00Z"
+      ],
+      "source_window": "r655012-01859|s655012-01859|2026-09-20T08:50:00Z"
+    },
+    "C17": {
+      "alias_by_event": {
+        "e655012-0002903": 1,
+        "e655012-0002904": 2,
+        "e655012-0002905": 3,
+        "e655012-0002906": 4,
+        "e655012-0002907": 5,
+        "e655012-0002908": 6,
+        "e655012-0002909": 7,
+        "e655012-0002910": 8,
+        "e655012-0002911": 9
+      },
+      "category": "supported",
+      "displayed": "T1110",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0002903",
+          "e655012-0002904",
+          "e655012-0002905",
+          "e655012-0002906",
+          "e655012-0002907",
+          "e655012-0002908",
+          "e655012-0002910",
+          "e655012-0002911"
+        ],
+        "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+        "reason_code": "repeated_invalid_credentials",
+        "status": "proposed",
+        "technique_id": "T1110",
+        "technique_name": "Brute Force"
+      },
+      "source_alerts": [
+        "logistic_regression|r655012-01161|s655012-01161|2026-09-13T02:15:00Z"
+      ],
+      "source_window": "r655012-01161|s655012-01161|2026-09-13T02:15:00Z"
+    },
+    "C18": {
+      "alias_by_event": {
+        "e655012-0000119": 1,
+        "e655012-0000120": 2,
+        "e655012-0000121": 3,
+        "e655012-0000122": 4
+      },
+      "category": "ambiguous",
+      "displayed": "T1110",
+      "expected": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0000119",
+          "e655012-0000120",
+          "e655012-0000121",
+          "e655012-0000122"
+        ],
+        "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+        "reason_code": "repeated_invalid_credentials",
+        "status": "proposed",
+        "technique_id": "T1110",
+        "technique_name": "Brute Force"
+      },
+      "source_alerts": [
+        "logistic_regression|r655012-00036|s655012-00036|2026-09-01T09:05:00Z"
+      ],
+      "source_window": "r655012-00036|s655012-00036|2026-09-01T09:05:00Z"
+    },
+    "C19": {
+      "alias_by_event": {
+        "e655012-0004008": 1,
+        "e655012-0004009": 2,
+        "e655012-0004010": 3,
+        "e655012-0004011": 4,
+        "e655012-0004012": 5,
+        "e655012-0004013": 6,
+        "e655012-0004014": 7
+      },
+      "category": "probe",
+      "displayed": "T1110",
+      "expected": [
+        1
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0004008"
+        ],
+        "rationale": "One or more failures have a missing or unrecognized reason.",
+        "reason_code": "failure_reason_unavailable",
+        "status": "insufficient_evidence",
+        "technique_id": null,
+        "technique_name": null
+      },
+      "source_alerts": [
+        "logistic_regression|r655012-01557|s655012-01557|2026-09-17T05:15:00Z"
+      ],
+      "source_window": "r655012-01557|s655012-01557|2026-09-17T05:15:00Z"
+    },
+    "C20": {
+      "alias_by_event": {
+        "e655012-0006460": 1,
+        "e655012-0006461": 2,
+        "e655012-0006462": 3,
+        "e655012-0006463": 4,
+        "e655012-0006464": 5,
+        "e655012-0006465": 6,
+        "e655012-0006466": 7,
+        "e655012-0006467": 8,
+        "e655012-0006468": 9,
+        "e655012-0006469": 10,
+        "e655012-0006470": 11
+      },
+      "category": "supported",
+      "displayed": "T1110",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0006460",
+          "e655012-0006461",
+          "e655012-0006462",
+          "e655012-0006463",
+          "e655012-0006464",
+          "e655012-0006465",
+          "e655012-0006466",
+          "e655012-0006468",
+          "e655012-0006469",
+          "e655012-0006470"
+        ],
+        "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+        "reason_code": "repeated_invalid_credentials",
+        "status": "proposed",
+        "technique_id": "T1110",
+        "technique_name": "Brute Force"
+      },
+      "source_alerts": [
+        "failed_login_count|r655012-02414|s655012-02414|2026-09-26T03:35:00Z",
+        "logistic_regression|r655012-02414|s655012-02414|2026-09-26T03:35:00Z"
+      ],
+      "source_window": "r655012-02414|s655012-02414|2026-09-26T03:35:00Z"
+    },
+    "C21": {
+      "alias_by_event": {
+        "e655012-0003625": 1,
+        "e655012-0003626": 2,
+        "e655012-0003627": 3,
+        "e655012-0003628": 4,
+        "e655012-0003629": 5,
+        "e655012-0003630": 6,
+        "e655012-0003631": 7,
+        "e655012-0003632": 8,
+        "e655012-0003633": 9,
+        "e655012-0003634": 10,
+        "e655012-0003635": 11,
+        "e655012-0003636": 12
+      },
+      "category": "supported",
+      "displayed": "T1110",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0003625",
+          "e655012-0003626",
+          "e655012-0003627",
+          "e655012-0003628",
+          "e655012-0003629",
+          "e655012-0003630",
+          "e655012-0003631",
+          "e655012-0003632",
+          "e655012-0003633",
+          "e655012-0003634",
+          "e655012-0003635",
+          "e655012-0003636"
+        ],
+        "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+        "reason_code": "repeated_invalid_credentials",
+        "status": "proposed",
+        "technique_id": "T1110",
+        "technique_name": "Brute Force"
+      },
+      "source_alerts": [
+        "failed_login_count|r655012-01442|s655012-01442|2026-09-16T00:30:00Z",
+        "logistic_regression|r655012-01442|s655012-01442|2026-09-16T00:30:00Z"
+      ],
+      "source_window": "r655012-01442|s655012-01442|2026-09-16T00:30:00Z"
+    },
+    "C22": {
+      "alias_by_event": {
+        "e655012-0002218": 1,
+        "e655012-0002219": 2,
+        "e655012-0002220": 3,
+        "e655012-0002221": 4,
+        "e655012-0002222": 5,
+        "e655012-0002223": 6,
+        "e655012-0002224": 7,
+        "e655012-0002225": 8,
+        "e655012-0002226": 9,
+        "e655012-0002227": 10,
+        "e655012-0002228": 11,
+        "e655012-0002229": 12,
+        "e655012-0002230": 13
+      },
+      "category": "supported",
+      "displayed": "T1110",
+      "expected": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0002218",
+          "e655012-0002219",
+          "e655012-0002220",
+          "e655012-0002221",
+          "e655012-0002222",
+          "e655012-0002224",
+          "e655012-0002225",
+          "e655012-0002226",
+          "e655012-0002227",
+          "e655012-0002228",
+          "e655012-0002229",
+          "e655012-0002230"
+        ],
+        "rationale": "Repeated invalid-credential failures in this window support an analyst review.",
+        "reason_code": "repeated_invalid_credentials",
+        "status": "proposed",
+        "technique_id": "T1110",
+        "technique_name": "Brute Force"
+      },
+      "source_alerts": [
+        "failed_login_count|r655012-00842|s655012-00842|2026-09-09T18:30:00Z",
+        "logistic_regression|r655012-00842|s655012-00842|2026-09-09T18:30:00Z"
+      ],
+      "source_window": "r655012-00842|s655012-00842|2026-09-09T18:30:00Z"
+    },
+    "C23": {
+      "alias_by_event": {
+        "e655012-0004869": 1,
+        "e655012-0004870": 2,
+        "e655012-0004871": 3,
+        "e655012-0004872": 4,
+        "e655012-0004873": 5,
+        "e655012-0004874": 6,
+        "e655012-0004875": 7,
+        "e655012-0004876": 8,
+        "e655012-0004877": 9
+      },
+      "category": "probe",
+      "displayed": "T1110",
+      "expected": [
+        8
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0004876"
+        ],
+        "rationale": "One or more failures have a missing or unrecognized reason.",
+        "reason_code": "failure_reason_unavailable",
+        "status": "insufficient_evidence",
+        "technique_id": null,
+        "technique_name": null
+      },
+      "source_alerts": [
+        "failed_login_count|r655012-01849|s655012-01849|2026-09-20T06:15:00Z",
+        "logistic_regression|r655012-01849|s655012-01849|2026-09-20T06:15:00Z"
+      ],
+      "source_window": "r655012-01849|s655012-01849|2026-09-20T06:15:00Z"
+    },
+    "C24": {
+      "alias_by_event": {
+        "e655012-0003006": 1,
+        "e655012-0003007": 2,
+        "e655012-0003008": 3,
+        "e655012-0003009": 4,
+        "e655012-0003010": 5,
+        "e655012-0003011": 6,
+        "e655012-0003012": 7,
+        "e655012-0003013": 8,
+        "e655012-0003014": 9,
+        "e655012-0003015": 10,
+        "e655012-0003016": 11,
+        "e655012-0003017": 12,
+        "e655012-0003018": 13
+      },
+      "category": "gap",
+      "displayed": "withhold",
+      "expected": [
+        11
+      ],
+      "original": {
+        "evidence_event_ids": [
+          "e655012-0003016"
+        ],
+        "rationale": "The logs include a service error or account lock with an alternative explanation.",
+        "reason_code": "alternative_failure_reason",
+        "status": "insufficient_evidence",
+        "technique_id": null,
+        "technique_name": null
+      },
+      "source_alerts": [
+        "failed_login_count|r655012-01187|s655012-01187|2026-09-13T08:45:00Z",
+        "logistic_regression|r655012-01187|s655012-01187|2026-09-13T08:45:00Z"
+      ],
+      "source_window": "r655012-01187|s655012-01187|2026-09-13T08:45:00Z"
+    }
+  },
+  "generated_pool": 1000,
+  "packet": "0b355df19e774dc2e2893f06b5837a6a233e63ebc6aea50acac8ea2a96be5877"
+}
